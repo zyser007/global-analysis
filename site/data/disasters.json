@@ -1,19 +1,20 @@
 {
- "updated": "2026-11-28T19:11:39Z",
- "checked": "2026-11-28T19:11:39Z",
- "ok": true,
- "message_th": "",
+ "updated": "2026-11-28T20:13:45Z",
+ "checked": "2026-11-28T20:13:45Z",
+ "ok": false,
+ "message_th": "โหลดข้อมูลจาก GDACS ไม่สำเร็จรอบนี้ แสดงเหตุการณ์จากรอบก่อนของแหล่งนั้น",
  "feeds": {
   "gdacs": {
-   "ok": true,
+   "ok": false,
    "fetched": "2026-11-28T19:11:39Z",
    "count": 4,
-   "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;WF;DR&alertlevel=orange;red&fromDate=2026-10-14&toDate=2026-11-29&pagesize=100&pagenumber=1"
+   "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;WF;DR&alertlevel=orange;red&fromDate=2026-10-14&toDate=2026-11-29&pagesize=100&pagenumber=1",
+   "error": "TimeoutError: The read operation timed out"
   },
   "usgs": {
    "ok": true,
-   "fetched": "2026-11-28T19:11:39Z",
-   "count": 4,
+   "fetched": "2026-11-28T20:13:45Z",
+   "count": 5,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson"
   }
  },
@@ -157,6 +158,27 @@
    "source_name": "GDACS"
   },
   {
+   "id": "usgs-ci41581512",
+   "type": "earthquake",
+   "title_th": "แผ่นดินไหวขนาด 4.5 ในสหรัฐฯ",
+   "country": "United States",
+   "country_th": "สหรัฐฯ",
+   "countries": [
+    "United States"
+   ],
+   "lat": 33.861,
+   "lon": -118.4672,
+   "start": "2026-11-28T19:41:21Z",
+   "end": "2026-11-28T19:41:21Z",
+   "updated": "2026-11-28T20:10:45Z",
+   "alert_level": "green",
+   "severity_th": "ขนาด 4.5 ลึก 12 กม.",
+   "severity_value": 4.5,
+   "severity_unit": "M",
+   "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512",
+   "source_name": "USGS"
+  },
+  {
    "id": "usgs-ci41581136",
    "type": "earthquake",
    "title_th": "แผ่นดินไหวขนาด 5.0 ในสหรัฐฯ",
@@ -165,13 +187,13 @@
    "countries": [
     "United States"
    ],
-   "lat": 33.8587,
-   "lon": -118.4625,
+   "lat": 33.8572,
+   "lon": -118.4598,
    "start": "2026-11-28T17:30:29Z",
    "end": "2026-11-28T17:30:29Z",
-   "updated": "2026-11-28T18:54:19Z",
+   "updated": "2026-11-28T19:40:44Z",
    "alert_level": "green",
-   "severity_th": "ขนาด 5.0 ลึก 12 กม.",
+   "severity_th": "ขนาด 5.0 ลึก 13 กม.",
    "severity_value": 5.01,
    "severity_unit": "M",
    "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
