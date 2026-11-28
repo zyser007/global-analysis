@@ -1,18 +1,18 @@
 {
- "updated": "2026-11-28T16:14:37Z",
- "checked": "2026-11-28T16:14:37Z",
+ "updated": "2026-11-28T17:11:40Z",
+ "checked": "2026-11-28T17:11:40Z",
  "ok": true,
  "message_th": "",
  "feeds": {
   "gdacs": {
    "ok": true,
-   "fetched": "2026-11-28T16:14:37Z",
+   "fetched": "2026-11-28T17:11:40Z",
    "count": 4,
    "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;WF;DR&alertlevel=orange;red&fromDate=2026-10-14&toDate=2026-11-29&pagesize=100&pagenumber=1"
   },
   "usgs": {
    "ok": true,
-   "fetched": "2026-11-28T16:14:37Z",
+   "fetched": "2026-11-28T17:11:40Z",
    "count": 3,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson"
   }
@@ -169,7 +169,7 @@
    "lon": 158.0792,
    "start": "2026-11-28T13:15:06Z",
    "end": "2026-11-28T13:15:06Z",
-   "updated": "2026-11-28T15:23:37Z",
+   "updated": "2026-11-28T17:09:43Z",
    "alert_level": "green",
    "severity_th": "ขนาด 6.7 ลึก 188 กม.",
    "severity_value": 6.7,
