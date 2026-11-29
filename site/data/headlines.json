@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-11-28T13:11:18Z",
+ "updated_at": "2026-11-29T01:14:01Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "ผบ.ทบ.อิหร่านย้ำช่องแคบฮอร์มุซจะปิดต่อไปจนกว่าเตหะรานได้ตามเงื่อนไข",
+   "time": "2026-11-28T22:00:00Z",
+   "source": "https://www.tribuneindia.com/news/iran/iranian-army-chief-asserts-strait-of-hormuz-to-remain-closed-until-tehrans-conditions-are-met",
+   "source_name": "ANI / Tribune India"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "ukraine_russia",
+   "title_th": "รัสเซียและยูเครนโจมตีด้วยโดรนครั้งใหญ่ต่อกัน ขณะเคียฟรอคำตอบข้อเสนอหยุดยิงในทะเลดำ",
+   "time": "2026-11-28T17:04:00Z",
+   "source": "https://www.rferl.org/a/ukraine-black-sea-ceasefire-russia-shipping-exports/33907217.html",
+   "source_name": "RFE/RL"
+  },
+  {
+   "id": "h3",
    "conflict_id": "taiwan_strait",
    "title_th": "ไต้หวันเลือกตั้งท้องถิ่น DPP รักษาเก้าอี้ผู้ว่าการเทศมณฑลผิงตงไว้ได้",
    "time": "2026-11-28T10:00:00Z",
@@ -10,7 +26,7 @@
    "source_name": "Focus Taiwan"
   },
   {
-   "id": "h2",
+   "id": "h4",
    "conflict_id": "gaza_israel",
    "title_th": "หัวหน้าฮามาสชี้การโจมตีของอิสราเอลในกาซายอมรับไม่ได้ กำลังพิจารณาการตอบโต้",
    "time": "2026-11-28T08:00:00Z",
@@ -18,7 +34,7 @@
    "source_name": "Times of Israel"
   },
   {
-   "id": "h3",
+   "id": "h5",
    "conflict_id": "iran_us_israel_war",
    "title_th": "IRGC ระบุเรือบรรทุกน้ำมัน 2 ลำชนทุ่นระเบิดและเกิดไฟไหม้ในช่องแคบฮอร์มุซ",
    "time": "2026-11-28T06:00:00Z",
@@ -26,7 +42,7 @@
    "source_name": "Khaama Press"
   },
   {
-   "id": "h4",
+   "id": "h6",
    "conflict_id": "iran_us_israel_war",
    "title_th": "กองทัพบกอิหร่านอ้างกองทัพเรือคุมน่านน้ำจากช่องแคบฮอร์มุซถึงมหาสมุทรอินเดียตอนเหนือ",
    "time": "2026-11-28T06:00:00Z",
@@ -34,15 +50,15 @@
    "source_name": "ANI"
   },
   {
-   "id": "h5",
-   "conflict_id": "ukraine_russia",
-   "title_th": "รัสเซียโจมตียูเครนข้ามคืนด้วยโดรน 162 ลำ ตรงกับวันรำลึกโฮโลโดมอร์",
-   "time": "2026-11-28T06:00:00Z",
-   "source": "https://thechrissampson.substack.com/p/ukraine-daily-november-28-2026-russia",
-   "source_name": "Ukraine Daily"
+   "id": "h7",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ซาอุฯ ระบุสกัดขีปนาวุธร่อนฮูตีเหนือริยาด ขณะทั้งสองฝ่ายโจมตีตอบโต้กัน",
+   "time": "2026-11-28T03:55:00Z",
+   "source": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-air-defences-destroy-houthi-cruise-missile-over-riyadh",
+   "source_name": "Middle East Eye"
   },
   {
-   "id": "h6",
+   "id": "h8",
    "conflict_id": "economy",
    "title_th": "น้ำมันเบรนต์ปิดสัปดาห์บวกราว 3% ครั้งแรกในเดือน พ.ย. จากความกังวลอุปทานในอ่าวเปอร์เซีย",
    "time": "2026-11-28T00:00:00Z",
@@ -50,15 +66,15 @@
    "source_name": "AP"
   },
   {
-   "id": "h7",
+   "id": "h9",
    "conflict_id": "economy",
-   "title_th": "S&P 500 ปิดสัปดาห์ดีที่สุดนับแต่เดือน เม.ย. 2025 เมื่อกลุ่ม AI ฟื้นตัว",
-   "time": "2026-11-27T21:00:00Z",
-   "source": "https://www.bloomberg.com/news/articles/2026-11-26/asian-stock-futures-signal-gains-oil-climbs-again-markets-wrap",
-   "source_name": "Bloomberg"
+   "title_th": "วอลล์สตรีทปิดพุ่ง S&P 500 บวก 1.6% แตะ 7,297.49 สัปดาห์ที่ดีที่สุดในรอบกว่าหนึ่งปี",
+   "time": "2026-11-27T21:30:00Z",
+   "source": "https://www.manilatimes.net/2026/11/28/business/foreign-business/stocks-jump-to-close-out-an-erratic-week-that-was-also-wall-streets-best-in-more-than-a-year/2479351",
+   "source_name": "AP / Manila Times"
   },
   {
-   "id": "h8",
+   "id": "h10",
    "conflict_id": "iran_us_israel_war",
    "title_th": "โดรนโจมตีคูเวตทำชาวอิตาลีเสียชีวิต 2 คน อิหร่านปฏิเสธ ทรัมป์ว่าสงครามจบเมื่อใดก็ได้",
    "time": "2026-11-27T13:00:00Z",
@@ -66,7 +82,7 @@
    "source_name": "CNBC"
   },
   {
-   "id": "h9",
+   "id": "h11",
    "conflict_id": "thailand",
    "title_th": "ตลาดหลักทรัพย์ไทยเข้มกฎขายชอร์ตหลังหุ้นเทคและ AI ถูกเทขายหนัก",
    "time": "2026-11-27T12:00:00Z",
@@ -74,15 +90,7 @@
    "source_name": "Nation Thailand"
   },
   {
-   "id": "h10",
-   "conflict_id": "world",
-   "title_th": "UN เตือนภาวะอดอยากในตะวันออกกลางแย่ลง จากความขัดแย้งและการตัดงบช่วยเหลือ",
-   "time": "2026-11-27T12:00:00Z",
-   "source": "https://www.thenationalnews.com/news/2026/11/27/un-warns-of-worsening-hunger-in-middle-east-due-to-conflict-and-aid-cuts/",
-   "source_name": "The National"
-  },
-  {
-   "id": "h11",
+   "id": "h12",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "สื่อฮูตีระบุ ซาอุฯ โจมตีทางอากาศในไทซ์ของเยเมน เสียชีวิต 11 คน รวมเด็ก",
    "time": "2026-11-27T10:00:00Z",
@@ -90,7 +98,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h12",
+   "id": "h13",
    "conflict_id": "thailand",
    "title_th": "ทองคำไทยปรับขึ้น 1,400 บาท ตามราคาทองโลกที่มีแรงซื้อกลับ",
    "time": "2026-11-27T08:00:00Z",
@@ -98,20 +106,12 @@
    "source_name": "Nation Thailand"
   },
   {
-   "id": "h13",
+   "id": "h14",
    "conflict_id": "economy",
    "title_th": "Core PCE สูงกว่าคาด 0.1 จุด PCE รวมเพิ่ม 3.8% สูงสุดตั้งแต่ปี 2023",
    "time": "2026-11-27T06:00:00Z",
    "source": "https://247wallst.com/investing/2026/11/27/the-feds-preferred-inflation-gauge-just-hit-a-level-not-seen-since-2023-and-its-bad-news-for-wall-street/",
    "source_name": "24/7 Wall St (อ้างอิง CNBC)"
-  },
-  {
-   "id": "h14",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ซาอุฯ ระบุโดรนฮูตีโจมตีตึกในริยาด บาดเจ็บ 11 คน กองกำลังพันธมิตรประณาม",
-   "time": "2026-11-24T15:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/11/24/saudi-led-coalition-condemns-terrorist-attack-on-tower-in-riyadh",
-   "source_name": "Al Jazeera"
   }
  ]
 }
