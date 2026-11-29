@@ -1,64 +1,88 @@
 {
- "updated_at": "2026-11-29T01:14:01Z",
+ "updated_at": "2026-11-29T13:11:29Z",
  "items": [
   {
    "id": "h1",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "ผบ.ทบ.อิหร่านย้ำช่องแคบฮอร์มุซจะปิดต่อไปจนกว่าเตหะรานได้ตามเงื่อนไข",
-   "time": "2026-11-28T22:00:00Z",
-   "source": "https://www.tribuneindia.com/news/iran/iranian-army-chief-asserts-strait-of-hormuz-to-remain-closed-until-tehrans-conditions-are-met",
-   "source_name": "ANI / Tribune India"
+   "conflict_id": "ukraine_russia",
+   "title_th": "เซเลนสกีระบุยูเครนพร้อมหยุดยิงตามแนวหน้าปัจจุบัน",
+   "time": "2026-11-29T09:03:00Z",
+   "source": "https://kyivindependent.com/",
+   "source_name": "Kyiv Independent"
   },
   {
    "id": "h2",
    "conflict_id": "ukraine_russia",
-   "title_th": "รัสเซียและยูเครนโจมตีด้วยโดรนครั้งใหญ่ต่อกัน ขณะเคียฟรอคำตอบข้อเสนอหยุดยิงในทะเลดำ",
-   "time": "2026-11-28T17:04:00Z",
-   "source": "https://www.rferl.org/a/ukraine-black-sea-ceasefire-russia-shipping-exports/33907217.html",
-   "source_name": "RFE/RL"
+   "title_th": "รัสเซียอ้างยิงโดรนยูเครนตก 1,246 ลำในคืนเดียว ผู้เสียชีวิตอย่างน้อย 10 รายทั่วยูเครน",
+   "time": "2026-11-29T08:00:00Z",
+   "source": "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/",
+   "source_name": "CBS News"
   },
   {
    "id": "h3",
-   "conflict_id": "taiwan_strait",
-   "title_th": "ไต้หวันเลือกตั้งท้องถิ่น DPP รักษาเก้าอี้ผู้ว่าการเทศมณฑลผิงตงไว้ได้",
-   "time": "2026-11-28T10:00:00Z",
-   "source": "https://focustaiwan.tw/politics/202611285002",
-   "source_name": "Focus Taiwan"
+   "conflict_id": "ukraine_russia",
+   "title_th": "รัสเซียโจมตียูเครนเสียชีวิต 3 ราย มอสโกอ้างยึดหมู่บ้านเพิ่ม",
+   "time": "2026-11-29T07:00:00Z",
+   "source": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village",
+   "source_name": "Al Jazeera"
   },
   {
    "id": "h4",
-   "conflict_id": "gaza_israel",
-   "title_th": "หัวหน้าฮามาสชี้การโจมตีของอิสราเอลในกาซายอมรับไม่ได้ กำลังพิจารณาการตอบโต้",
-   "time": "2026-11-28T08:00:00Z",
-   "source": "https://www.timesofisrael.com/liveblog-november-28-2026/",
-   "source_name": "Times of Israel"
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "IRGC ระบุเรือบรรทุกน้ำมัน 2 ลำชนทุ่นระเบิดในช่องแคบฮอร์มุซเมื่อเช้าวันอาทิตย์",
+   "time": "2026-11-29T06:00:00Z",
+   "source": "https://www.koreaherald.com/article/10953046",
+   "source_name": "Korea Herald / dpa"
   },
   {
    "id": "h5",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "IRGC ระบุเรือบรรทุกน้ำมัน 2 ลำชนทุ่นระเบิดและเกิดไฟไหม้ในช่องแคบฮอร์มุซ",
-   "time": "2026-11-28T06:00:00Z",
-   "source": "https://www.khaama.com/iran-two-oil-tankers-naval-mines-strait-hormuz/",
-   "source_name": "Khaama Press"
+   "conflict_id": "thailand",
+   "title_th": "อนุทินเตรียมประกาศห้ามส่งออกสารเคมีที่ใช้ในเหมืองวันจันทร์",
+   "time": "2026-11-29T05:00:00Z",
+   "source": "https://www.bangkokpost.com/thailand/general/3362825/thailand-to-issue-mining-chemical-export-ban-on-monday",
+   "source_name": "Bangkok Post"
   },
   {
    "id": "h6",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "กองทัพบกอิหร่านอ้างกองทัพเรือคุมน่านน้ำจากช่องแคบฮอร์มุซถึงมหาสมุทรอินเดียตอนเหนือ",
-   "time": "2026-11-28T06:00:00Z",
-   "source": "https://aninews.in/news/world/middle-east/iranian-army-claims-control-over-strategic-waters-from-strait-of-hormuz-to-northern-indian-ocean20261128113543/",
-   "source_name": "ANI"
+   "conflict_id": "thailand",
+   "title_th": "อนุทินชวนประเทศ ACMECS ร่วมแก้ปัญหาสารพิษในแม่น้ำ",
+   "time": "2026-11-29T04:00:00Z",
+   "source": "https://www.bangkokpost.com/thailand/general/3362869/anutin-seeks-joint-push-on-river-toxins",
+   "source_name": "Bangkok Post"
   },
   {
    "id": "h7",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ซาอุฯ ระบุสกัดขีปนาวุธร่อนฮูตีเหนือริยาด ขณะทั้งสองฝ่ายโจมตีตอบโต้กัน",
-   "time": "2026-11-28T03:55:00Z",
-   "source": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-air-defences-destroy-houthi-cruise-missile-over-riyadh",
-   "source_name": "Middle East Eye"
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "อิหร่านเตือนจะปิดฮอร์มุซจนกว่าเงื่อนไขจะได้รับการตอบสนอง ท่ามกลางตึงเครียดกับสหรัฐฯ",
+   "time": "2026-11-29T03:00:00Z",
+   "source": "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697",
+   "source_name": "Gulf News"
   },
   {
    "id": "h8",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ซาอุฯ ดักยิงขีปนาวุธฮูตีหลายลูก ขณะฮูตีกล่าวโทษริยาดโจมตีทางอากาศในเยเมน",
+   "time": "2026-11-28T20:00:00Z",
+   "source": "https://arabnews.com/saudi-arabia/saudi-air-defenses-down-four-houthi-missiles-coalition-says-3014357",
+   "source_name": "Arab News"
+  },
+  {
+   "id": "h9",
+   "conflict_id": "gaza_israel",
+   "title_th": "MSF ประณามอิสราเอลโจมตีในกาซา เจ้าหน้าที่ 2 รายเสียชีวิต",
+   "time": "2026-11-28T18:00:00Z",
+   "source": "https://www.pbs.org/newshour/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-middle-east-news",
+   "source_name": "PBS NewsHour / AP"
+  },
+  {
+   "id": "h10",
+   "conflict_id": "thailand",
+   "title_th": "อนุทินสั่งปิดโรงงานขยะอิเล็กทรอนิกส์ปราจีนบุรี เหตุมีใบอนุญาตเพียง 2 จาก 7 แห่ง",
+   "time": "2026-11-28T14:00:00Z",
+   "source": "https://www.nationthailand.com/news/general/40074029",
+   "source_name": "Nation Thailand"
+  },
+  {
+   "id": "h11",
    "conflict_id": "economy",
    "title_th": "น้ำมันเบรนต์ปิดสัปดาห์บวกราว 3% ครั้งแรกในเดือน พ.ย. จากความกังวลอุปทานในอ่าวเปอร์เซีย",
    "time": "2026-11-28T00:00:00Z",
@@ -66,7 +90,7 @@
    "source_name": "AP"
   },
   {
-   "id": "h9",
+   "id": "h12",
    "conflict_id": "economy",
    "title_th": "วอลล์สตรีทปิดพุ่ง S&P 500 บวก 1.6% แตะ 7,297.49 สัปดาห์ที่ดีที่สุดในรอบกว่าหนึ่งปี",
    "time": "2026-11-27T21:30:00Z",
@@ -74,36 +98,12 @@
    "source_name": "AP / Manila Times"
   },
   {
-   "id": "h10",
+   "id": "h13",
    "conflict_id": "iran_us_israel_war",
    "title_th": "โดรนโจมตีคูเวตทำชาวอิตาลีเสียชีวิต 2 คน อิหร่านปฏิเสธ ทรัมป์ว่าสงครามจบเมื่อใดก็ได้",
    "time": "2026-11-27T13:00:00Z",
    "source": "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html",
    "source_name": "CNBC"
-  },
-  {
-   "id": "h11",
-   "conflict_id": "thailand",
-   "title_th": "ตลาดหลักทรัพย์ไทยเข้มกฎขายชอร์ตหลังหุ้นเทคและ AI ถูกเทขายหนัก",
-   "time": "2026-11-27T12:00:00Z",
-   "source": "https://www.nationthailand.com/",
-   "source_name": "Nation Thailand"
-  },
-  {
-   "id": "h12",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "สื่อฮูตีระบุ ซาอุฯ โจมตีทางอากาศในไทซ์ของเยเมน เสียชีวิต 11 คน รวมเด็ก",
-   "time": "2026-11-27T10:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/11/27/saudi-strike-kills-11-civilians-in-yemens-taiz-houthi-media",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h13",
-   "conflict_id": "thailand",
-   "title_th": "ทองคำไทยปรับขึ้น 1,400 บาท ตามราคาทองโลกที่มีแรงซื้อกลับ",
-   "time": "2026-11-27T08:00:00Z",
-   "source": "https://www.nationthailand.com/business/trading-investment/40074011",
-   "source_name": "Nation Thailand"
   },
   {
    "id": "h14",
