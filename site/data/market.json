@@ -1,35 +1,35 @@
 {
- "updated_at": "2026-11-30T06:34:00Z",
- "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 30 พ.ย. 2569 13:34 น. · ราคาระหว่างวัน: Brent, WTI, ทองคำ spot, DXY, ดอลลาร์/บาท, ยีลด์ 10 ปี · ราคาปิดล่าสุด: S&P 500, Nasdaq 100, VIX, SET, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 18 · ใช้แหล่งสำรอง: S&P 500, Nasdaq 100, VIX",
+ "updated_at": "2026-11-30T07:21:18Z",
+ "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 30 พ.ย. 2569 14:21 น. · ราคาระหว่างวัน: Brent, WTI, ทองคำ spot, DXY, ดอลลาร์/บาท, ยีลด์ 10 ปี · ราคาปิดล่าสุด: S&P 500, Nasdaq 100, VIX, SET, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 18 · ใช้แหล่งสำรอง: S&P 500, Nasdaq 100, VIX, Nikkei 225",
  "items": [
   {
    "key": "brent",
    "label_th": "น้ำมัน Brent",
-   "value": "96.62",
+   "value": "96.61",
    "unit": "$/บาร์เรล",
-   "change_th": "+1.24% (+1.18) จากปิดก่อนหน้า",
+   "change_th": "+1.23% (+1.17) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-11-30T06:23:55Z",
+   "as_of": "2026-11-30T07:11:17Z",
    "source": "https://www.cnbc.com/quotes/@LCO.1"
   },
   {
    "key": "wti",
    "label_th": "น้ำมัน WTI",
-   "value": "84.41",
+   "value": "84.32",
    "unit": "$/บาร์เรล",
-   "change_th": "+1.60% (+1.33) จากปิดก่อนหน้า",
+   "change_th": "+1.49% (+1.24) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-11-30T06:23:55Z",
+   "as_of": "2026-11-30T07:11:09Z",
    "source": "https://www.cnbc.com/quotes/@CL.1"
   },
   {
    "key": "gold",
    "label_th": "ทองคำ (spot)",
-   "value": "3659.26",
+   "value": "3666.01",
    "unit": "$/ออนซ์",
-   "change_th": "+0.22% (+8.20) จากปิดก่อนหน้า",
+   "change_th": "+0.41% (+14.95) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-11-30T06:34:00Z",
+   "as_of": "2026-11-30T07:21:18Z",
    "source": "https://www.swissquote.com/"
   },
   {
@@ -47,11 +47,11 @@
   {
    "key": "dxy",
    "label_th": "ดัชนีดอลลาร์ (DXY)",
-   "value": "104.204",
+   "value": "104.181",
    "unit": "จุด",
-   "change_th": "+0.18% (+0.190) จากปิดก่อนหน้า",
+   "change_th": "+0.16% (+0.167) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-11-30T06:33:54Z",
+   "as_of": "2026-11-30T07:21:14Z",
    "source": "https://www.cnbc.com/quotes/.DXY"
   },
   {
@@ -77,31 +77,31 @@
   {
    "key": "btc",
    "label_th": "Bitcoin",
-   "value": "60090",
+   "value": "59945",
    "unit": "$",
-   "change_th": "+1.03% (+614) ใน 24 ชม.",
+   "change_th": "+0.82% (+488) ใน 24 ชม.",
    "trend": "up",
-   "as_of": "2026-11-30T06:32:53Z",
+   "as_of": "2026-11-30T07:20:22Z",
    "source": "https://www.coingecko.com/en/coins/bitcoin"
   },
   {
    "key": "usdthb",
    "label_th": "ดอลลาร์/บาท",
-   "value": "33.830",
+   "value": "33.810",
    "unit": "บาท/$",
-   "change_th": "−0.21% (−0.070) จากปิดก่อนหน้า",
+   "change_th": "−0.27% (−0.090) จากปิดก่อนหน้า",
    "trend": "down",
-   "as_of": "2026-11-30T06:33:00Z",
+   "as_of": "2026-11-30T07:21:00Z",
    "source": "https://www.cnbc.com/quotes/THB="
   },
   {
    "key": "us10y",
    "label_th": "ยีลด์พันธบัตรสหรัฐ 10 ปี",
-   "value": "4.950",
+   "value": "4.948",
    "unit": "%",
-   "change_th": "+1.6 bp จากปิดก่อนหน้า",
+   "change_th": "+1.4 bp จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-11-30T06:30:55Z",
+   "as_of": "2026-11-30T07:21:11Z",
    "source": "https://www.cnbc.com/quotes/US10Y"
   },
   {
@@ -117,11 +117,11 @@
   {
    "key": "set",
    "label_th": "ดัชนี SET",
-   "value": "1475.48",
+   "value": "1471.97",
    "unit": "จุด",
-   "change_th": "ปิดภาคเช้า 30 พ.ย. +2.44% (+35.19)",
+   "change_th": "ปิดภาคเช้า 30 พ.ย. +2.20% (+31.68)",
    "trend": "up",
-   "as_of": "2026-11-30T05:30:03Z",
+   "as_of": "2026-11-30T07:06:21Z",
    "source": "https://www.cnbc.com/quotes/.SETI"
   },
   {
@@ -131,8 +131,8 @@
    "unit": "จุด",
    "change_th": "ปิด 30 พ.ย. +2.32% (+1,359.64)",
    "trend": "up",
-   "as_of": "2026-11-30T06:30:00Z",
-   "source": "https://indexes.nikkei.co.jp/en/nkave"
+   "as_of": "2026-11-30T06:45:03Z",
+   "source": "https://finance.yahoo.com/quote/^N225/"
   }
  ]
 }
