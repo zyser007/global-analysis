@@ -1,18 +1,18 @@
 {
- "updated": "2026-11-30T02:21:53Z",
- "checked": "2026-11-30T02:21:53Z",
+ "updated": "2026-11-30T03:20:01Z",
+ "checked": "2026-11-30T03:20:01Z",
  "ok": true,
  "message_th": "",
  "feeds": {
   "gdacs": {
    "ok": true,
-   "fetched": "2026-11-30T02:21:53Z",
+   "fetched": "2026-11-30T03:20:01Z",
    "count": 4,
    "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;WF;DR&alertlevel=orange;red&fromDate=2026-10-16&toDate=2026-12-01&pagesize=100&pagenumber=1"
   },
   "usgs": {
    "ok": true,
-   "fetched": "2026-11-30T02:21:53Z",
+   "fetched": "2026-11-30T03:20:01Z",
    "count": 5,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson"
   }
@@ -169,7 +169,7 @@
    "lon": -118.4703,
    "start": "2026-11-28T19:41:21Z",
    "end": "2026-11-28T19:41:21Z",
-   "updated": "2026-11-30T02:18:43Z",
+   "updated": "2026-11-30T03:09:19Z",
    "alert_level": "green",
    "severity_th": "ขนาด 4.5 ลึก 13 กม.",
    "severity_value": 4.5,
@@ -190,7 +190,7 @@
    "lon": -118.4598,
    "start": "2026-11-28T17:30:29Z",
    "end": "2026-11-28T17:30:29Z",
-   "updated": "2026-11-30T02:14:15Z",
+   "updated": "2026-11-30T03:04:58Z",
    "alert_level": "green",
    "severity_th": "ขนาด 5.0 ลึก 13 กม.",
    "severity_value": 5.01,
@@ -239,22 +239,24 @@
    "source_name": "USGS"
   },
   {
-   "id": "usgs-us6000ucvm",
+   "id": "usgs-attpaoox",
    "type": "earthquake",
-   "title_th": "แผ่นดินไหวขนาด 6.5 บริเวณวานูอาตู",
-   "country": "",
-   "country_th": "วานูอาตู",
-   "countries": [],
-   "lat": -13.5846,
-   "lon": 172.2672,
-   "start": "2026-11-23T02:40:58Z",
-   "end": "2026-11-23T02:40:58Z",
-   "updated": "2026-11-24T02:50:11Z",
-   "alert_level": "green",
-   "severity_th": "ขนาด 6.5 ลึก 598 กม.",
-   "severity_value": 6.5,
+   "title_th": "แผ่นดินไหวขนาด 7.5 ในสหรัฐฯ",
+   "country": "United States",
+   "country_th": "สหรัฐฯ",
+   "countries": [
+    "United States"
+   ],
+   "lat": 51.623,
+   "lon": 176.986,
+   "start": "2026-11-30T03:07:45Z",
+   "end": "2026-11-30T03:07:45Z",
+   "updated": "2026-11-30T03:18:02Z",
+   "alert_level": null,
+   "severity_th": "ขนาด 7.5 ลึก 31 กม.",
+   "severity_value": 7.5,
    "severity_unit": "M",
-   "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucvm",
+   "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/attpaoox",
    "source_name": "USGS"
   }
  ]
