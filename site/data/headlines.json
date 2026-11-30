@@ -1,8 +1,56 @@
 {
- "updated_at": "2026-11-30T01:14:54Z",
+ "updated_at": "2026-11-30T13:15:03Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "อาร์ชีระบุข้อเสนอ “สองวัน” เปิดช่องแคบฮอร์มุซอยู่บนโต๊ะ ขณะ IRGC อ้างเรือบรรทุกน้ำมัน 3 ลำชนทุ่นระเบิด",
+   "time": "2026-11-30T09:00:00Z",
+   "source": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "IRGC อ้างเรือบรรทุกน้ำมันลำที่ 3 ชนทุ่นระเบิดใกล้เกาะกานัมในช่องแคบฮอร์มุซ",
+   "time": "2026-11-30T07:00:00Z",
+   "source": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+   "source_name": "CNBC"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "economy",
+   "title_th": "ตลาดหุ้นโลกและฟิวเจอร์สสหรัฐปรับขึ้น หลังวอลล์สตรีทฟื้นตัวจากความผันผวนหุ้น AI",
+   "time": "2026-11-30T06:20:00Z",
+   "source": "https://bnnbloomberg.ca/markets/dow-jones/2026/11/30/world-stocks-advance-following-last-weeks-recovery-on-wall-street",
+   "source_name": "AP / BNN Bloomberg"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ฮูตีอ้างโจมตีท่าเรือเจดดาห์และเป้าหมายก๊าซ-ทหารในซาอุฯ เพื่อตอบโต้การโจมตีในเยเมน",
+   "time": "2026-11-30T05:00:00Z",
+   "source": "https://www.scmp.com/news/world/middle-east/article/3376214/houthis-say-they-struck-jeddah-port-saudi-gas-and-military-targets",
+   "source_name": "SCMP"
+  },
+  {
+   "id": "h5",
+   "conflict_id": "disaster",
+   "title_th": "แผ่นดินไหวขนาด 7.4 เกาะแรต หมู่เกาะอะลูเชียน มีการออกประกาศเตือนสึนามิ",
+   "time": "2026-11-30T03:08:00Z",
+   "source": "https://www.tsunami.gov/events/PHEB/2026/11/30/26334000/2/WEPA40/WEPA40.txt",
+   "source_name": "NOAA Tsunami Warning Center"
+  },
+  {
+   "id": "h6",
+   "conflict_id": "taiwan_strait",
+   "title_th": "เลือกตั้งท้องถิ่นไต้หวัน DPP ได้ที่นั่งนายกเทศมนตรี-หัวหน้าเทศมณฑล 10 แห่ง ขณะ KMT เสียไถจง",
+   "time": "2026-11-30T00:00:00Z",
+   "source": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868623",
+   "source_name": "Taipei Times"
+  },
+  {
+   "id": "h7",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "กองกำลังพันธมิตรนำซาอุฯ โจมตีเป้าหมายฮูตี ขณะฮูตีขู่โจมตีท่าเรือสำคัญริมทะเลแดง",
    "time": "2026-11-29T18:00:00Z",
@@ -10,15 +58,7 @@
    "source_name": "CNBC"
   },
   {
-   "id": "h2",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ปากีสถานส่งทหารไปซาอุดีอาระเบีย ขณะฮูตีขู่ท่าเรือทะเลแดง",
-   "time": "2026-11-29T15:00:00Z",
-   "source": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
-   "source_name": "France 24"
-  },
-  {
-   "id": "h3",
+   "id": "h8",
    "conflict_id": "gaza_israel",
    "title_th": "อิสราเอลอนุมัติส่งกองกำลังเสถียรภาพนานาชาติเข้ากาซาแบบนำร่อง เพื่อลดอาวุธฮามาส",
    "time": "2026-11-29T14:00:00Z",
@@ -26,15 +66,7 @@
    "source_name": "Arab News"
   },
   {
-   "id": "h4",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "ผบ.ทัพเรืออิหร่านประกาศช่องแคบฮอร์มุซจะปิดต่อไปจนกว่าฝ่ายตรงข้ามให้ความเคารพ",
-   "time": "2026-11-29T12:00:00Z",
-   "source": "https://www.iranintl.com/en/202611298145",
-   "source_name": "Iran International"
-  },
-  {
-   "id": "h5",
+   "id": "h9",
    "conflict_id": "ukraine_russia",
    "title_th": "ยูเครนโจมตีฐานหน่วยโดรนรูบิคอนของรัสเซียในซาปอริเซียที่ถูกยึดครอง",
    "time": "2026-11-29T10:00:00Z",
@@ -42,39 +74,15 @@
    "source_name": "Kyiv Independent"
   },
   {
-   "id": "h6",
+   "id": "h10",
    "conflict_id": "ukraine_russia",
    "title_th": "เซเลนสกีระบุยูเครนพร้อมหยุดยิงตามแนวหน้าปัจจุบัน",
    "time": "2026-11-29T09:03:00Z",
-   "source": "https://kyivindependent.com/",
+   "source": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
    "source_name": "Kyiv Independent"
   },
   {
-   "id": "h7",
-   "conflict_id": "ukraine_russia",
-   "title_th": "รัสเซียอ้างยิงโดรนยูเครนตก 1,246 ลำในคืนเดียว ผู้เสียชีวิตอย่างน้อย 10 รายทั่วยูเครน",
-   "time": "2026-11-29T08:00:00Z",
-   "source": "https://www.cbsnews.com/news/russia-ukraine-war-deaths-drones-near-record/",
-   "source_name": "CBS News"
-  },
-  {
-   "id": "h8",
-   "conflict_id": "ukraine_russia",
-   "title_th": "รัสเซียโจมตียูเครนเสียชีวิต 3 ราย มอสโกอ้างยึดหมู่บ้านเพิ่ม",
-   "time": "2026-11-29T07:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h9",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "IRGC ระบุเรือบรรทุกน้ำมัน 2 ลำชนทุ่นระเบิดในช่องแคบฮอร์มุซเมื่อเช้าวันอาทิตย์",
-   "time": "2026-11-29T06:00:00Z",
-   "source": "https://www.koreaherald.com/article/10953046",
-   "source_name": "Korea Herald / dpa"
-  },
-  {
-   "id": "h10",
+   "id": "h11",
    "conflict_id": "thailand",
    "title_th": "อนุทินเตรียมประกาศห้ามส่งออกสารเคมีที่ใช้ในเหมืองวันจันทร์",
    "time": "2026-11-29T05:00:00Z",
@@ -82,31 +90,7 @@
    "source_name": "Bangkok Post"
   },
   {
-   "id": "h11",
-   "conflict_id": "thailand",
-   "title_th": "อนุทินเยือนฮานอย ไทยเตรียมเป็นประธานกลุ่มแม่โขงปี 2570-71",
-   "time": "2026-11-29T04:30:00Z",
-   "source": "https://www.nationthailand.com/news/asean/40074034",
-   "source_name": "Nation Thailand"
-  },
-  {
    "id": "h12",
-   "conflict_id": "thailand",
-   "title_th": "อนุทินชวนประเทศ ACMECS ร่วมแก้ปัญหาสารพิษในแม่น้ำ",
-   "time": "2026-11-29T04:00:00Z",
-   "source": "https://www.bangkokpost.com/thailand/general/3362869/anutin-seeks-joint-push-on-river-toxins",
-   "source_name": "Bangkok Post"
-  },
-  {
-   "id": "h13",
-   "conflict_id": "economy",
-   "title_th": "น้ำมันเบรนต์ปิดสัปดาห์บวกราว 3% ครั้งแรกในเดือน พ.ย. จากความกังวลอุปทานในอ่าวเปอร์เซีย",
-   "time": "2026-11-28T00:00:00Z",
-   "source": "https://www.hawaiitribune-herald.com/2026/11/28/nation-world-news/oil-notches-first-weekly-gain-in-november-on-supply-fears/",
-   "source_name": "AP"
-  },
-  {
-   "id": "h14",
    "conflict_id": "economy",
    "title_th": "วอลล์สตรีทปิดพุ่ง S&P 500 บวก 1.6% แตะ 7,297.49 สัปดาห์ที่ดีที่สุดในรอบกว่าหนึ่งปี",
    "time": "2026-11-27T21:30:00Z",
