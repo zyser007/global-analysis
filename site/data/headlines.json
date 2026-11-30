@@ -1,8 +1,48 @@
 {
- "updated_at": "2026-11-29T13:11:29Z",
+ "updated_at": "2026-11-30T01:14:54Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "กองกำลังพันธมิตรนำซาอุฯ โจมตีเป้าหมายฮูตี ขณะฮูตีขู่โจมตีท่าเรือสำคัญริมทะเลแดง",
+   "time": "2026-11-29T18:00:00Z",
+   "source": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+   "source_name": "CNBC"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ปากีสถานส่งทหารไปซาอุดีอาระเบีย ขณะฮูตีขู่ท่าเรือทะเลแดง",
+   "time": "2026-11-29T15:00:00Z",
+   "source": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
+   "source_name": "France 24"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "gaza_israel",
+   "title_th": "อิสราเอลอนุมัติส่งกองกำลังเสถียรภาพนานาชาติเข้ากาซาแบบนำร่อง เพื่อลดอาวุธฮามาส",
+   "time": "2026-11-29T14:00:00Z",
+   "source": "https://www.arabnews.com/middle-east/israel-approves-pilot-deployment-of-gaza-stabilization-force-3014525",
+   "source_name": "Arab News"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "ผบ.ทัพเรืออิหร่านประกาศช่องแคบฮอร์มุซจะปิดต่อไปจนกว่าฝ่ายตรงข้ามให้ความเคารพ",
+   "time": "2026-11-29T12:00:00Z",
+   "source": "https://www.iranintl.com/en/202611298145",
+   "source_name": "Iran International"
+  },
+  {
+   "id": "h5",
+   "conflict_id": "ukraine_russia",
+   "title_th": "ยูเครนโจมตีฐานหน่วยโดรนรูบิคอนของรัสเซียในซาปอริเซียที่ถูกยึดครอง",
+   "time": "2026-11-29T10:00:00Z",
+   "source": "https://kyivindependent.com/ukraine-war-latest-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
+   "source_name": "Kyiv Independent"
+  },
+  {
+   "id": "h6",
    "conflict_id": "ukraine_russia",
    "title_th": "เซเลนสกีระบุยูเครนพร้อมหยุดยิงตามแนวหน้าปัจจุบัน",
    "time": "2026-11-29T09:03:00Z",
@@ -10,7 +50,7 @@
    "source_name": "Kyiv Independent"
   },
   {
-   "id": "h2",
+   "id": "h7",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียอ้างยิงโดรนยูเครนตก 1,246 ลำในคืนเดียว ผู้เสียชีวิตอย่างน้อย 10 รายทั่วยูเครน",
    "time": "2026-11-29T08:00:00Z",
@@ -18,7 +58,7 @@
    "source_name": "CBS News"
   },
   {
-   "id": "h3",
+   "id": "h8",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียโจมตียูเครนเสียชีวิต 3 ราย มอสโกอ้างยึดหมู่บ้านเพิ่ม",
    "time": "2026-11-29T07:00:00Z",
@@ -26,7 +66,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h4",
+   "id": "h9",
    "conflict_id": "iran_us_israel_war",
    "title_th": "IRGC ระบุเรือบรรทุกน้ำมัน 2 ลำชนทุ่นระเบิดในช่องแคบฮอร์มุซเมื่อเช้าวันอาทิตย์",
    "time": "2026-11-29T06:00:00Z",
@@ -34,7 +74,7 @@
    "source_name": "Korea Herald / dpa"
   },
   {
-   "id": "h5",
+   "id": "h10",
    "conflict_id": "thailand",
    "title_th": "อนุทินเตรียมประกาศห้ามส่งออกสารเคมีที่ใช้ในเหมืองวันจันทร์",
    "time": "2026-11-29T05:00:00Z",
@@ -42,7 +82,15 @@
    "source_name": "Bangkok Post"
   },
   {
-   "id": "h6",
+   "id": "h11",
+   "conflict_id": "thailand",
+   "title_th": "อนุทินเยือนฮานอย ไทยเตรียมเป็นประธานกลุ่มแม่โขงปี 2570-71",
+   "time": "2026-11-29T04:30:00Z",
+   "source": "https://www.nationthailand.com/news/asean/40074034",
+   "source_name": "Nation Thailand"
+  },
+  {
+   "id": "h12",
    "conflict_id": "thailand",
    "title_th": "อนุทินชวนประเทศ ACMECS ร่วมแก้ปัญหาสารพิษในแม่น้ำ",
    "time": "2026-11-29T04:00:00Z",
@@ -50,39 +98,7 @@
    "source_name": "Bangkok Post"
   },
   {
-   "id": "h7",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "อิหร่านเตือนจะปิดฮอร์มุซจนกว่าเงื่อนไขจะได้รับการตอบสนอง ท่ามกลางตึงเครียดกับสหรัฐฯ",
-   "time": "2026-11-29T03:00:00Z",
-   "source": "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697",
-   "source_name": "Gulf News"
-  },
-  {
-   "id": "h8",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ซาอุฯ ดักยิงขีปนาวุธฮูตีหลายลูก ขณะฮูตีกล่าวโทษริยาดโจมตีทางอากาศในเยเมน",
-   "time": "2026-11-28T20:00:00Z",
-   "source": "https://arabnews.com/saudi-arabia/saudi-air-defenses-down-four-houthi-missiles-coalition-says-3014357",
-   "source_name": "Arab News"
-  },
-  {
-   "id": "h9",
-   "conflict_id": "gaza_israel",
-   "title_th": "MSF ประณามอิสราเอลโจมตีในกาซา เจ้าหน้าที่ 2 รายเสียชีวิต",
-   "time": "2026-11-28T18:00:00Z",
-   "source": "https://www.pbs.org/newshour/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-middle-east-news",
-   "source_name": "PBS NewsHour / AP"
-  },
-  {
-   "id": "h10",
-   "conflict_id": "thailand",
-   "title_th": "อนุทินสั่งปิดโรงงานขยะอิเล็กทรอนิกส์ปราจีนบุรี เหตุมีใบอนุญาตเพียง 2 จาก 7 แห่ง",
-   "time": "2026-11-28T14:00:00Z",
-   "source": "https://www.nationthailand.com/news/general/40074029",
-   "source_name": "Nation Thailand"
-  },
-  {
-   "id": "h11",
+   "id": "h13",
    "conflict_id": "economy",
    "title_th": "น้ำมันเบรนต์ปิดสัปดาห์บวกราว 3% ครั้งแรกในเดือน พ.ย. จากความกังวลอุปทานในอ่าวเปอร์เซีย",
    "time": "2026-11-28T00:00:00Z",
@@ -90,28 +106,12 @@
    "source_name": "AP"
   },
   {
-   "id": "h12",
+   "id": "h14",
    "conflict_id": "economy",
    "title_th": "วอลล์สตรีทปิดพุ่ง S&P 500 บวก 1.6% แตะ 7,297.49 สัปดาห์ที่ดีที่สุดในรอบกว่าหนึ่งปี",
    "time": "2026-11-27T21:30:00Z",
    "source": "https://www.manilatimes.net/2026/11/28/business/foreign-business/stocks-jump-to-close-out-an-erratic-week-that-was-also-wall-streets-best-in-more-than-a-year/2479351",
    "source_name": "AP / Manila Times"
-  },
-  {
-   "id": "h13",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "โดรนโจมตีคูเวตทำชาวอิตาลีเสียชีวิต 2 คน อิหร่านปฏิเสธ ทรัมป์ว่าสงครามจบเมื่อใดก็ได้",
-   "time": "2026-11-27T13:00:00Z",
-   "source": "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html",
-   "source_name": "CNBC"
-  },
-  {
-   "id": "h14",
-   "conflict_id": "economy",
-   "title_th": "Core PCE สูงกว่าคาด 0.1 จุด PCE รวมเพิ่ม 3.8% สูงสุดตั้งแต่ปี 2023",
-   "time": "2026-11-27T06:00:00Z",
-   "source": "https://247wallst.com/investing/2026/11/27/the-feds-preferred-inflation-gauge-just-hit-a-level-not-seen-since-2023-and-its-bad-news-for-wall-street/",
-   "source_name": "24/7 Wall St (อ้างอิง CNBC)"
   }
  ]
 }
