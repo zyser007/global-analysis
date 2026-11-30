@@ -1,19 +1,19 @@
 {
- "updated": "2026-11-30T13:16:56Z",
- "checked": "2026-11-30T13:16:56Z",
+ "updated": "2026-11-30T14:16:51Z",
+ "checked": "2026-11-30T14:16:51Z",
  "ok": true,
  "message_th": "",
  "feeds": {
   "gdacs": {
    "ok": true,
-   "fetched": "2026-11-30T13:16:56Z",
+   "fetched": "2026-11-30T14:16:51Z",
    "count": 4,
    "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;WF;DR&alertlevel=orange;red&fromDate=2026-10-16&toDate=2026-12-01&pagesize=100&pagenumber=1"
   },
   "usgs": {
    "ok": true,
-   "fetched": "2026-11-30T13:16:56Z",
-   "count": 5,
+   "fetched": "2026-11-30T14:16:51Z",
+   "count": 6,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson"
   }
  },
@@ -157,6 +157,27 @@
    "source_name": "GDACS"
   },
   {
+   "id": "usgs-us6000uei4",
+   "type": "earthquake",
+   "title_th": "แผ่นดินไหวขนาด 6.8 ในเม็กซิโก",
+   "country": "Mexico",
+   "country_th": "เม็กซิโก",
+   "countries": [
+    "Mexico"
+   ],
+   "lat": 16.4862,
+   "lon": -93.5133,
+   "start": "2026-11-30T13:36:01Z",
+   "end": "2026-11-30T13:36:01Z",
+   "updated": "2026-11-30T14:13:49Z",
+   "alert_level": "green",
+   "severity_th": "ขนาด 6.8 ลึก 145 กม.",
+   "severity_value": 6.8,
+   "severity_unit": "M",
+   "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
+   "source_name": "USGS"
+  },
+  {
    "id": "usgs-us6000uee5",
    "type": "earthquake",
    "title_th": "แผ่นดินไหวขนาด 7.4 ในสหรัฐฯ",
@@ -190,7 +211,7 @@
    "lon": -118.4703,
    "start": "2026-11-28T19:41:21Z",
    "end": "2026-11-28T19:41:21Z",
-   "updated": "2026-11-30T12:21:43Z",
+   "updated": "2026-11-30T13:31:14Z",
    "alert_level": "green",
    "severity_th": "ขนาด 4.5 ลึก 13 กม.",
    "severity_value": 4.5,
@@ -211,7 +232,7 @@
    "lon": -118.4598,
    "start": "2026-11-28T17:30:29Z",
    "end": "2026-11-28T17:30:29Z",
-   "updated": "2026-11-30T13:02:02Z",
+   "updated": "2026-11-30T13:59:44Z",
    "alert_level": "green",
    "severity_th": "ขนาด 5.0 ลึก 13 กม.",
    "severity_value": 5.01,
