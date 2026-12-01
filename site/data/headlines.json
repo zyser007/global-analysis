@@ -1,8 +1,96 @@
 {
- "updated_at": "2026-11-30T13:15:03Z",
+ "updated_at": "2026-12-01T13:18:15Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "ukraine_russia",
+   "title_th": "รัสเซียยิงขีปนาวุธ-โดรนใส่เคียฟและเมืองอื่น ตายอย่างน้อย 5 เจ็บกว่า 20 ราย",
+   "time": "2026-12-01T10:00:00Z",
+   "source": "https://www.rferl.org/a/russia-launches-ballistic-missile-and-drone-attack-on-ukraine/33909093.html",
+   "source_name": "RFE/RL"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "economy",
+   "title_th": "ผลตอบแทนพันธบัตรสหรัฐ 10 ปีขยับขึ้นใกล้ 5% ก่อนข้อมูล JOLTS และรายงานจ้างงานวันศุกร์",
+   "time": "2026-12-01T09:30:00Z",
+   "source": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html",
+   "source_name": "CNBC"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ฮูตียิงขีปนาวุธร่อน 2 ลูกและโดรนหลายลำมุ่งริยาด ตามรายงานกองกำลังพันธมิตรนำซาอุฯ",
+   "time": "2026-12-01T09:00:00Z",
+   "source": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+   "source_name": "CNBC"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "IRGC ระบุเรือบรรทุกน้ำมัน 3 ลำชนทุ่นระเบิดขณะพยายามออกจากช่องแคบฮอร์มุซ เกิดระเบิดและไฟไหม้",
+   "time": "2026-12-01T08:00:00Z",
+   "source": "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm",
+   "source_name": "Insurance Journal (Reuters)"
+  },
+  {
+   "id": "h5",
+   "conflict_id": "gaza_israel",
+   "title_th": "IDF ประกาศสร้างแนวป้องกันตามเส้นเหลืองในกาซาตอนใต้เสร็จสิ้น",
+   "time": "2026-12-01T08:00:00Z",
+   "source": "https://www.jpost.com/israel-news/defense-news/article-916699",
+   "source_name": "Jerusalem Post"
+  },
+  {
+   "id": "h6",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "อิหร่านขยายการโจมตีเรือในฮอร์มุซ เล็งเครือข่ายเรือลากจูงที่ช่วยให้น้ำมันไหลออกจากอ่าวเปอร์เซีย",
+   "time": "2026-12-01T07:00:00Z",
+   "source": "https://politicalwire.com/2026/12/01/iran-attacks-the-fleet-of-tugboats-keeping-hormuz-open/",
+   "source_name": "Political Wire"
+  },
+  {
+   "id": "h7",
+   "conflict_id": "economy",
+   "title_th": "หุ้นยุโรปและเอเชียเปิดเดือนธันวาคมบวก ดอลลาร์อ่อนจากระดับสูงสุดรอบ 20 เดือน จับตา Fed และ AI",
+   "time": "2026-12-01T06:30:00Z",
+   "source": "https://www.marketscreener.com/news/stocks-start-december-higher-as-dollar-eases-fed-and-ai-in-focus-ce7851dfda8af621",
+   "source_name": "Reuters / MarketScreener"
+  },
+  {
+   "id": "h8",
+   "conflict_id": "world",
+   "title_th": "จีนขยายนโยบายยกเว้นวีซ่าให้ 49 ประเทศไปจนถึง 31 ธ.ค. 2571",
+   "time": "2026-12-01T06:00:00Z",
+   "source": "https://visasnews.com/en/china-extends-visa-free-entry-for-49-countries-through-december-31-2028/",
+   "source_name": "VisasNews"
+  },
+  {
+   "id": "h9",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "โดรนฮูตีโจมตีสถานีก๊าซในซาอุฯ ตะวันตกเฉียงใต้ ขณะรายงานขีปนาวุธฮูตีสังหารทหารเยเมน 60 นายในแดนซาอุฯ",
+   "time": "2026-12-01T03:00:00Z",
+   "source": "https://gulfnews.com/world/mena/middle-east-conflict-saudi-arabia-reports-houthi-drone-attack-on-gas-plant-as-oil-prices-edge-higher-1.500766886",
+   "source_name": "Gulf News"
+  },
+  {
+   "id": "h10",
+   "conflict_id": "thailand",
+   "title_th": "ราคาทองไทยร่วง 850 บาท แท่งขายออก 57,950 บาท กดดันจากดอลลาร์ ผลตอบแทนพันธบัตร และน้ำมัน",
+   "time": "2026-12-01T03:00:00Z",
+   "source": "https://www.newsminimalist.com/articles/thai-gold-prices-drop-850-baht-as-dollar-yields-oil-pressure-market-8c0c2bd2",
+   "source_name": "News Minimalist"
+  },
+  {
+   "id": "h11",
+   "conflict_id": "thailand",
+   "title_th": "บางจากปิดโรงกลั่นกรุงเทพถึง 8 ม.ค. หลังเกิดเพลิงไหม้",
+   "time": "2026-12-01T01:00:00Z",
+   "source": "https://www.bangkokpost.com/business",
+   "source_name": "Bangkok Post"
+  },
+  {
+   "id": "h12",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อาร์ชีระบุข้อเสนอ “สองวัน” เปิดช่องแคบฮอร์มุซอยู่บนโต๊ะ ขณะ IRGC อ้างเรือบรรทุกน้ำมัน 3 ลำชนทุ่นระเบิด",
    "time": "2026-11-30T09:00:00Z",
@@ -10,31 +98,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h2",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "IRGC อ้างเรือบรรทุกน้ำมันลำที่ 3 ชนทุ่นระเบิดใกล้เกาะกานัมในช่องแคบฮอร์มุซ",
-   "time": "2026-11-30T07:00:00Z",
-   "source": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
-   "source_name": "CNBC"
-  },
-  {
-   "id": "h3",
-   "conflict_id": "economy",
-   "title_th": "ตลาดหุ้นโลกและฟิวเจอร์สสหรัฐปรับขึ้น หลังวอลล์สตรีทฟื้นตัวจากความผันผวนหุ้น AI",
-   "time": "2026-11-30T06:20:00Z",
-   "source": "https://bnnbloomberg.ca/markets/dow-jones/2026/11/30/world-stocks-advance-following-last-weeks-recovery-on-wall-street",
-   "source_name": "AP / BNN Bloomberg"
-  },
-  {
-   "id": "h4",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ฮูตีอ้างโจมตีท่าเรือเจดดาห์และเป้าหมายก๊าซ-ทหารในซาอุฯ เพื่อตอบโต้การโจมตีในเยเมน",
-   "time": "2026-11-30T05:00:00Z",
-   "source": "https://www.scmp.com/news/world/middle-east/article/3376214/houthis-say-they-struck-jeddah-port-saudi-gas-and-military-targets",
-   "source_name": "SCMP"
-  },
-  {
-   "id": "h5",
+   "id": "h13",
    "conflict_id": "disaster",
    "title_th": "แผ่นดินไหวขนาด 7.4 เกาะแรต หมู่เกาะอะลูเชียน มีการออกประกาศเตือนสึนามิ",
    "time": "2026-11-30T03:08:00Z",
@@ -42,60 +106,12 @@
    "source_name": "NOAA Tsunami Warning Center"
   },
   {
-   "id": "h6",
-   "conflict_id": "taiwan_strait",
-   "title_th": "เลือกตั้งท้องถิ่นไต้หวัน DPP ได้ที่นั่งนายกเทศมนตรี-หัวหน้าเทศมณฑล 10 แห่ง ขณะ KMT เสียไถจง",
-   "time": "2026-11-30T00:00:00Z",
-   "source": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868623",
-   "source_name": "Taipei Times"
-  },
-  {
-   "id": "h7",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "กองกำลังพันธมิตรนำซาอุฯ โจมตีเป้าหมายฮูตี ขณะฮูตีขู่โจมตีท่าเรือสำคัญริมทะเลแดง",
-   "time": "2026-11-29T18:00:00Z",
-   "source": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
-   "source_name": "CNBC"
-  },
-  {
-   "id": "h8",
-   "conflict_id": "gaza_israel",
-   "title_th": "อิสราเอลอนุมัติส่งกองกำลังเสถียรภาพนานาชาติเข้ากาซาแบบนำร่อง เพื่อลดอาวุธฮามาส",
-   "time": "2026-11-29T14:00:00Z",
-   "source": "https://www.arabnews.com/middle-east/israel-approves-pilot-deployment-of-gaza-stabilization-force-3014525",
-   "source_name": "Arab News"
-  },
-  {
-   "id": "h9",
-   "conflict_id": "ukraine_russia",
-   "title_th": "ยูเครนโจมตีฐานหน่วยโดรนรูบิคอนของรัสเซียในซาปอริเซียที่ถูกยึดครอง",
-   "time": "2026-11-29T10:00:00Z",
-   "source": "https://kyivindependent.com/ukraine-war-latest-ukraine-hits-russias-elite-rubicon-drone-unit-base-in-occupied-zaporizhzhia-oblast/",
-   "source_name": "Kyiv Independent"
-  },
-  {
-   "id": "h10",
-   "conflict_id": "ukraine_russia",
-   "title_th": "เซเลนสกีระบุยูเครนพร้อมหยุดยิงตามแนวหน้าปัจจุบัน",
-   "time": "2026-11-29T09:03:00Z",
-   "source": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/",
-   "source_name": "Kyiv Independent"
-  },
-  {
-   "id": "h11",
+   "id": "h14",
    "conflict_id": "thailand",
    "title_th": "อนุทินเตรียมประกาศห้ามส่งออกสารเคมีที่ใช้ในเหมืองวันจันทร์",
    "time": "2026-11-29T05:00:00Z",
    "source": "https://www.bangkokpost.com/thailand/general/3362825/thailand-to-issue-mining-chemical-export-ban-on-monday",
    "source_name": "Bangkok Post"
-  },
-  {
-   "id": "h12",
-   "conflict_id": "economy",
-   "title_th": "วอลล์สตรีทปิดพุ่ง S&P 500 บวก 1.6% แตะ 7,297.49 สัปดาห์ที่ดีที่สุดในรอบกว่าหนึ่งปี",
-   "time": "2026-11-27T21:30:00Z",
-   "source": "https://www.manilatimes.net/2026/11/28/business/foreign-business/stocks-jump-to-close-out-an-erratic-week-that-was-also-wall-streets-best-in-more-than-a-year/2479351",
-   "source_name": "AP / Manila Times"
   }
  ]
 }
