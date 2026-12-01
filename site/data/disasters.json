@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-01T04:23:45Z",
- "checked": "2026-12-01T04:23:45Z",
+ "updated": "2026-12-01T05:21:38Z",
+ "checked": "2026-12-01T05:21:38Z",
  "ok": true,
  "message_th": "",
  "feeds": {
   "gdacs": {
    "ok": true,
-   "fetched": "2026-12-01T04:23:45Z",
+   "fetched": "2026-12-01T05:21:38Z",
    "count": 4,
    "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;WF;DR&alertlevel=orange;red&fromDate=2026-10-17&toDate=2026-12-02&pagesize=100&pagenumber=1"
   },
   "usgs": {
    "ok": true,
-   "fetched": "2026-12-01T04:23:45Z",
+   "fetched": "2026-12-01T05:21:38Z",
    "count": 6,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson"
   }
@@ -147,8 +147,8 @@
    "lat": 7.036,
    "lon": -66.243,
    "start": "2022-09-21T00:00:00Z",
-   "end": "2026-11-28T00:00:00Z",
-   "updated": "2026-11-30T05:57:11Z",
+   "end": "2026-11-29T00:00:00Z",
+   "updated": "2026-12-01T05:07:30Z",
    "alert_level": "orange",
    "severity_th": "ภัยแล้งด้านการเกษตร พื้นที่ราว 1.7 ล้าน ตร.กม.",
    "severity_value": 1683760.0,
@@ -169,7 +169,7 @@
    "lon": -93.598,
    "start": "2026-11-30T13:36:01Z",
    "end": "2026-11-30T13:36:01Z",
-   "updated": "2026-12-01T02:30:18Z",
+   "updated": "2026-12-01T05:12:58Z",
    "alert_level": "green",
    "severity_th": "ขนาด 6.8 ลึก 139 กม.",
    "severity_value": 6.8,
@@ -232,7 +232,7 @@
    "lon": -118.4598,
    "start": "2026-11-28T17:30:29Z",
    "end": "2026-11-28T17:30:29Z",
-   "updated": "2026-12-01T03:57:07Z",
+   "updated": "2026-12-01T05:07:45Z",
    "alert_level": "green",
    "severity_th": "ขนาด 5.0 ลึก 13 กม.",
    "severity_value": 5.01,
