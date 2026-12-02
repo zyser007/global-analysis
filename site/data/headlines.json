@@ -1,40 +1,72 @@
 {
- "updated_at": "2026-12-02T01:25:57Z",
+ "updated_at": "2026-12-02T13:18:17Z",
  "items": [
   {
    "id": "h1",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "Arab News: แรงกดดันเศรษฐกิจต่ออิหร่านรัดแน่นขึ้น ธนาคารอิหร่านในลอนดอนล้ม นักวิเคราะห์ชี้เสี่ยงปั่นป่วนภูมิภาค",
-   "time": "2026-12-02T01:40:00Z",
-   "source": "https://www.arabnews.com/middle-east/will-ever-tightening-economic-squeeze-force-iran-to-make-concessions-3014728",
-   "source_name": "Arab News"
+   "conflict_id": "ukraine_russia",
+   "title_th": "รูบิโอเตือนสงครามยูเครนเสี่ยงขยายวงทั่วยุโรป เร่งให้พันธมิตรลงมือ",
+   "time": "2026-12-02T12:00:00Z",
+   "source": "https://www.bloomberg.com/news/articles/2026-12-02/us-warns-russia-s-war-in-ukraine-is-at-risk-of-expanding",
+   "source_name": "Bloomberg"
   },
   {
    "id": "h2",
-   "conflict_id": "economy",
-   "title_th": "สหรัฐฯ ฟิวเจอร์สหุ้นนิ่ง หลังวอลล์สตรีทเปิดเดือนธันวาคมแรงจากการรีบาวด์ของหุ้นเทคโนโลยี",
-   "time": "2026-12-02T00:37:00Z",
-   "source": "https://za.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-logs-strong-start-to-december-4604959",
-   "source_name": "Investing.com"
+   "conflict_id": "lebanon_israel_hezbollah",
+   "title_th": "หัวหน้าสิทธิมนุษยชน UN เรียกร้องรัฐต่าง ๆ กดดันให้อิสราเอลและฮิซบอลเลาะห์ยุติการละเมิดในเลบานอน",
+   "time": "2026-12-02T12:00:00Z",
+   "source": "https://www.yahoo.com/news/world/articles/un-general-assembly-backs-end-001817048.html",
+   "source_name": "Reuters via Yahoo"
   },
   {
    "id": "h3",
-   "conflict_id": "thailand",
-   "title_th": "บาทเปิดอ่อนค่าที่ 33.90-33.92 ต่อดอลลาร์ ตามดอลลาร์แข็งและทองโลกร่วง จากการคาดการณ์ Fed อาจขึ้นดอกเบี้ย",
-   "time": "2026-12-02T00:30:00Z",
-   "source": "https://www.pattayamail.com/latestnews/news/thai-baht-edges-weaker-to-33-92-against-us-dollar-573635",
-   "source_name": "Pattaya Mail"
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ซาอุฯ ระบุสกัดโดรนฮูตีที่มุ่งหน้าริยาด และขีปนาวุธที่พุ่งเป้าจาซาน",
+   "time": "2026-12-02T10:00:00Z",
+   "source": "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-houthi-drone-targeting-riyadh-ballistic-missile-targeting-jazan-3014898",
+   "source_name": "Arab News"
   },
   {
    "id": "h4",
    "conflict_id": "economy",
-   "title_th": "น้ำมันพุ่งกว่า 4% วันอังคาร ตลาดกังวลโจมตีเรือในฮอร์มุซ และอุปสงค์ฟื้น",
-   "time": "2026-12-02T00:00:00Z",
-   "source": "https://www.brecorder.com/news/40451675/oil-rises-over-4pc-as-demand-rebounds-me-supply-disrupted",
-   "source_name": "Business Recorder (Reuters)"
+   "title_th": "ดัชนี SET ปิด 1,457.04 จุด ลด 0.71% มูลค่าซื้อขาย 7.1 หมื่นล้านบาท",
+   "time": "2026-12-02T10:00:00Z",
+   "source": "https://www.kaohooninternational.com/markets/595966",
+   "source_name": "Kaohoon International"
   },
   {
    "id": "h5",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "IRGC ระบุเรือบรรทุกน้ำมัน 2 ลำชนทุ่นระเบิดในช่องแคบฮอร์มุซ เกิดไฟไหม้ หลังเข้าเขตห้ามเข้า",
+   "time": "2026-12-02T08:07:00Z",
+   "source": "https://english.alarabiya.net/News/middle-east/2026/12/02/iran-s-irgc-says-two-oil-tankers-hit-sea-mines-in-strait-of-hormuz",
+   "source_name": "Al Arabiya"
+  },
+  {
+   "id": "h6",
+   "conflict_id": "ukraine_russia",
+   "title_th": "การโจมตีของรัสเซียทั่วยูเครนใน 1 วัน ตาย 10 เจ็บ 107 หลังถล่มเคียฟกลางวัน",
+   "time": "2026-12-02T08:00:00Z",
+   "source": "https://kyivindependent.com/russian-attacks-kill-10-injure-107-across-ukraine-over-past-day-as-massive-daytime-attack-hit-kyiv/",
+   "source_name": "Kyiv Independent"
+  },
+  {
+   "id": "h7",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ฮูตีโจมตีข้ามพรมแดนซาอุฯ ทหารเยเมนเสียชีวิตราว 60 นาย ตามรายงาน AFP",
+   "time": "2026-12-02T03:49:00Z",
+   "source": "https://www.dawn.com/news/2048447",
+   "source_name": "Dawn (AFP)"
+  },
+  {
+   "id": "h8",
+   "conflict_id": "economy",
+   "title_th": "S&P 500 ปิด 7,404.20 บวก 0.81% ตลาดรีบาวด์ตามหุ้น AI แต่ยีลด์ 5% ยังกดดัน",
+   "time": "2026-12-02T00:00:00Z",
+   "source": "https://orientink.substack.com/p/december-opens-with-an-ai-led-rebound",
+   "source_name": "Orient Ink"
+  },
+  {
+   "id": "h9",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "ปากีสถานส่งทหารไปซาอุฯ ป้องกันการโจมตีของฮูตี หลังหารือกลาโหมซาอุฯ-ปากีสถาน-ตุรกี",
    "time": "2026-12-01T20:45:00Z",
@@ -42,23 +74,7 @@
    "source_name": "Fox News"
   },
   {
-   "id": "h6",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ฮูตีอ้างโจมตีปั๊มก๊าซที่คามีสมูไชต์ในซาอุฯ ขณะสู้รบในเยเมนทำคนพลัดถิ่น 370,000 คน",
-   "time": "2026-12-01T14:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h7",
-   "conflict_id": "ukraine_russia",
-   "title_th": "รัสเซียยิงขีปนาวุธ-โดรนใส่เคียฟและเมืองอื่น ตายอย่างน้อย 5 เจ็บกว่า 20 ราย",
-   "time": "2026-12-01T10:00:00Z",
-   "source": "https://www.rferl.org/a/russia-launches-ballistic-missile-and-drone-attack-on-ukraine/33909093.html",
-   "source_name": "RFE/RL"
-  },
-  {
-   "id": "h8",
+   "id": "h10",
    "conflict_id": "economy",
    "title_th": "ผลตอบแทนพันธบัตรสหรัฐ 10 ปีขยับขึ้นใกล้ 5% ก่อนข้อมูล JOLTS และรายงานจ้างงานวันศุกร์",
    "time": "2026-12-01T09:30:00Z",
@@ -66,15 +82,7 @@
    "source_name": "CNBC"
   },
   {
-   "id": "h9",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "IRGC ระบุเรือบรรทุกน้ำมัน 3 ลำชนทุ่นระเบิดขณะพยายามออกจากช่องแคบฮอร์มุซ เกิดระเบิดและไฟไหม้",
-   "time": "2026-12-01T08:00:00Z",
-   "source": "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm",
-   "source_name": "Insurance Journal (Reuters)"
-  },
-  {
-   "id": "h10",
+   "id": "h11",
    "conflict_id": "gaza_israel",
    "title_th": "IDF ประกาศสร้างแนวป้องกันตามเส้นเหลืองในกาซาตอนใต้เสร็จสิ้น",
    "time": "2026-12-01T08:00:00Z",
@@ -82,7 +90,7 @@
    "source_name": "Jerusalem Post"
   },
   {
-   "id": "h11",
+   "id": "h12",
    "conflict_id": "world",
    "title_th": "PMI ภาคการผลิตจีนเดือน พ.ย. อยู่ที่ 49.4 เพิ่มขึ้น 0.1 จุด ยังต่ำกว่าระดับ 50",
    "time": "2026-12-01T01:30:00Z",
@@ -90,7 +98,7 @@
    "source_name": "NBS China"
   },
   {
-   "id": "h12",
+   "id": "h13",
    "conflict_id": "thailand",
    "title_th": "บางจากปิดโรงกลั่นกรุงเทพถึง 8 ม.ค. หลังเกิดเพลิงไหม้",
    "time": "2026-12-01T01:00:00Z",
@@ -98,7 +106,7 @@
    "source_name": "Bangkok Post"
   },
   {
-   "id": "h13",
+   "id": "h14",
    "conflict_id": "disaster",
    "title_th": "แผ่นดินไหวขนาด 7.4 เกาะแรต หมู่เกาะอะลูเชียน มีการออกประกาศเตือนสึนามิ",
    "time": "2026-11-30T03:08:00Z",
