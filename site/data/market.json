@@ -1,57 +1,57 @@
 {
- "updated_at": "2026-12-02T01:27:43Z",
- "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 2 ธ.ค. 2569 08:27 น. · ราคาระหว่างวัน: Brent, WTI, ทองคำ spot, DXY, ดอลลาร์/บาท, ยีลด์ 10 ปี, Nikkei 225 · ราคาปิดล่าสุด: S&P 500, VIX · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 28 · ยังไม่มีค่าใหม่กว่ารอบก่อน: Nasdaq 100, SET · ใช้แหล่งสำรอง: S&P 500, VIX",
+ "updated_at": "2026-12-02T02:28:11Z",
+ "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 2 ธ.ค. 2569 09:28 น. · ราคาระหว่างวัน: Brent, WTI, ทองคำ spot, DXY, ดอลลาร์/บาท, ยีลด์ 10 ปี, Nikkei 225 · ราคาปิดล่าสุด: S&P 500, VIX · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 2 · ยังไม่มีค่าใหม่กว่ารอบก่อน: Nasdaq 100, SET · ใช้แหล่งสำรอง: ทองคำแท่งไทย, S&P 500, VIX",
  "items": [
   {
    "key": "brent",
    "label_th": "น้ำมัน Brent",
-   "value": "94.85",
+   "value": "94.95",
    "unit": "$/บาร์เรล",
-   "change_th": "+0.06% (+0.06) จากปิดก่อนหน้า",
+   "change_th": "+0.17% (+0.16) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-02T01:17:38Z",
+   "as_of": "2026-12-02T02:17:53Z",
    "source": "https://www.cnbc.com/quotes/@LCO.1"
   },
   {
    "key": "wti",
    "label_th": "น้ำมัน WTI",
-   "value": "86.48",
+   "value": "86.52",
    "unit": "$/บาร์เรล",
-   "change_th": "+0.08% (+0.07) จากปิดก่อนหน้า",
+   "change_th": "+0.13% (+0.11) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-02T01:17:26Z",
+   "as_of": "2026-12-02T02:18:00Z",
    "source": "https://www.cnbc.com/quotes/@CL.1"
   },
   {
    "key": "gold",
    "label_th": "ทองคำ (spot)",
-   "value": "3589.07",
+   "value": "3577.34",
    "unit": "$/ออนซ์",
-   "change_th": "−0.46% (−16.75) จากปิดก่อนหน้า",
+   "change_th": "−0.79% (−28.48) จากปิดก่อนหน้า",
    "trend": "down",
-   "as_of": "2026-12-02T01:27:43Z",
+   "as_of": "2026-12-02T02:28:11Z",
    "source": "https://www.swissquote.com/"
   },
   {
    "key": "gold_th",
    "label_th": "ทองคำแท่ง 96.5% ขายออก (สมาคมค้าทองคำ)",
-   "value": "58550",
+   "value": "57600",
    "unit": "บาท",
-   "change_th": "ประกาศ 1 ธ.ค. ครั้งที่ 28 เวลา 17:07 น. +50 บาท · −100 จากวันก่อน",
-   "trend": "up",
-   "as_of": "2026-12-01T10:07:00Z",
-   "source": "https://www.goldtraders.or.th/",
-   "buy": 58350,
-   "ornament_sell": 59350
+   "change_th": "ประกาศครั้งที่ 2 เวลา 09:13 น. −100 บาท",
+   "trend": "down",
+   "as_of": "2026-12-02T02:13:00Z",
+   "source": "https://classic.goldtraders.or.th/UpdatePriceList.aspx",
+   "buy": 57400,
+   "ornament_sell": 58400
   },
   {
    "key": "dxy",
    "label_th": "ดัชนีดอลลาร์ (DXY)",
-   "value": "104.749",
+   "value": "104.747",
    "unit": "จุด",
-   "change_th": "+0.03% (+0.028) จากปิดก่อนหน้า",
+   "change_th": "+0.02% (+0.026) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-02T01:27:42Z",
+   "as_of": "2026-12-02T02:28:11Z",
    "source": "https://www.cnbc.com/quotes/.DXY"
   },
   {
@@ -77,11 +77,11 @@
   {
    "key": "btc",
    "label_th": "Bitcoin",
-   "value": "59679",
+   "value": "59680",
    "unit": "$",
-   "change_th": "+0.63% (+372) ใน 24 ชม.",
-   "trend": "up",
-   "as_of": "2026-12-02T01:26:42Z",
+   "change_th": "−0.96% (−576) ใน 24 ชม.",
+   "trend": "down",
+   "as_of": "2026-12-02T02:27:58Z",
    "source": "https://www.coingecko.com/en/coins/bitcoin"
   },
   {
@@ -91,7 +91,7 @@
    "unit": "บาท/$",
    "change_th": "+0.12% (+0.040) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-02T01:27:00Z",
+   "as_of": "2026-12-02T02:28:00Z",
    "source": "https://www.cnbc.com/quotes/THB="
   },
   {
@@ -101,7 +101,7 @@
    "unit": "%",
    "change_th": "+1.4 bp จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-02T01:27:38Z",
+   "as_of": "2026-12-02T02:23:12Z",
    "source": "https://www.cnbc.com/quotes/US10Y"
   },
   {
@@ -127,11 +127,11 @@
   {
    "key": "nikkei",
    "label_th": "Nikkei 225",
-   "value": "61542.53",
+   "value": "61373.85",
    "unit": "จุด",
-   "change_th": "+1.97% (+1,186.68) จากปิดก่อนหน้า",
+   "change_th": "+1.69% (+1,018.00) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-02T01:27:00Z",
+   "as_of": "2026-12-02T02:28:00Z",
    "source": "https://indexes.nikkei.co.jp/en/nkave"
   }
  ]
