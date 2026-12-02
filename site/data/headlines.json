@@ -1,8 +1,56 @@
 {
- "updated_at": "2026-12-01T13:18:15Z",
+ "updated_at": "2026-12-02T01:25:57Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "Arab News: แรงกดดันเศรษฐกิจต่ออิหร่านรัดแน่นขึ้น ธนาคารอิหร่านในลอนดอนล้ม นักวิเคราะห์ชี้เสี่ยงปั่นป่วนภูมิภาค",
+   "time": "2026-12-02T01:40:00Z",
+   "source": "https://www.arabnews.com/middle-east/will-ever-tightening-economic-squeeze-force-iran-to-make-concessions-3014728",
+   "source_name": "Arab News"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "economy",
+   "title_th": "สหรัฐฯ ฟิวเจอร์สหุ้นนิ่ง หลังวอลล์สตรีทเปิดเดือนธันวาคมแรงจากการรีบาวด์ของหุ้นเทคโนโลยี",
+   "time": "2026-12-02T00:37:00Z",
+   "source": "https://za.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-logs-strong-start-to-december-4604959",
+   "source_name": "Investing.com"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "thailand",
+   "title_th": "บาทเปิดอ่อนค่าที่ 33.90-33.92 ต่อดอลลาร์ ตามดอลลาร์แข็งและทองโลกร่วง จากการคาดการณ์ Fed อาจขึ้นดอกเบี้ย",
+   "time": "2026-12-02T00:30:00Z",
+   "source": "https://www.pattayamail.com/latestnews/news/thai-baht-edges-weaker-to-33-92-against-us-dollar-573635",
+   "source_name": "Pattaya Mail"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "economy",
+   "title_th": "น้ำมันพุ่งกว่า 4% วันอังคาร ตลาดกังวลโจมตีเรือในฮอร์มุซ และอุปสงค์ฟื้น",
+   "time": "2026-12-02T00:00:00Z",
+   "source": "https://www.brecorder.com/news/40451675/oil-rises-over-4pc-as-demand-rebounds-me-supply-disrupted",
+   "source_name": "Business Recorder (Reuters)"
+  },
+  {
+   "id": "h5",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ปากีสถานส่งทหารไปซาอุฯ ป้องกันการโจมตีของฮูตี หลังหารือกลาโหมซาอุฯ-ปากีสถาน-ตุรกี",
+   "time": "2026-12-01T20:45:00Z",
+   "source": "https://www.foxnews.com/world/iran-backed-attacks-saudi-arabia-nuclear-armed-nation-sends-troops",
+   "source_name": "Fox News"
+  },
+  {
+   "id": "h6",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ฮูตีอ้างโจมตีปั๊มก๊าซที่คามีสมูไชต์ในซาอุฯ ขณะสู้รบในเยเมนทำคนพลัดถิ่น 370,000 คน",
+   "time": "2026-12-01T14:00:00Z",
+   "source": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h7",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียยิงขีปนาวุธ-โดรนใส่เคียฟและเมืองอื่น ตายอย่างน้อย 5 เจ็บกว่า 20 ราย",
    "time": "2026-12-01T10:00:00Z",
@@ -10,7 +58,7 @@
    "source_name": "RFE/RL"
   },
   {
-   "id": "h2",
+   "id": "h8",
    "conflict_id": "economy",
    "title_th": "ผลตอบแทนพันธบัตรสหรัฐ 10 ปีขยับขึ้นใกล้ 5% ก่อนข้อมูล JOLTS และรายงานจ้างงานวันศุกร์",
    "time": "2026-12-01T09:30:00Z",
@@ -18,15 +66,7 @@
    "source_name": "CNBC"
   },
   {
-   "id": "h3",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ฮูตียิงขีปนาวุธร่อน 2 ลูกและโดรนหลายลำมุ่งริยาด ตามรายงานกองกำลังพันธมิตรนำซาอุฯ",
-   "time": "2026-12-01T09:00:00Z",
-   "source": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
-   "source_name": "CNBC"
-  },
-  {
-   "id": "h4",
+   "id": "h9",
    "conflict_id": "iran_us_israel_war",
    "title_th": "IRGC ระบุเรือบรรทุกน้ำมัน 3 ลำชนทุ่นระเบิดขณะพยายามออกจากช่องแคบฮอร์มุซ เกิดระเบิดและไฟไหม้",
    "time": "2026-12-01T08:00:00Z",
@@ -34,7 +74,7 @@
    "source_name": "Insurance Journal (Reuters)"
   },
   {
-   "id": "h5",
+   "id": "h10",
    "conflict_id": "gaza_israel",
    "title_th": "IDF ประกาศสร้างแนวป้องกันตามเส้นเหลืองในกาซาตอนใต้เสร็จสิ้น",
    "time": "2026-12-01T08:00:00Z",
@@ -42,60 +82,20 @@
    "source_name": "Jerusalem Post"
   },
   {
-   "id": "h6",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "อิหร่านขยายการโจมตีเรือในฮอร์มุซ เล็งเครือข่ายเรือลากจูงที่ช่วยให้น้ำมันไหลออกจากอ่าวเปอร์เซีย",
-   "time": "2026-12-01T07:00:00Z",
-   "source": "https://politicalwire.com/2026/12/01/iran-attacks-the-fleet-of-tugboats-keeping-hormuz-open/",
-   "source_name": "Political Wire"
-  },
-  {
-   "id": "h7",
-   "conflict_id": "economy",
-   "title_th": "หุ้นยุโรปและเอเชียเปิดเดือนธันวาคมบวก ดอลลาร์อ่อนจากระดับสูงสุดรอบ 20 เดือน จับตา Fed และ AI",
-   "time": "2026-12-01T06:30:00Z",
-   "source": "https://www.marketscreener.com/news/stocks-start-december-higher-as-dollar-eases-fed-and-ai-in-focus-ce7851dfda8af621",
-   "source_name": "Reuters / MarketScreener"
-  },
-  {
-   "id": "h8",
-   "conflict_id": "world",
-   "title_th": "จีนขยายนโยบายยกเว้นวีซ่าให้ 49 ประเทศไปจนถึง 31 ธ.ค. 2571",
-   "time": "2026-12-01T06:00:00Z",
-   "source": "https://visasnews.com/en/china-extends-visa-free-entry-for-49-countries-through-december-31-2028/",
-   "source_name": "VisasNews"
-  },
-  {
-   "id": "h9",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "โดรนฮูตีโจมตีสถานีก๊าซในซาอุฯ ตะวันตกเฉียงใต้ ขณะรายงานขีปนาวุธฮูตีสังหารทหารเยเมน 60 นายในแดนซาอุฯ",
-   "time": "2026-12-01T03:00:00Z",
-   "source": "https://gulfnews.com/world/mena/middle-east-conflict-saudi-arabia-reports-houthi-drone-attack-on-gas-plant-as-oil-prices-edge-higher-1.500766886",
-   "source_name": "Gulf News"
-  },
-  {
-   "id": "h10",
-   "conflict_id": "thailand",
-   "title_th": "ราคาทองไทยร่วง 850 บาท แท่งขายออก 57,950 บาท กดดันจากดอลลาร์ ผลตอบแทนพันธบัตร และน้ำมัน",
-   "time": "2026-12-01T03:00:00Z",
-   "source": "https://www.newsminimalist.com/articles/thai-gold-prices-drop-850-baht-as-dollar-yields-oil-pressure-market-8c0c2bd2",
-   "source_name": "News Minimalist"
-  },
-  {
    "id": "h11",
+   "conflict_id": "world",
+   "title_th": "PMI ภาคการผลิตจีนเดือน พ.ย. อยู่ที่ 49.4 เพิ่มขึ้น 0.1 จุด ยังต่ำกว่าระดับ 50",
+   "time": "2026-12-01T01:30:00Z",
+   "source": "https://www.stats.gov.cn/english/PressRelease/202612/t20261201_1965979.html",
+   "source_name": "NBS China"
+  },
+  {
+   "id": "h12",
    "conflict_id": "thailand",
    "title_th": "บางจากปิดโรงกลั่นกรุงเทพถึง 8 ม.ค. หลังเกิดเพลิงไหม้",
    "time": "2026-12-01T01:00:00Z",
    "source": "https://www.bangkokpost.com/business",
    "source_name": "Bangkok Post"
-  },
-  {
-   "id": "h12",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "อาร์ชีระบุข้อเสนอ “สองวัน” เปิดช่องแคบฮอร์มุซอยู่บนโต๊ะ ขณะ IRGC อ้างเรือบรรทุกน้ำมัน 3 ลำชนทุ่นระเบิด",
-   "time": "2026-11-30T09:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
-   "source_name": "Al Jazeera"
   },
   {
    "id": "h13",
@@ -104,14 +104,6 @@
    "time": "2026-11-30T03:08:00Z",
    "source": "https://www.tsunami.gov/events/PHEB/2026/11/30/26334000/2/WEPA40/WEPA40.txt",
    "source_name": "NOAA Tsunami Warning Center"
-  },
-  {
-   "id": "h14",
-   "conflict_id": "thailand",
-   "title_th": "อนุทินเตรียมประกาศห้ามส่งออกสารเคมีที่ใช้ในเหมืองวันจันทร์",
-   "time": "2026-11-29T05:00:00Z",
-   "source": "https://www.bangkokpost.com/thailand/general/3362825/thailand-to-issue-mining-chemical-export-ban-on-monday",
-   "source_name": "Bangkok Post"
   }
  ]
 }
