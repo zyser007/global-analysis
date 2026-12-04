@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T10:15:26Z",
- "checked": "2026-12-04T10:15:26Z",
+ "updated": "2026-12-04T11:14:07Z",
+ "checked": "2026-12-04T11:14:07Z",
  "ok": false,
  "message_th": "โหลดข้อมูลจาก GDACS ไม่สำเร็จรอบนี้ แสดงเหตุการณ์จากรอบก่อนของแหล่งนั้น",
  "feeds": {
@@ -13,7 +13,7 @@
   },
   "usgs": {
    "ok": true,
-   "fetched": "2026-12-04T10:15:26Z",
+   "fetched": "2026-12-04T11:14:07Z",
    "count": 7,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson"
   }
