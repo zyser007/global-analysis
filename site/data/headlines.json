@@ -1,8 +1,40 @@
 {
- "updated_at": "2026-12-04T01:33:51Z",
+ "updated_at": "2026-12-04T13:13:18Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "ukraine_russia",
+   "title_th": "รัสเซียโจมตีเคียฟอีกระลอก ท่ามกลางความขัดแย้งทางการทูตที่ทวีขึ้น",
+   "time": "2026-12-04T09:00:00Z",
+   "source": "https://www.rte.ie/news/world/2026/1204/1601661-ukraine-russia-strike/",
+   "source_name": "RTE"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "ทรัมป์ระบุสหรัฐไม่จำเป็นต้องมีข้อตกลงกับอิหร่านเพื่อยุติสงคราม",
+   "time": "2026-12-04T06:00:00Z",
+   "source": "https://www.yahoo.com/news/politics/articles/trump-says-u-doesnt-deal-100626731.html",
+   "source_name": "Yahoo News"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "economy",
+   "title_th": "ตลาดจับตารายงานจ้างงานสหรัฐ คาดตลาดแรงงานกลับสู่การเติบโตช้า ก่อนการประชุมเฟด",
+   "time": "2026-12-04T05:00:00Z",
+   "source": "https://finance.yahoo.com/economy/article/fridays-jobs-report-is-expected-to-show-a-labor-market-thats-back-to-slow-growth-201632101.html",
+   "source_name": "Yahoo Finance"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "economy",
+   "title_th": "ฟิวเจอร์สหุ้นสหรัฐอ่อนตัว นักลงทุนกังวลกระแส AI ขณะรอตัวเลขจ้างงาน",
+   "time": "2026-12-04T04:00:00Z",
+   "source": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html",
+   "source_name": "Yahoo Finance"
+  },
+  {
+   "id": "h5",
    "conflict_id": "ukraine_russia",
    "title_th": "เคียฟประกาศไว้ทุกข์ 4 ธ.ค. หลังรัสเซียโจมตีกลางวัน 3 วันติดต่อกัน",
    "time": "2026-12-04T00:00:00Z",
@@ -10,15 +42,7 @@
    "source_name": "New Voice of Ukraine"
   },
   {
-   "id": "h2",
-   "conflict_id": "ukraine_russia",
-   "title_th": "รัสเซียโจมตีเคียฟรุนแรงขึ้น ท่ามกลางความตึงเครียดทางการทูตเรื่องยูเครน",
-   "time": "2026-12-04T00:00:00Z",
-   "source": "https://www.malaymail.com/news/world/2026/12/04/russian-attacks-on-kyiv-intensify-as-diplomatic-tensions-over-ukraine-mount/245829",
-   "source_name": "Malay Mail"
-  },
-  {
-   "id": "h3",
+   "id": "h6",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "ฮูตีอ้างเป็นผู้ก่อเหตุยิงขีปนาวุธสังหารทหารซีเรียในซาอุฯ ขณะดามัสกัสระบุเป็นอุบัติเหตุฝึกซ้อม",
    "time": "2026-12-03T18:00:00Z",
@@ -26,31 +50,23 @@
    "source_name": "The New Arab"
   },
   {
-   "id": "h4",
+   "id": "h7",
    "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ฮูตียิงขีปนาวุธใส่ใจกลางริยาด เศษซากตกใส่ตึกสำนักงาน เจ็บ 4 คน เป็นครั้งแรกในสงครามนี้",
+   "title_th": "เศษซากขีปนาวุธฮูตีตกใส่ตึกในริยาด เจ็บ 4 คน",
    "time": "2026-12-03T14:00:00Z",
-   "source": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
-   "source_name": "France 24"
+   "source": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+   "source_name": "Al Jazeera"
   },
   {
-   "id": "h5",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ทหารซีเรียอย่างน้อย 4 นายเสียชีวิตจากการโจมตีของฮูตีที่ฐานทัพในซาอุดีอาระเบีย",
-   "time": "2026-12-03T11:00:00Z",
-   "source": "https://www.cp24.com/news/world/2026/12/03/at-least-4-syrian-military-personnel-killed-in-houthi-attack-in-saudi-arabia-officials-say/",
-   "source_name": "AP via CP24"
-  },
-  {
-   "id": "h6",
+   "id": "h8",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียโจมตีกลางวันเคียฟวันที่ 3 ติดต่อกัน ห้างสรรพสินค้าถูกยิงตรง ตายอย่างน้อย 4 คน",
    "time": "2026-12-03T10:30:00Z",
-   "source": "https://www.washingtontimes.com/news/2026/dec/3/kyiv-mall-takes-direct-russian-hit-third-straight-day-daytime-strikes/",
-   "source_name": "AP via Washington Times"
+   "source": "https://www.france24.com/en/live-news/20261203-four-killed-in-russian-attack-on-kyiv-shopping-centre",
+   "source_name": "France 24"
   },
   {
-   "id": "h7",
+   "id": "h9",
    "conflict_id": "iran_us_israel_war",
    "title_th": "IRGC ระบุเรือบรรทุกน้ำมันชนทุ่นระเบิดขณะพยายามออกจากช่องแคบฮอร์มุซ เกิดระเบิดและไฟไหม้",
    "time": "2026-12-03T10:00:00Z",
@@ -58,15 +74,7 @@
    "source_name": "Al Arabiya"
   },
   {
-   "id": "h8",
-   "conflict_id": "economy",
-   "title_th": "SET ปิด 1,477.07 จุด เพิ่ม 20.03 จุด หรือ 1.37% ต่างชาติและพร็อพเทรดซื้อสุทธิ",
-   "time": "2026-12-03T10:00:00Z",
-   "source": "https://www.kaohoon.com/summary/886921",
-   "source_name": "Kaohoon"
-  },
-  {
-   "id": "h9",
+   "id": "h10",
    "conflict_id": "iran_us_israel_war",
    "title_th": "สู้รบสหรัฐ-อิหร่านรอบฮอร์มุซรุนแรงสุดนับแต่ฤดูร้อน วอชิงตันพิจารณาเปิดเกมรุกอีกครั้ง",
    "time": "2026-12-03T09:00:00Z",
@@ -74,7 +82,7 @@
    "source_name": "Times of Israel"
   },
   {
-   "id": "h10",
+   "id": "h11",
    "conflict_id": "economy",
    "title_th": "รายงานจ้างงานสหรัฐสัปดาห์นี้เป็นตัวชี้วัดสำคัญ ก่อนเฟดตัดสินใจเรื่องขึ้นดอกเบี้ยในอีกไม่ถึงสัปดาห์",
    "time": "2026-12-03T09:00:00Z",
@@ -82,23 +90,7 @@
    "source_name": "ABC7 Chicago (AP)"
   },
   {
-   "id": "h11",
-   "conflict_id": "economy",
-   "title_th": "หุ้นสหรัฐปิดผสม นักลงทุนจับตาข้อมูลแรงงานและโอกาสที่เฟดขึ้นดอกเบี้ยสัปดาห์หน้า",
-   "time": "2026-12-03T08:14:00Z",
-   "source": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-3-081400488.html",
-   "source_name": "Yahoo Finance"
-  },
-  {
    "id": "h12",
-   "conflict_id": "ukraine_russia",
-   "title_th": "การโจมตีของรัสเซียทั่วยูเครนใน 1 วัน ตาย 33 เจ็บ 124 หลังถล่มเคียฟกลางวัน",
-   "time": "2026-12-03T08:00:00Z",
-   "source": "https://kyivindependent.com/russian-attacks-kill-33-injure-124-across-ukraine-over-past-day-after-massive-daytime-attack-hits-kyiv/",
-   "source_name": "Kyiv Independent"
-  },
-  {
-   "id": "h13",
    "conflict_id": "lebanon_israel_hezbollah",
    "title_th": "UN ชี้อิสราเอลน่าจะก่อาชญากรรมสงครามและอาชญากรรมต่อมนุษยชาติในเลบานอน",
    "time": "2026-12-02T15:00:00Z",
@@ -106,7 +98,7 @@
    "source_name": "Middle East Eye"
   },
   {
-   "id": "h14",
+   "id": "h13",
    "conflict_id": "thailand",
    "title_th": "บางจากปิดโรงกลั่นกรุงเทพถึง 8 ม.ค. หลังเกิดเพลิงไหม้",
    "time": "2026-12-01T01:00:00Z",
