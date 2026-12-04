@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-04T22:13:02Z",
- "checked": "2026-12-04T22:13:02Z",
+ "updated": "2026-12-04T23:13:38Z",
+ "checked": "2026-12-04T23:13:38Z",
  "ok": true,
  "message_th": "",
  "feeds": {
   "gdacs": {
    "ok": true,
-   "fetched": "2026-12-04T22:13:02Z",
+   "fetched": "2026-12-04T23:13:38Z",
    "count": 4,
    "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;WF;DR&alertlevel=orange;red&fromDate=2026-10-20&toDate=2026-12-05&pagesize=100&pagenumber=1"
   },
   "usgs": {
    "ok": true,
-   "fetched": "2026-12-04T22:13:02Z",
-   "count": 7,
+   "fetched": "2026-12-04T23:13:38Z",
+   "count": 8,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson"
   }
  },
@@ -155,6 +155,25 @@
    "severity_unit": "km2",
    "source_url": "https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=15&eventtype=DR",
    "source_name": "GDACS"
+  },
+  {
+   "id": "usgs-us6000ufsm",
+   "type": "earthquake",
+   "title_th": "แผ่นดินไหวขนาด 6.4 บริเวณภูมิภาคฟิจิ",
+   "country": "",
+   "country_th": "ภูมิภาคฟิจิ",
+   "countries": [],
+   "lat": -21.9251,
+   "lon": -179.5892,
+   "start": "2026-12-04T22:15:57Z",
+   "end": "2026-12-04T22:15:57Z",
+   "updated": "2026-12-04T22:40:27Z",
+   "alert_level": "green",
+   "severity_th": "ขนาด 6.4 ลึก 575 กม.",
+   "severity_value": 6.4,
+   "severity_unit": "M",
+   "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
+   "source_name": "USGS"
   },
   {
    "id": "usgs-aka2026xvdqji",
