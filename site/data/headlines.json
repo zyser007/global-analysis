@@ -1,8 +1,40 @@
 {
- "updated_at": "2026-12-03T13:17:47Z",
+ "updated_at": "2026-12-04T01:33:51Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "ukraine_russia",
+   "title_th": "เคียฟประกาศไว้ทุกข์ 4 ธ.ค. หลังรัสเซียโจมตีกลางวัน 3 วันติดต่อกัน",
+   "time": "2026-12-04T00:00:00Z",
+   "source": "https://english.nv.ua/nation/kyiv-marks-day-of-mourning-for-victims-of-russian-attacks-on-dec-2-and-3-50664912.html",
+   "source_name": "New Voice of Ukraine"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "ukraine_russia",
+   "title_th": "รัสเซียโจมตีเคียฟรุนแรงขึ้น ท่ามกลางความตึงเครียดทางการทูตเรื่องยูเครน",
+   "time": "2026-12-04T00:00:00Z",
+   "source": "https://www.malaymail.com/news/world/2026/12/04/russian-attacks-on-kyiv-intensify-as-diplomatic-tensions-over-ukraine-mount/245829",
+   "source_name": "Malay Mail"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ฮูตีอ้างเป็นผู้ก่อเหตุยิงขีปนาวุธสังหารทหารซีเรียในซาอุฯ ขณะดามัสกัสระบุเป็นอุบัติเหตุฝึกซ้อม",
+   "time": "2026-12-03T18:00:00Z",
+   "source": "https://www.newarab.com/news/houthis-say-they-were-behind-syrian-troop-deaths-saudi-arabia",
+   "source_name": "The New Arab"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ฮูตียิงขีปนาวุธใส่ใจกลางริยาด เศษซากตกใส่ตึกสำนักงาน เจ็บ 4 คน เป็นครั้งแรกในสงครามนี้",
+   "time": "2026-12-03T14:00:00Z",
+   "source": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+   "source_name": "France 24"
+  },
+  {
+   "id": "h5",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "ทหารซีเรียอย่างน้อย 4 นายเสียชีวิตจากการโจมตีของฮูตีที่ฐานทัพในซาอุดีอาระเบีย",
    "time": "2026-12-03T11:00:00Z",
@@ -10,7 +42,7 @@
    "source_name": "AP via CP24"
   },
   {
-   "id": "h2",
+   "id": "h6",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียโจมตีกลางวันเคียฟวันที่ 3 ติดต่อกัน ห้างสรรพสินค้าถูกยิงตรง ตายอย่างน้อย 4 คน",
    "time": "2026-12-03T10:30:00Z",
@@ -18,7 +50,7 @@
    "source_name": "AP via Washington Times"
   },
   {
-   "id": "h3",
+   "id": "h7",
    "conflict_id": "iran_us_israel_war",
    "title_th": "IRGC ระบุเรือบรรทุกน้ำมันชนทุ่นระเบิดขณะพยายามออกจากช่องแคบฮอร์มุซ เกิดระเบิดและไฟไหม้",
    "time": "2026-12-03T10:00:00Z",
@@ -26,7 +58,7 @@
    "source_name": "Al Arabiya"
   },
   {
-   "id": "h4",
+   "id": "h8",
    "conflict_id": "economy",
    "title_th": "SET ปิด 1,477.07 จุด เพิ่ม 20.03 จุด หรือ 1.37% ต่างชาติและพร็อพเทรดซื้อสุทธิ",
    "time": "2026-12-03T10:00:00Z",
@@ -34,7 +66,7 @@
    "source_name": "Kaohoon"
   },
   {
-   "id": "h5",
+   "id": "h9",
    "conflict_id": "iran_us_israel_war",
    "title_th": "สู้รบสหรัฐ-อิหร่านรอบฮอร์มุซรุนแรงสุดนับแต่ฤดูร้อน วอชิงตันพิจารณาเปิดเกมรุกอีกครั้ง",
    "time": "2026-12-03T09:00:00Z",
@@ -42,7 +74,7 @@
    "source_name": "Times of Israel"
   },
   {
-   "id": "h6",
+   "id": "h10",
    "conflict_id": "economy",
    "title_th": "รายงานจ้างงานสหรัฐสัปดาห์นี้เป็นตัวชี้วัดสำคัญ ก่อนเฟดตัดสินใจเรื่องขึ้นดอกเบี้ยในอีกไม่ถึงสัปดาห์",
    "time": "2026-12-03T09:00:00Z",
@@ -50,7 +82,7 @@
    "source_name": "ABC7 Chicago (AP)"
   },
   {
-   "id": "h7",
+   "id": "h11",
    "conflict_id": "economy",
    "title_th": "หุ้นสหรัฐปิดผสม นักลงทุนจับตาข้อมูลแรงงานและโอกาสที่เฟดขึ้นดอกเบี้ยสัปดาห์หน้า",
    "time": "2026-12-03T08:14:00Z",
@@ -58,15 +90,7 @@
    "source_name": "Yahoo Finance"
   },
   {
-   "id": "h8",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ฮูตียิงขีปนาวุธร่อนใส่ริยาด เศษซากตกใส่ตึกสำนักงาน เจ็บ 4 คน ครั้งแรกที่โจมตีใจกลางเมืองหลวงซาอุฯ",
-   "time": "2026-12-03T08:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h9",
+   "id": "h12",
    "conflict_id": "ukraine_russia",
    "title_th": "การโจมตีของรัสเซียทั่วยูเครนใน 1 วัน ตาย 33 เจ็บ 124 หลังถล่มเคียฟกลางวัน",
    "time": "2026-12-03T08:00:00Z",
@@ -74,15 +98,7 @@
    "source_name": "Kyiv Independent"
   },
   {
-   "id": "h10",
-   "conflict_id": "sudan_civil_war",
-   "title_th": "UN ประณามโดรนโจมตีที่พักขององค์กรด้านมนุษยธรรมในซูดาน",
-   "time": "2026-12-03T06:00:00Z",
-   "source": "https://eastleighvoice.co.ke/sudan/430993/un-condemns-drone-strike-on-humanitarian-guest-house-in-sudan",
-   "source_name": "Eastleigh Voice"
-  },
-  {
-   "id": "h11",
+   "id": "h13",
    "conflict_id": "lebanon_israel_hezbollah",
    "title_th": "UN ชี้อิสราเอลน่าจะก่อาชญากรรมสงครามและอาชญากรรมต่อมนุษยชาติในเลบานอน",
    "time": "2026-12-02T15:00:00Z",
@@ -90,28 +106,12 @@
    "source_name": "Middle East Eye"
   },
   {
-   "id": "h12",
-   "conflict_id": "world",
-   "title_th": "หลี่ เฉียง มั่นใจจีนบรรลุเป้าหมายเศรษฐกิจปี 2026 ย้ำเดินหน้าหนุนเศรษฐกิจ",
-   "time": "2026-12-02T10:00:00Z",
-   "source": "https://money.usnews.com/investing/news/articles/2026-12-02/china-confident-in-achieving-2026-economic-targets-premier-says",
-   "source_name": "Reuters via US News"
-  },
-  {
-   "id": "h13",
+   "id": "h14",
    "conflict_id": "thailand",
    "title_th": "บางจากปิดโรงกลั่นกรุงเทพถึง 8 ม.ค. หลังเกิดเพลิงไหม้",
    "time": "2026-12-01T01:00:00Z",
    "source": "https://www.bangkokpost.com/business",
    "source_name": "Bangkok Post"
-  },
-  {
-   "id": "h14",
-   "conflict_id": "disaster",
-   "title_th": "แผ่นดินไหวขนาด 7.4 เกาะแรต หมู่เกาะอะลูเชียน มีการออกประกาศเตือนสึนามิ",
-   "time": "2026-11-30T03:08:00Z",
-   "source": "https://www.tsunami.gov/events/PHEB/2026/11/30/26334000/2/WEPA40/WEPA40.txt",
-   "source_name": "NOAA Tsunami Warning Center"
   }
  ]
 }
