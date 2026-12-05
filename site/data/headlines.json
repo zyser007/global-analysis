@@ -1,16 +1,24 @@
 {
- "updated_at": "2026-12-05T01:13:26Z",
+ "updated_at": "2026-12-05T13:11:34Z",
  "items": [
   {
    "id": "h1",
-   "conflict_id": "economy",
-   "title_th": "Bitcoin ดิ่งต่ำกว่า 43,000 ดอลลาร์ ต่ำสุดรอบ 2 ปี ท่ามกลางความกังวลเรื่องควอนตัมคอมพิวติ้งกับการเข้ารหัส",
-   "time": "2026-12-04T23:57:00Z",
-   "source": "https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html",
-   "source_name": "Yahoo Finance"
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "F-16 ของสหรัฐตกใกล้ช่องแคบฮอร์มุซ นักบินได้รับการช่วยชีวิต อิหร่านอ้างถูกยิงโดย F-16 ลำอื่น ขณะ IRGC อ้างยึดเรือไร้คนขับของสหรัฐ",
+   "time": "2026-12-05T11:29:30Z",
+   "source": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how",
+   "source_name": "Al Jazeera"
   },
   {
    "id": "h2",
+   "conflict_id": "ukraine_russia",
+   "title_th": "รัสเซียยิงขีปนาวุธและโดรนใส่เคียฟและคานิฟ ดับอย่างน้อย 4 ราย เซเลนสกีย้ำยูเครนขาดขีปนาวุธ Patriot",
+   "time": "2026-12-05T05:28:55Z",
+   "source": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h3",
    "conflict_id": "economy",
    "title_th": "Wall Street ปิดร่วง S&P 500 ลง 1.47% Nasdaq ลง 2.37% หุ้นชิปนำดิ่ง หลังตัวเลขจ้างงานอ่อนแอ",
    "time": "2026-12-04T21:10:00Z",
@@ -18,7 +26,7 @@
    "source_name": "CNBC"
   },
   {
-   "id": "h3",
+   "id": "h4",
    "conflict_id": "economy",
    "title_th": "สหรัฐเสียตำแหน่งงาน 6,000 ตำแหน่งในเดือน พ.ย. ผิดคาด อัตราว่างงาน 4.0% สร้างความไม่แน่นอนให้เฟด",
    "time": "2026-12-04T13:30:00Z",
@@ -26,7 +34,7 @@
    "source_name": "CNBC"
   },
   {
-   "id": "h4",
+   "id": "h5",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านยืนกรานเงื่อนไขยุติสงครามและเปิดช่องแคบฮอร์มุซอีกครั้ง",
    "time": "2026-12-04T13:20:00Z",
@@ -34,7 +42,7 @@
    "source_name": "Yahoo News"
   },
   {
-   "id": "h5",
+   "id": "h6",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียโจมตีเคียฟอีกระลอก ท่ามกลางความขัดแย้งทางการทูตที่ทวีขึ้น",
    "time": "2026-12-04T09:00:00Z",
@@ -42,7 +50,7 @@
    "source_name": "RTE"
   },
   {
-   "id": "h6",
+   "id": "h7",
    "conflict_id": "iran_us_israel_war",
    "title_th": "กองทัพเรือ IRGC ขยายปฏิบัติการในช่องแคบฮอร์มุซ ระบุตอบโต้การปิดล้อมแบบเครือข่าย",
    "time": "2026-12-04T08:21:00Z",
@@ -50,7 +58,7 @@
    "source_name": "Yahoo News"
   },
   {
-   "id": "h7",
+   "id": "h8",
    "conflict_id": "iran_us_israel_war",
    "title_th": "ทรัมป์ระบุสหรัฐไม่จำเป็นต้องมีข้อตกลงกับอิหร่านเพื่อยุติสงคราม",
    "time": "2026-12-04T06:00:00Z",
@@ -58,7 +66,7 @@
    "source_name": "Yahoo News"
   },
   {
-   "id": "h8",
+   "id": "h9",
    "conflict_id": "ukraine_russia",
    "title_th": "เคียฟประกาศไว้ทุกข์ 4 ธ.ค. หลังรัสเซียโจมตีกลางวัน 3 วันติดต่อกัน",
    "time": "2026-12-04T00:00:00Z",
@@ -66,7 +74,7 @@
    "source_name": "New Voice of Ukraine"
   },
   {
-   "id": "h9",
+   "id": "h10",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "ฮูตีอ้างเป็นผู้ก่อเหตุยิงขีปนาวุธสังหารทหารซีเรียในซาอุฯ ขณะดามัสกัสระบุเป็นอุบัติเหตุฝึกซ้อม",
    "time": "2026-12-03T18:00:00Z",
@@ -74,7 +82,7 @@
    "source_name": "The New Arab"
   },
   {
-   "id": "h10",
+   "id": "h11",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "เศษซากขีปนาวุธฮูตีตกใส่ตึกในริยาด เจ็บ 4 คน",
    "time": "2026-12-03T14:00:00Z",
@@ -82,20 +90,12 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h11",
+   "id": "h12",
    "conflict_id": "lebanon_israel_hezbollah",
    "title_th": "UN ชี้อิสราเอลน่าจะก่อาชญากรรมสงครามและอาชญากรรมต่อมนุษยชาติในเลบานอน",
    "time": "2026-12-02T15:00:00Z",
    "source": "https://www.middleeasteye.net/news/israel-likely-committed-war-crimes-and-crimes-against-humanity-lebanon-un-finds",
    "source_name": "Middle East Eye"
-  },
-  {
-   "id": "h12",
-   "conflict_id": "thailand",
-   "title_th": "บางจากปิดโรงกลั่นกรุงเทพถึง 8 ม.ค. หลังเกิดเพลิงไหม้",
-   "time": "2026-12-01T01:00:00Z",
-   "source": "https://www.bangkokpost.com/business",
-   "source_name": "Bangkok Post"
   }
  ]
 }
