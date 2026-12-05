@@ -1,8 +1,40 @@
 {
- "updated_at": "2026-12-04T13:13:18Z",
+ "updated_at": "2026-12-05T01:13:26Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "economy",
+   "title_th": "Bitcoin ดิ่งต่ำกว่า 43,000 ดอลลาร์ ต่ำสุดรอบ 2 ปี ท่ามกลางความกังวลเรื่องควอนตัมคอมพิวติ้งกับการเข้ารหัส",
+   "time": "2026-12-04T23:57:00Z",
+   "source": "https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html",
+   "source_name": "Yahoo Finance"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "economy",
+   "title_th": "Wall Street ปิดร่วง S&P 500 ลง 1.47% Nasdaq ลง 2.37% หุ้นชิปนำดิ่ง หลังตัวเลขจ้างงานอ่อนแอ",
+   "time": "2026-12-04T21:10:00Z",
+   "source": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+   "source_name": "CNBC"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "economy",
+   "title_th": "สหรัฐเสียตำแหน่งงาน 6,000 ตำแหน่งในเดือน พ.ย. ผิดคาด อัตราว่างงาน 4.0% สร้างความไม่แน่นอนให้เฟด",
+   "time": "2026-12-04T13:30:00Z",
+   "source": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "source_name": "CNBC"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "อิหร่านยืนกรานเงื่อนไขยุติสงครามและเปิดช่องแคบฮอร์มุซอีกครั้ง",
+   "time": "2026-12-04T13:20:00Z",
+   "source": "https://www.yahoo.com/news/politics/articles/iran-doubles-down-demands-end-132035590.html",
+   "source_name": "Yahoo News"
+  },
+  {
+   "id": "h5",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียโจมตีเคียฟอีกระลอก ท่ามกลางความขัดแย้งทางการทูตที่ทวีขึ้น",
    "time": "2026-12-04T09:00:00Z",
@@ -10,7 +42,15 @@
    "source_name": "RTE"
   },
   {
-   "id": "h2",
+   "id": "h6",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "กองทัพเรือ IRGC ขยายปฏิบัติการในช่องแคบฮอร์มุซ ระบุตอบโต้การปิดล้อมแบบเครือข่าย",
+   "time": "2026-12-04T08:21:00Z",
+   "source": "https://www.yahoo.com/news/world/articles/irans-guards-widen-hormuz-operations-082121477.html",
+   "source_name": "Yahoo News"
+  },
+  {
+   "id": "h7",
    "conflict_id": "iran_us_israel_war",
    "title_th": "ทรัมป์ระบุสหรัฐไม่จำเป็นต้องมีข้อตกลงกับอิหร่านเพื่อยุติสงคราม",
    "time": "2026-12-04T06:00:00Z",
@@ -18,23 +58,7 @@
    "source_name": "Yahoo News"
   },
   {
-   "id": "h3",
-   "conflict_id": "economy",
-   "title_th": "ตลาดจับตารายงานจ้างงานสหรัฐ คาดตลาดแรงงานกลับสู่การเติบโตช้า ก่อนการประชุมเฟด",
-   "time": "2026-12-04T05:00:00Z",
-   "source": "https://finance.yahoo.com/economy/article/fridays-jobs-report-is-expected-to-show-a-labor-market-thats-back-to-slow-growth-201632101.html",
-   "source_name": "Yahoo Finance"
-  },
-  {
-   "id": "h4",
-   "conflict_id": "economy",
-   "title_th": "ฟิวเจอร์สหุ้นสหรัฐอ่อนตัว นักลงทุนกังวลกระแส AI ขณะรอตัวเลขจ้างงาน",
-   "time": "2026-12-04T04:00:00Z",
-   "source": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html",
-   "source_name": "Yahoo Finance"
-  },
-  {
-   "id": "h5",
+   "id": "h8",
    "conflict_id": "ukraine_russia",
    "title_th": "เคียฟประกาศไว้ทุกข์ 4 ธ.ค. หลังรัสเซียโจมตีกลางวัน 3 วันติดต่อกัน",
    "time": "2026-12-04T00:00:00Z",
@@ -42,7 +66,7 @@
    "source_name": "New Voice of Ukraine"
   },
   {
-   "id": "h6",
+   "id": "h9",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "ฮูตีอ้างเป็นผู้ก่อเหตุยิงขีปนาวุธสังหารทหารซีเรียในซาอุฯ ขณะดามัสกัสระบุเป็นอุบัติเหตุฝึกซ้อม",
    "time": "2026-12-03T18:00:00Z",
@@ -50,7 +74,7 @@
    "source_name": "The New Arab"
   },
   {
-   "id": "h7",
+   "id": "h10",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "เศษซากขีปนาวุธฮูตีตกใส่ตึกในริยาด เจ็บ 4 คน",
    "time": "2026-12-03T14:00:00Z",
@@ -58,39 +82,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h8",
-   "conflict_id": "ukraine_russia",
-   "title_th": "รัสเซียโจมตีกลางวันเคียฟวันที่ 3 ติดต่อกัน ห้างสรรพสินค้าถูกยิงตรง ตายอย่างน้อย 4 คน",
-   "time": "2026-12-03T10:30:00Z",
-   "source": "https://www.france24.com/en/live-news/20261203-four-killed-in-russian-attack-on-kyiv-shopping-centre",
-   "source_name": "France 24"
-  },
-  {
-   "id": "h9",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "IRGC ระบุเรือบรรทุกน้ำมันชนทุ่นระเบิดขณะพยายามออกจากช่องแคบฮอร์มุซ เกิดระเบิดและไฟไหม้",
-   "time": "2026-12-03T10:00:00Z",
-   "source": "https://english.alarabiya.net/News/middle-east/2026/12/03/iran-s-irgc-says-tanker-hit-sea-mine-in-strait-of-hormuz-iranian-media",
-   "source_name": "Al Arabiya"
-  },
-  {
-   "id": "h10",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "สู้รบสหรัฐ-อิหร่านรอบฮอร์มุซรุนแรงสุดนับแต่ฤดูร้อน วอชิงตันพิจารณาเปิดเกมรุกอีกครั้ง",
-   "time": "2026-12-03T09:00:00Z",
-   "source": "https://www.timesofisrael.com/us-iran-fighting-around-hormuz-said-to-reach-highest-intensity-since-summer/",
-   "source_name": "Times of Israel"
-  },
-  {
    "id": "h11",
-   "conflict_id": "economy",
-   "title_th": "รายงานจ้างงานสหรัฐสัปดาห์นี้เป็นตัวชี้วัดสำคัญ ก่อนเฟดตัดสินใจเรื่องขึ้นดอกเบี้ยในอีกไม่ถึงสัปดาห์",
-   "time": "2026-12-03T09:00:00Z",
-   "source": "https://abc7chicago.com/story/jobs-report-provide-snapshot-hiring-fed-weighs-interest-rate-hike/20113244/",
-   "source_name": "ABC7 Chicago (AP)"
-  },
-  {
-   "id": "h12",
    "conflict_id": "lebanon_israel_hezbollah",
    "title_th": "UN ชี้อิสราเอลน่าจะก่อาชญากรรมสงครามและอาชญากรรมต่อมนุษยชาติในเลบานอน",
    "time": "2026-12-02T15:00:00Z",
@@ -98,7 +90,7 @@
    "source_name": "Middle East Eye"
   },
   {
-   "id": "h13",
+   "id": "h12",
    "conflict_id": "thailand",
    "title_th": "บางจากปิดโรงกลั่นกรุงเทพถึง 8 ม.ค. หลังเกิดเพลิงไหม้",
    "time": "2026-12-01T01:00:00Z",
