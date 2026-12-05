@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-12-05T04:16:13Z",
- "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 5 ธ.ค. 2569 11:16 น. · ราคาปิดล่าสุด: WTI, ทองคำ spot, DXY, S&P 500, Nasdaq 100, ดอลลาร์/บาท, ยีลด์ 10 ปี, VIX, SET, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 1 · ยังไม่มีค่าใหม่กว่ารอบก่อน: Brent · ใช้แหล่งสำรอง: S&P 500, Nasdaq 100, VIX, Nikkei 225",
+ "updated_at": "2026-12-05T05:14:30Z",
+ "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 5 ธ.ค. 2569 12:14 น. · ราคาปิดล่าสุด: Brent, ทองคำ spot, DXY, S&P 500, Nasdaq 100, ดอลลาร์/บาท, ยีลด์ 10 ปี, VIX, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 1 · ยังไม่มีค่าใหม่กว่ารอบก่อน: WTI, SET · ใช้แหล่งสำรอง: S&P 500, Nasdaq 100, VIX, Nikkei 225",
  "items": [
   {
    "key": "brent",
    "label_th": "น้ำมัน Brent",
-   "value": "90.86",
+   "value": "91.63",
    "unit": "$/บาร์เรล",
-   "change_th": "ปิด 4 ธ.ค. −2.24% (−2.08) · ตลาดปิดเสาร์–อาทิตย์",
-   "trend": "down",
-   "as_of": "2026-12-04T23:00:00Z",
+   "change_th": "ปิด 5 ธ.ค. 0.00% (0.00) · ตลาดปิดเสาร์–อาทิตย์",
+   "trend": "flat",
+   "as_of": "2026-12-05T05:00:00Z",
    "source": "https://www.cnbc.com/quotes/@LCO.1"
   },
   {
@@ -51,7 +51,7 @@
    "unit": "จุด",
    "change_th": "ปิด 4 ธ.ค. −0.09% (−0.094) · ตลาดปิดเสาร์–อาทิตย์",
    "trend": "down",
-   "as_of": "2026-12-04T21:59:59Z",
+   "as_of": "2026-12-04T22:00:00Z",
    "source": "https://www.cnbc.com/quotes/.DXY"
   },
   {
@@ -62,7 +62,7 @@
    "change_th": "ปิด 4 ธ.ค. −1.47% (−108.91) · ตลาดปิดเสาร์–อาทิตย์",
    "trend": "down",
    "as_of": "2026-12-04T21:45:25Z",
-   "source": "https://www.cnbc.com/quotes/.SPX"
+   "source": "https://finance.yahoo.com/quote/^GSPC/"
   },
   {
    "key": "ndx",
@@ -77,11 +77,11 @@
   {
    "key": "btc",
    "label_th": "Bitcoin",
-   "value": "44669",
+   "value": "44661",
    "unit": "$",
-   "change_th": "−13.70% (−7,089) ใน 24 ชม.",
+   "change_th": "−13.18% (−6,781) ใน 24 ชม.",
    "trend": "down",
-   "as_of": "2026-12-05T04:15:36Z",
+   "as_of": "2026-12-05T05:14:03Z",
    "source": "https://www.coingecko.com/en/coins/bitcoin"
   },
   {
@@ -112,7 +112,7 @@
    "change_th": "ปิด 4 ธ.ค. +17.39% (+3.21) · ตลาดปิดเสาร์–อาทิตย์",
    "trend": "up",
    "as_of": "2026-12-04T21:15:01Z",
-   "source": "https://www.cnbc.com/quotes/.VIX"
+   "source": "https://finance.yahoo.com/quote/^VIX/"
   },
   {
    "key": "set",
