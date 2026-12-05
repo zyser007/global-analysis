@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-05T03:16:42Z",
- "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 5 ธ.ค. 2569 10:16 น. · ราคาปิดล่าสุด: WTI, ทองคำ spot, DXY, S&P 500, Nasdaq 100, ดอลลาร์/บาท, ยีลด์ 10 ปี, VIX, SET, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 1 · ยังไม่มีค่าใหม่กว่ารอบก่อน: Brent · ใช้แหล่งสำรอง: S&P 500, Nasdaq 100, VIX, Nikkei 225",
+ "updated_at": "2026-12-05T04:16:13Z",
+ "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 5 ธ.ค. 2569 11:16 น. · ราคาปิดล่าสุด: WTI, ทองคำ spot, DXY, S&P 500, Nasdaq 100, ดอลลาร์/บาท, ยีลด์ 10 ปี, VIX, SET, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 1 · ยังไม่มีค่าใหม่กว่ารอบก่อน: Brent · ใช้แหล่งสำรอง: S&P 500, Nasdaq 100, VIX, Nikkei 225",
  "items": [
   {
    "key": "brent",
@@ -62,7 +62,7 @@
    "change_th": "ปิด 4 ธ.ค. −1.47% (−108.91) · ตลาดปิดเสาร์–อาทิตย์",
    "trend": "down",
    "as_of": "2026-12-04T21:45:25Z",
-   "source": "https://finance.yahoo.com/quote/^GSPC/"
+   "source": "https://www.cnbc.com/quotes/.SPX"
   },
   {
    "key": "ndx",
@@ -77,11 +77,11 @@
   {
    "key": "btc",
    "label_th": "Bitcoin",
-   "value": "44047",
+   "value": "44669",
    "unit": "$",
-   "change_th": "−15.62% (−8,152) ใน 24 ชม.",
+   "change_th": "−13.70% (−7,089) ใน 24 ชม.",
    "trend": "down",
-   "as_of": "2026-12-05T03:16:13Z",
+   "as_of": "2026-12-05T04:15:36Z",
    "source": "https://www.coingecko.com/en/coins/bitcoin"
   },
   {
@@ -112,7 +112,7 @@
    "change_th": "ปิด 4 ธ.ค. +17.39% (+3.21) · ตลาดปิดเสาร์–อาทิตย์",
    "trend": "up",
    "as_of": "2026-12-04T21:15:01Z",
-   "source": "https://finance.yahoo.com/quote/^VIX/"
+   "source": "https://www.cnbc.com/quotes/.VIX"
   },
   {
    "key": "set",
