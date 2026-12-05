@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-05T05:14:25Z",
- "checked": "2026-12-05T05:14:25Z",
+ "updated": "2026-12-05T06:21:45Z",
+ "checked": "2026-12-05T06:21:45Z",
  "ok": true,
  "message_th": "",
  "feeds": {
   "gdacs": {
    "ok": true,
-   "fetched": "2026-12-05T05:14:25Z",
+   "fetched": "2026-12-05T06:21:45Z",
    "count": 4,
    "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;WF;DR&alertlevel=orange;red&fromDate=2026-10-21&toDate=2026-12-06&pagesize=100&pagenumber=1"
   },
   "usgs": {
    "ok": true,
-   "fetched": "2026-12-05T05:14:25Z",
+   "fetched": "2026-12-05T06:21:45Z",
    "count": 8,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson"
   }
@@ -148,7 +148,7 @@
    "lon": -66.243,
    "start": "2022-09-21T00:00:00Z",
    "end": "2026-12-03T00:00:00Z",
-   "updated": "2026-12-05T05:07:41Z",
+   "updated": "2026-12-05T05:57:08Z",
    "alert_level": "orange",
    "severity_th": "ภัยแล้งด้านการเกษตร พื้นที่ราว 1.7 ล้าน ตร.กม.",
    "severity_value": 1683760.0,
@@ -163,13 +163,13 @@
    "country": "",
    "country_th": "ภูมิภาคฟิจิ",
    "countries": [],
-   "lat": -21.9251,
-   "lon": -179.5892,
+   "lat": -21.8333,
+   "lon": -179.6413,
    "start": "2026-12-04T22:15:57Z",
    "end": "2026-12-04T22:15:57Z",
-   "updated": "2026-12-05T00:23:24Z",
+   "updated": "2026-12-05T06:20:42Z",
    "alert_level": "green",
-   "severity_th": "ขนาด 6.4 ลึก 575 กม.",
+   "severity_th": "ขนาด 6.4 ลึก 571 กม.",
    "severity_value": 6.4,
    "severity_unit": "M",
    "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
