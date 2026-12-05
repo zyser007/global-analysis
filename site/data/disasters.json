@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-05T17:12:05Z",
- "checked": "2026-12-05T17:12:05Z",
+ "updated": "2026-12-05T18:15:30Z",
+ "checked": "2026-12-05T18:15:30Z",
  "ok": true,
  "message_th": "",
  "feeds": {
   "gdacs": {
    "ok": true,
-   "fetched": "2026-12-05T17:12:05Z",
+   "fetched": "2026-12-05T18:15:30Z",
    "count": 4,
    "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;WF;DR&alertlevel=orange;red&fromDate=2026-10-21&toDate=2026-12-06&pagesize=100&pagenumber=1"
   },
   "usgs": {
    "ok": true,
-   "fetched": "2026-12-05T17:12:05Z",
-   "count": 7,
+   "fetched": "2026-12-05T18:15:30Z",
+   "count": 6,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson"
   }
  },
@@ -257,27 +257,6 @@
    "severity_value": 4.5,
    "severity_unit": "M",
    "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512",
-   "source_name": "USGS"
-  },
-  {
-   "id": "usgs-ci41581136",
-   "type": "earthquake",
-   "title_th": "แผ่นดินไหวขนาด 5.0 ในสหรัฐฯ",
-   "country": "United States",
-   "country_th": "สหรัฐฯ",
-   "countries": [
-    "United States"
-   ],
-   "lat": 33.8572,
-   "lon": -118.4598,
-   "start": "2026-11-28T17:30:29Z",
-   "end": "2026-11-28T17:30:29Z",
-   "updated": "2026-12-05T16:13:14Z",
-   "alert_level": "green",
-   "severity_th": "ขนาด 5.0 ลึก 13 กม.",
-   "severity_value": 5.01,
-   "severity_unit": "M",
-   "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
    "source_name": "USGS"
   },
   {
