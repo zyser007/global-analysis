@@ -1,8 +1,48 @@
 {
- "updated_at": "2026-12-06T01:13:07Z",
+ "updated_at": "2026-12-06T13:11:26Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "gaza_israel",
+   "title_th": "อิสราเอลระบุสังหารผู้นำปีกทหารฮามาสในกาซา ขณะการโจมตีทางอากาศยังดำเนินต่อแม้หยุดยิง",
+   "time": "2026-12-06T10:00:00Z",
+   "source": "https://nbcnews.com/world/israel/israel-hamas-leader-gaza-deadline-looms-netanyahu-rcna613056",
+   "source_name": "NBC News"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "กองทัพสหรัฐสอบสวนกรณี F-16 ตกใกล้อิหร่าน สงสัยถูกยิงโดยฝ่ายเดียวกัน ขณะอิหร่านอ้างเรือบรรทุกน้ำมัน 5 ลำเกิดระเบิดในฮอร์มุซ",
+   "time": "2026-12-06T08:00:00Z",
+   "source": "https://tribune.com.pk/story/2644159/us-military-probes-friendly-fire-in-jet-downed-near-iran-media-reports-say",
+   "source_name": "Reuters/Anadolu via Express Tribune"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "IRGC อ้างยึดเรือไร้คนขับของกองทัพเรือสหรัฐมูลค่ากว่า 1.5 ล้านดอลลาร์ในช่องแคบฮอร์มุซ",
+   "time": "2026-12-06T07:00:00Z",
+   "source": "https://www.tribuneindia.com/news/iran/irgc-claims-to-seize-usd-1-5-million-us-navy-unmanned-vessel-in-strait-of-hormuz",
+   "source_name": "ANI"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "ukraine_russia",
+   "title_th": "รัสเซียปล่อยโดรน 127 ลำใส่ยูเครนข้ามคืน ผู้บาดเจ็บอย่างน้อย 24 ราย รวมเด็ก 4 คน",
+   "time": "2026-12-06T06:00:00Z",
+   "source": "https://united24media.com/war-in-ukraine/on-st-nicholas-day-russian-attacks-across-ukraine-leave-at-least-24-injured-including-four-children-24986",
+   "source_name": "United24 Media"
+  },
+  {
+   "id": "h5",
+   "conflict_id": "economy",
+   "title_th": "ตลาดจับตาเฟดประชุม 9 ธ.ค. คาดขึ้นดอกเบี้ย 0.25% และตัวเลข CPI เดือน พ.ย. ในสัปดาห์นี้",
+   "time": "2026-12-06T05:00:00Z",
+   "source": "https://talkmarkets.com/article/stock-market-next-week-santa-rally-vs-the-fed",
+   "source_name": "TalkMarkets"
+  },
+  {
+   "id": "h6",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียยิงขีปนาวุธ Ballistic ถล่มเคียฟ ดับ 2 ราย เจ็บ 17 ราย",
    "time": "2026-12-05T12:00:00Z",
@@ -10,15 +50,7 @@
    "source_name": "AP"
   },
   {
-   "id": "h2",
-   "conflict_id": "thailand",
-   "title_th": "ธปท. กำหนดเพดานสินเชื่อ BNPL 20,000 บาทต่อคน ผ่อนไม่เกิน 6 เดือน เริ่ม 1 ม.ค. 2570 ผู้ใช้บ่นว่าต่ำเกินไป",
-   "time": "2026-12-05T12:00:00Z",
-   "source": "https://thethaiger.com/hot-news/economy/thailand-buy-now-pay-later-20000-baht-cap",
-   "source_name": "The Thaiger"
-  },
-  {
-   "id": "h3",
+   "id": "h7",
    "conflict_id": "iran_us_israel_war",
    "title_th": "F-16 ของสหรัฐตกใกล้ช่องแคบฮอร์มุซ นักบินได้รับการช่วยชีวิต อิหร่านอ้างถูกยิงโดย F-16 ลำอื่น ขณะ IRGC อ้างยึดเรือไร้คนขับของสหรัฐ",
    "time": "2026-12-05T11:29:30Z",
@@ -26,7 +58,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h4",
+   "id": "h8",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียยิงขีปนาวุธและโดรนใส่เคียฟและคานิฟ ดับอย่างน้อย 4 ราย เซเลนสกีย้ำยูเครนขาดขีปนาวุธ Patriot",
    "time": "2026-12-05T05:28:55Z",
@@ -34,7 +66,15 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h5",
+   "id": "h9",
+   "conflict_id": "thailand",
+   "title_th": "ราคาทองคำแท่งไทยเปิดตลาดเพิ่มขึ้น 2,100 บาท อยู่ที่ 60,950 บาท เมื่อ 5 ธ.ค.",
+   "time": "2026-12-05T03:00:00Z",
+   "source": "https://jen.jiji.com/partners/nation/20261205NATION-40074300/",
+   "source_name": "Jiji Press"
+  },
+  {
+   "id": "h10",
    "conflict_id": "economy",
    "title_th": "Wall Street ปิดร่วง S&P 500 ลง 1.47% Nasdaq ลง 2.37% หุ้นชิปนำดิ่ง หลังตัวเลขจ้างงานอ่อนแอ",
    "time": "2026-12-04T21:10:00Z",
@@ -42,15 +82,7 @@
    "source_name": "CNBC"
   },
   {
-   "id": "h6",
-   "conflict_id": "economy",
-   "title_th": "ตลาดหุ้นสหรัฐจับตาประชุมเฟดนัดสุดท้ายของปี 2026 ท่าทีแข็งกร้าวอาจกระตุ้นความผันผวนอีกครั้ง",
-   "time": "2026-12-04T18:00:00Z",
-   "source": "https://finance.yahoo.com/markets/stocks/articles/fed-interest-rate-outlook-set-100149694.html",
-   "source_name": "Reuters"
-  },
-  {
-   "id": "h7",
+   "id": "h11",
    "conflict_id": "economy",
    "title_th": "สหรัฐเสียตำแหน่งงาน 6,000 ตำแหน่งในเดือน พ.ย. ผิดคาด อัตราว่างงาน 4.0% สร้างความไม่แน่นอนให้เฟด",
    "time": "2026-12-04T13:30:00Z",
@@ -58,52 +90,12 @@
    "source_name": "CNBC"
   },
   {
-   "id": "h8",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "อิหร่านยืนกรานเงื่อนไขยุติสงครามและเปิดช่องแคบฮอร์มุซอีกครั้ง",
-   "time": "2026-12-04T13:20:00Z",
-   "source": "https://www.yahoo.com/news/politics/articles/iran-doubles-down-demands-end-132035590.html",
-   "source_name": "Yahoo News"
-  },
-  {
-   "id": "h9",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "ทรัมป์ระบุสหรัฐไม่จำเป็นต้องมีข้อตกลงกับอิหร่านเพื่อยุติสงคราม",
-   "time": "2026-12-04T06:00:00Z",
-   "source": "https://www.yahoo.com/news/politics/articles/trump-says-u-doesnt-deal-100626731.html",
-   "source_name": "Yahoo News"
-  },
-  {
-   "id": "h10",
-   "conflict_id": "ukraine_russia",
-   "title_th": "รัสเซียโจมตีเคียฟ ดับ 10 ราย ขณะยูเครนปล่อยโดรนจำนวนมากใส่รัสเซีย",
-   "time": "2026-12-03T20:00:00Z",
-   "source": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships",
-   "source_name": "France 24"
-  },
-  {
-   "id": "h11",
+   "id": "h12",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "ฮูตีโจมตีใจกลางริยาดเป็นครั้งแรกในสงครามที่ยืดเยื้อหลายปี",
    "time": "2026-12-03T19:00:00Z",
    "source": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
    "source_name": "France 24"
-  },
-  {
-   "id": "h12",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ฮูตีอ้างเป็นผู้ก่อเหตุยิงขีปนาวุธสังหารทหารซีเรียในซาอุฯ ขณะดามัสกัสระบุเป็นอุบัติเหตุฝึกซ้อม",
-   "time": "2026-12-03T18:00:00Z",
-   "source": "https://www.newarab.com/news/houthis-say-they-were-behind-syrian-troop-deaths-saudi-arabia",
-   "source_name": "The New Arab"
-  },
-  {
-   "id": "h13",
-   "conflict_id": "lebanon_israel_hezbollah",
-   "title_th": "UN ชี้อิสราเอลน่าจะก่อาชญากรรมสงครามและอาชญากรรมต่อมนุษยชาติในเลบานอน",
-   "time": "2026-12-02T15:00:00Z",
-   "source": "https://www.middleeasteye.net/news/israel-likely-committed-war-crimes-and-crimes-against-humanity-lebanon-un-finds",
-   "source_name": "Middle East Eye"
   }
  ]
 }
