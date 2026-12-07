@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-07T02:21:12Z",
- "checked": "2026-12-07T02:21:12Z",
+ "updated": "2026-12-07T03:19:23Z",
+ "checked": "2026-12-07T03:19:23Z",
  "ok": true,
  "message_th": "",
  "feeds": {
   "gdacs": {
    "ok": true,
-   "fetched": "2026-12-07T02:21:12Z",
+   "fetched": "2026-12-07T03:19:23Z",
    "count": 4,
    "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;WF;DR&alertlevel=orange;red&fromDate=2026-10-23&toDate=2026-12-08&pagesize=100&pagenumber=1"
   },
   "usgs": {
    "ok": true,
-   "fetched": "2026-12-07T02:21:12Z",
-   "count": 5,
+   "fetched": "2026-12-07T03:19:23Z",
+   "count": 4,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson"
   }
  },
@@ -218,27 +218,6 @@
    "source_name": "USGS"
   },
   {
-   "id": "usgs-us6000uee5",
-   "type": "earthquake",
-   "title_th": "แผ่นดินไหวขนาด 7.4 ในสหรัฐฯ",
-   "country": "United States",
-   "country_th": "สหรัฐฯ",
-   "countries": [
-    "United States"
-   ],
-   "lat": 51.7693,
-   "lon": 177.1494,
-   "start": "2026-11-30T03:07:41Z",
-   "end": "2026-11-30T03:07:41Z",
-   "updated": "2026-12-06T03:17:54Z",
-   "alert_level": "green",
-   "severity_th": "ขนาด 7.4 ลึก 10 กม.",
-   "severity_value": 7.4,
-   "severity_unit": "M",
-   "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
-   "source_name": "USGS"
-  },
-  {
    "id": "usgs-aka2026xuzgkh",
    "type": "earthquake",
    "title_th": "แผ่นดินไหวขนาด 5.2 ในสหรัฐฯ",
@@ -251,7 +230,7 @@
    "lon": -152.47,
    "start": "2026-12-02T02:57:25Z",
    "end": "2026-12-02T02:57:25Z",
-   "updated": "2026-12-06T03:07:37Z",
+   "updated": "2026-12-07T03:07:33Z",
    "alert_level": null,
    "severity_th": "ขนาด 5.2 ลึก 70 กม.",
    "severity_value": 5.2,
