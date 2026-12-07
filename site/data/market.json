@@ -1,57 +1,57 @@
 {
- "updated_at": "2026-12-07T06:33:14Z",
- "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 7 ธ.ค. 2569 13:33 น. · ราคาระหว่างวัน: Brent, WTI, ทองคำ spot, DXY, ดอลลาร์/บาท, ยีลด์ 10 ปี · ราคาปิดล่าสุด: S&P 500, Nasdaq 100, VIX, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 24 · ยังไม่มีค่าใหม่กว่ารอบก่อน: SET · ใช้แหล่งสำรอง: S&P 500, Nasdaq 100, VIX",
+ "updated_at": "2026-12-07T07:20:29Z",
+ "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 7 ธ.ค. 2569 14:20 น. · ราคาระหว่างวัน: Brent, WTI, ทองคำ spot, DXY, ดอลลาร์/บาท, ยีลด์ 10 ปี · ราคาปิดล่าสุด: S&P 500, Nasdaq 100, VIX, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 26 · ยังไม่มีค่าใหม่กว่ารอบก่อน: SET · ใช้แหล่งสำรอง: S&P 500, Nasdaq 100, VIX, Nikkei 225",
  "items": [
   {
    "key": "brent",
    "label_th": "น้ำมัน Brent",
-   "value": "93.03",
+   "value": "93.25",
    "unit": "$/บาร์เรล",
-   "change_th": "+1.53% (+1.40) จากปิดก่อนหน้า",
+   "change_th": "+1.77% (+1.62) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-07T06:23:07Z",
+   "as_of": "2026-12-07T07:10:19Z",
    "source": "https://www.cnbc.com/quotes/@LCO.1"
   },
   {
    "key": "wti",
    "label_th": "น้ำมัน WTI",
-   "value": "84.37",
+   "value": "84.60",
    "unit": "$/บาร์เรล",
-   "change_th": "+1.47% (+1.22) จากปิดก่อนหน้า",
+   "change_th": "+1.74% (+1.45) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-07T06:22:48Z",
+   "as_of": "2026-12-07T07:10:28Z",
    "source": "https://www.cnbc.com/quotes/@CL.1"
   },
   {
    "key": "gold",
    "label_th": "ทองคำ (spot)",
-   "value": "3764.23",
+   "value": "3765.73",
    "unit": "$/ออนซ์",
-   "change_th": "−0.68% (−25.82) จากปิดก่อนหน้า",
+   "change_th": "−0.64% (−24.32) จากปิดก่อนหน้า",
    "trend": "down",
-   "as_of": "2026-12-07T06:33:14Z",
+   "as_of": "2026-12-07T07:20:29Z",
    "source": "https://www.swissquote.com/"
   },
   {
    "key": "gold_th",
    "label_th": "ทองคำแท่ง 96.5% ขายออก (สมาคมค้าทองคำ)",
-   "value": "60450",
+   "value": "60400",
    "unit": "บาท",
-   "change_th": "ประกาศครั้งที่ 24 เวลา 13:17 น. +50 บาท · −500 จากวันก่อน",
+   "change_th": "ประกาศครั้งที่ 26 เวลา 14:01 น. +50 บาท · −550 จากวันก่อน",
    "trend": "up",
-   "as_of": "2026-12-07T06:17:00Z",
+   "as_of": "2026-12-07T07:01:00Z",
    "source": "https://www.goldtraders.or.th/",
-   "buy": 60250,
-   "ornament_sell": 61250
+   "buy": 60200,
+   "ornament_sell": 61200
   },
   {
    "key": "dxy",
    "label_th": "ดัชนีดอลลาร์ (DXY)",
-   "value": "104.929",
+   "value": "104.914",
    "unit": "จุด",
-   "change_th": "+0.03% (+0.031) จากปิดก่อนหน้า",
+   "change_th": "+0.02% (+0.016) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-07T06:33:14Z",
+   "as_of": "2026-12-07T07:20:28Z",
    "source": "https://www.cnbc.com/quotes/.DXY"
   },
   {
@@ -77,11 +77,11 @@
   {
    "key": "btc",
    "label_th": "Bitcoin",
-   "value": "48189",
+   "value": "48034",
    "unit": "$",
-   "change_th": "+9.67% (+4,250) ใน 24 ชม.",
+   "change_th": "+10.05% (+4,388) ใน 24 ชม.",
    "trend": "up",
-   "as_of": "2026-12-07T06:32:34Z",
+   "as_of": "2026-12-07T07:19:56Z",
    "source": "https://www.coingecko.com/en/coins/bitcoin"
   },
   {
@@ -91,17 +91,17 @@
    "unit": "บาท/$",
    "change_th": "−0.41% (−0.140) จากปิดก่อนหน้า",
    "trend": "down",
-   "as_of": "2026-12-07T06:33:00Z",
+   "as_of": "2026-12-07T07:20:00Z",
    "source": "https://www.cnbc.com/quotes/THB="
   },
   {
    "key": "us10y",
    "label_th": "ยีลด์พันธบัตรสหรัฐ 10 ปี",
-   "value": "5.026",
+   "value": "5.032",
    "unit": "%",
-   "change_th": "+0.4 bp จากปิดก่อนหน้า",
+   "change_th": "+1.0 bp จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-07T06:33:00Z",
+   "as_of": "2026-12-07T07:20:28Z",
    "source": "https://www.cnbc.com/quotes/US10Y"
   },
   {
@@ -131,8 +131,8 @@
    "unit": "จุด",
    "change_th": "ปิด 7 ธ.ค. −0.54% (−321.37)",
    "trend": "down",
-   "as_of": "2026-12-07T06:30:00Z",
-   "source": "https://indexes.nikkei.co.jp/en/nkave"
+   "as_of": "2026-12-07T06:45:03Z",
+   "source": "https://finance.yahoo.com/quote/^N225/"
   }
  ]
 }
