@@ -1,18 +1,19 @@
 {
- "updated": "2026-12-07T12:21:25Z",
- "checked": "2026-12-07T12:21:25Z",
- "ok": true,
- "message_th": "",
+ "updated": "2026-12-07T13:14:22Z",
+ "checked": "2026-12-07T13:14:22Z",
+ "ok": false,
+ "message_th": "โหลดข้อมูลจาก GDACS ไม่สำเร็จรอบนี้ แสดงเหตุการณ์จากรอบก่อนของแหล่งนั้น",
  "feeds": {
   "gdacs": {
-   "ok": true,
+   "ok": false,
    "fetched": "2026-12-07T12:21:25Z",
    "count": 4,
-   "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;WF;DR&alertlevel=orange;red&fromDate=2026-10-23&toDate=2026-12-08&pagesize=100&pagenumber=1"
+   "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;WF;DR&alertlevel=orange;red&fromDate=2026-10-23&toDate=2026-12-08&pagesize=100&pagenumber=1",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "usgs": {
    "ok": true,
-   "fetched": "2026-12-07T12:21:25Z",
+   "fetched": "2026-12-07T13:14:22Z",
    "count": 4,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson"
   }

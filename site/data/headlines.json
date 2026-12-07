@@ -1,8 +1,56 @@
 {
- "updated_at": "2026-12-07T01:14:40Z",
+ "updated_at": "2026-12-07T13:14:30Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "economy",
+   "title_th": "ตลาดสหรัฐจับตาประชุมเฟดนัดสุดท้ายของปี 2026 ท่าทีแข็งกร้าวอาจกดดันการฟื้นตัวของหุ้น",
+   "time": "2026-12-07T10:00:00Z",
+   "source": "https://www.brecorder.com/news/40452392/wall-street-week-ahead-fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound",
+   "source_name": "Reuters"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "ukraine_russia",
+   "title_th": "ยูเครนโจมตีโรงงานระเบิดและคลังกระสุนรัสเซียในนิจนีนอฟโกรอด เสนาธิการยืนยัน",
+   "time": "2026-12-07T09:30:00Z",
+   "source": "https://kyivindependent.com/ukraine-war-latest-ukraine-strikes-key-russian-explosives-factory-military-arsenal-in-nizhny-novgorod/",
+   "source_name": "Kyiv Independent"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "economy",
+   "title_th": "หุ้นยุโรปและฟิวเจอร์สสหรัฐอ่อนตัว นักลงทุนกังวลเอไอและ Nvidia ก่อนประชุมเฟดสัปดาห์นี้",
+   "time": "2026-12-07T09:00:00Z",
+   "source": "https://finance.yahoo.com/markets/stocks/articles/asia-shares-edge-down-wary-011220118.html",
+   "source_name": "Reuters"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "กองทัพอิหร่านอ้างยิงโดรนสหรัฐตกใกล้ช่องแคบฮอร์มุซ",
+   "time": "2026-12-07T08:00:00Z",
+   "source": "https://tribune.com.pk/story/2644332/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz",
+   "source_name": "Express Tribune"
+  },
+  {
+   "id": "h5",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "อิหร่านเตือนเครื่องบินพลเรือนเสี่ยงถูกระบุผิดเป็นเครื่องบินทหารใกล้ฮอร์มุซ จากสงครามอิเล็กทรอนิกส์และการรบกวน GPS",
+   "time": "2026-12-07T07:00:00Z",
+   "source": "https://www.foxnews.com/world/iran-warns-civilian-planes-could-mistaken-military-aircraft-new-missile-debuts",
+   "source_name": "Fox News"
+  },
+  {
+   "id": "h6",
+   "conflict_id": "thailand",
+   "title_th": "สภาเริ่มอภิปรายไม่ไว้วางใจนายกฯ อนุทินและรัฐมนตรีอีก 17 คน",
+   "time": "2026-12-07T03:00:00Z",
+   "source": "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h7",
    "conflict_id": "ukraine_russia",
    "title_th": "เซเลนสกีเรียกร้องทรัมป์กดดันปูตินมากขึ้น ชี้ท่าทีประนีประนอมไม่ช่วยให้สงครามยุติ",
    "time": "2026-12-07T00:30:00Z",
@@ -10,7 +58,7 @@
    "source_name": "Yahoo News"
   },
   {
-   "id": "h2",
+   "id": "h8",
    "conflict_id": "iran_us_israel_war",
    "title_th": "CENTCOM ระบุ F-16 ที่ตกใกล้ฮอร์มุซน่าจะถูกอากาศยานสหรัฐด้วยกันยิงเพราะการระบุเป้าหมายผิดพลาด",
    "time": "2026-12-06T18:00:00Z",
@@ -18,7 +66,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h3",
+   "id": "h9",
    "conflict_id": "iran_us_israel_war",
    "title_th": "ผู้อำนวยการ CIA ระบุรายได้น้ำมันของอิหร่านจะหมดภายในสิ้นปี ขณะ IRGC อ้างเรือบรรทุกน้ำมัน 5 ลำถูกระเบิดในฮอร์มุซ",
    "time": "2026-12-06T16:00:00Z",
@@ -26,67 +74,19 @@
    "source_name": "CBS News"
   },
   {
-   "id": "h4",
-   "conflict_id": "economy",
-   "title_th": "วอลล์สตรีทกังวลเฟดขึ้นดอกเบี้ยต่อในการประชุมสัปดาห์นี้ อาจพึ่งข้อมูลเก่าเกินไปจนเสี่ยงเศรษฐกิจ",
-   "time": "2026-12-06T12:00:00Z",
-   "source": "https://fortune.com/2026/12/06/fed-rate-hike-economy-recession-inflation-ai-capex-boom-fomc-meeting/",
-   "source_name": "Fortune"
-  },
-  {
-   "id": "h5",
-   "conflict_id": "gaza_israel",
-   "title_th": "อิสราเอลระบุสังหารผู้นำปีกทหารฮามาสในกาซา ขณะการโจมตีทางอากาศยังดำเนินต่อแม้หยุดยิง",
-   "time": "2026-12-06T10:00:00Z",
-   "source": "https://nbcnews.com/world/israel/israel-hamas-leader-gaza-deadline-looms-netanyahu-rcna613056",
-   "source_name": "NBC News"
-  },
-  {
-   "id": "h6",
-   "conflict_id": "thailand",
-   "title_th": "อนุทินนำคณะรัฐมนตรีซ้อมใหญ่ขบวนพระราชพิธีถวายพระเพลิงพระบรมศพสมเด็จพระราชชนนี",
-   "time": "2026-12-06T09:00:00Z",
-   "source": "https://nationthailand.com/news/general/40074330",
-   "source_name": "Nation Thailand"
-  },
-  {
-   "id": "h7",
-   "conflict_id": "thailand",
-   "title_th": "อนุทินเตรียมชี้แจงรัฐมนตรี 18 คนเผชิญอภิปรายไม่ไว้วางใจ เริ่มวันจันทร์",
-   "time": "2026-12-06T08:00:00Z",
-   "source": "https://www.nationthailand.com/news/politics/40074311",
-   "source_name": "Nation Thailand"
-  },
-  {
-   "id": "h8",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "IRGC อ้างยึดเรือไร้คนขับของกองทัพเรือสหรัฐมูลค่ากว่า 1.5 ล้านดอลลาร์ในช่องแคบฮอร์มุซ",
-   "time": "2026-12-06T07:00:00Z",
-   "source": "https://www.tribuneindia.com/news/iran/irgc-claims-to-seize-usd-1-5-million-us-navy-unmanned-vessel-in-strait-of-hormuz",
-   "source_name": "ANI"
-  },
-  {
-   "id": "h9",
-   "conflict_id": "ukraine_russia",
-   "title_th": "รัสเซียปล่อยโดรน 127 ลำใส่ยูเครนข้ามคืน ผู้บาดเจ็บอย่างน้อย 24 ราย รวมเด็ก 4 คน",
-   "time": "2026-12-06T06:00:00Z",
-   "source": "https://united24media.com/war-in-ukraine/on-st-nicholas-day-russian-attacks-across-ukraine-leave-at-least-24-injured-including-four-children-24986",
-   "source_name": "United24 Media"
-  },
-  {
    "id": "h10",
-   "conflict_id": "thailand",
-   "title_th": "อนุทินแจงหารือจีนด้านท่องเที่ยวและเทคโนโลยี พร้อมรับมือมาตรฐานความปลอดภัยอาหาร ปกป้องการค้าทุเรียนกว่า 1 แสนล้านบาท",
-   "time": "2026-12-05T10:00:00Z",
-   "source": "https://www.nationthailand.com/business/trading-investment/40074305",
-   "source_name": "Nation Thailand"
+   "conflict_id": "gaza_israel",
+   "title_th": "อิสราเอลระบุสังหารผู้นำปีกทหารฮามาส นาเฟซ ซาบิห์ ในกาซา",
+   "time": "2026-12-06T10:00:00Z",
+   "source": "https://aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
+   "source_name": "Al Jazeera"
   },
   {
    "id": "h11",
-   "conflict_id": "ukraine_russia",
-   "title_th": "รัสเซียยิงขีปนาวุธและโดรนใส่เคียฟและคานิฟ ดับอย่างน้อย 4 ราย เซเลนสกีย้ำยูเครนขาดขีปนาวุธ Patriot",
-   "time": "2026-12-05T05:28:55Z",
-   "source": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ฮูตีขู่โจมตีตึกระฟ้าและสำนักงานใหญ่ Aramco ขณะกองกำลังพันธมิตรซาอุฯ ตอบโต้",
+   "time": "2026-12-05T12:00:00Z",
+   "source": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
    "source_name": "Al Jazeera"
   },
   {
