@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-07T05:17:25Z",
- "checked": "2026-12-07T05:17:25Z",
+ "updated": "2026-12-07T06:33:03Z",
+ "checked": "2026-12-07T06:33:03Z",
  "ok": true,
  "message_th": "",
  "feeds": {
   "gdacs": {
    "ok": true,
-   "fetched": "2026-12-07T05:17:25Z",
-   "count": 3,
+   "fetched": "2026-12-07T06:33:03Z",
+   "count": 4,
    "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;WF;DR&alertlevel=orange;red&fromDate=2026-10-23&toDate=2026-12-08&pagesize=100&pagenumber=1"
   },
   "usgs": {
    "ok": true,
-   "fetched": "2026-12-07T05:17:25Z",
+   "fetched": "2026-12-07T06:33:03Z",
    "count": 4,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson"
   }
@@ -125,6 +125,35 @@
    "severity_value": 1121702.0,
    "severity_unit": "km2",
    "source_url": "https://www.gdacs.org/report.aspx?eventid=1018332&episodeid=28&eventtype=DR",
+   "source_name": "GDACS"
+  },
+  {
+   "id": "gdacs-dr-1023877",
+   "type": "drought",
+   "title_th": "ภัยแล้งในAruba บราซิล โคลอมเบีย และอีก 6 แห่ง",
+   "country": "Aruba",
+   "country_th": "Aruba บราซิล โคลอมเบีย และอีก 6 แห่ง",
+   "countries": [
+    "Aruba",
+    "Brazil",
+    "Colombia",
+    "Costa Rica",
+    "French Guiana",
+    "Guyana",
+    "Panama",
+    "Suriname",
+    "Venezuela"
+   ],
+   "lat": 7.036,
+   "lon": -66.243,
+   "start": "2022-09-21T00:00:00Z",
+   "end": "2026-12-05T00:00:00Z",
+   "updated": "2026-12-07T05:57:11Z",
+   "alert_level": "orange",
+   "severity_th": "ภัยแล้งด้านการเกษตร พื้นที่ราว 1.7 ล้าน ตร.กม.",
+   "severity_value": 1683760.0,
+   "severity_unit": "km2",
+   "source_url": "https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=15&eventtype=DR",
    "source_name": "GDACS"
   },
   {
