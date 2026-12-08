@@ -1,8 +1,32 @@
 {
- "updated_at": "2026-12-08T01:14:44Z",
+ "updated_at": "2026-12-08T13:13:31Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "economy",
+   "title_th": "ฟิวเจอร์สสหรัฐขยับขึ้น หุ้นชิปฟื้น ตลาดรอผลประชุมเฟดวันพุธ นักลงทุนคาดขึ้นดอกเบี้ยอย่างน้อย 25 bp",
+   "time": "2026-12-08T12:48:00Z",
+   "source": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
+   "source_name": "Yahoo Finance"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "ซาอุดีอาระเบียสกัดขีปนาวุธพุ่งเป้าริยาด ขณะเจ้าหน้าที่สหรัฐปฏิเสธแผนโจมตีอิหร่านร่วมกับอิสราเอลในเร็ว ๆ นี้",
+   "time": "2026-12-08T08:00:00Z",
+   "source": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893",
+   "source_name": "Gulf News"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "อิหร่านอ้างเรือบรรทุกน้ำมัน 4 ลำชนทุ่นระเบิดและเกิดไฟไหม้ในช่องแคบฮอร์มุซ",
+   "time": "2026-12-07T22:00:00Z",
+   "source": "https://english.alarabiya.net/News/middle-east/2026/12/07/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz",
+   "source_name": "Al Arabiya"
+  },
+  {
+   "id": "h4",
    "conflict_id": "economy",
    "title_th": "Wall Street ปิดลบ Nvidia นำหุ้นชิปร่วง Tesla ดิ่ง ก่อนประชุมเฟด ตลาดเริ่มซื้อขาย 23 ชั่วโมง",
    "time": "2026-12-07T21:01:00Z",
@@ -10,7 +34,7 @@
    "source_name": "Yahoo Finance"
   },
   {
-   "id": "h2",
+   "id": "h5",
    "conflict_id": "iran_us_israel_war",
    "title_th": "ความตึงเครียดรอบฮอร์มุซทวีขึ้น หลัง F-16 สหรัฐถูกยิงตกโดยไม่ตั้งใจและเรือพาณิชย์ถูกโจมตี ขณะเดโมแครตผลักดันจำกัดสงคราม",
    "time": "2026-12-07T20:00:00Z",
@@ -18,15 +42,7 @@
    "source_name": "Stars and Stripes"
   },
   {
-   "id": "h3",
-   "conflict_id": "economy",
-   "title_th": "ตลาดสหรัฐจับตาประชุมเฟดนัดสุดท้ายของปี 2026 ท่าทีแข็งกร้าวอาจกดดันการฟื้นตัวของหุ้น",
-   "time": "2026-12-07T10:00:00Z",
-   "source": "https://www.brecorder.com/news/40452392/wall-street-week-ahead-fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound",
-   "source_name": "Reuters"
-  },
-  {
-   "id": "h4",
+   "id": "h6",
    "conflict_id": "ukraine_russia",
    "title_th": "ยูเครนโจมตีโรงงานระเบิดและคลังกระสุนรัสเซียในนิจนีนอฟโกรอด เสนาธิการยืนยัน",
    "time": "2026-12-07T09:30:00Z",
@@ -34,7 +50,7 @@
    "source_name": "Kyiv Independent"
   },
   {
-   "id": "h5",
+   "id": "h7",
    "conflict_id": "iran_us_israel_war",
    "title_th": "กองทัพอิหร่านอ้างยิงโดรนสหรัฐตกใกล้ช่องแคบฮอร์มุซ",
    "time": "2026-12-07T08:00:00Z",
@@ -42,7 +58,15 @@
    "source_name": "Express Tribune"
   },
   {
-   "id": "h6",
+   "id": "h8",
+   "conflict_id": "thailand",
+   "title_th": "สภาเริ่มอภิปรายไม่ไว้วางใจรัฐบาลอนุทิน 18 รัฐมนตรี อภิปรายถึงวันพฤหัสฯ ลงมติวันศุกร์",
+   "time": "2026-12-07T07:20:00Z",
+   "source": "https://www.nst.com.my/world/world/2026/12/1594488/thai-parliament-starts-no-confidence-debate-against-pm-17-ministers",
+   "source_name": "NST"
+  },
+  {
+   "id": "h9",
    "conflict_id": "economy",
    "title_th": "โปลิตบูโรจีนให้คำมั่นรักษาการจ้างงานและพยุงเศรษฐกิจ ก่อนการประชุมสมัชชาพรรคครั้งที่ 21",
    "time": "2026-12-07T06:28:00Z",
@@ -50,31 +74,15 @@
    "source_name": "SCMP"
   },
   {
-   "id": "h7",
-   "conflict_id": "thailand",
-   "title_th": "สภาเริ่มอภิปรายไม่ไว้วางใจนายกฯ อนุทินและรัฐมนตรีอีก 17 คน",
-   "time": "2026-12-07T03:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h8",
-   "conflict_id": "ukraine_russia",
-   "title_th": "เซเลนสกีเรียกร้องทรัมป์กดดันปูตินมากขึ้น ชี้ท่าทีประนีประนอมไม่ช่วยให้สงครามยุติ",
-   "time": "2026-12-07T00:30:00Z",
-   "source": "https://nz.news.yahoo.com/ukraine-russia-war-latest-cia-085016145.html",
-   "source_name": "Yahoo News"
-  },
-  {
-   "id": "h9",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "CENTCOM ระบุ F-16 ที่ตกใกล้ฮอร์มุซน่าจะถูกอากาศยานสหรัฐด้วยกันยิงเพราะการระบุเป้าหมายผิดพลาด",
-   "time": "2026-12-06T18:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran",
-   "source_name": "Al Jazeera"
-  },
-  {
    "id": "h10",
+   "conflict_id": "economy",
+   "title_th": "ส่งออกจีนเดือน พ.ย. พุ่งราว 30% นำเข้าเพิ่มราว 42% เกินดุลการค้าใกล้ระดับสูงสุดเป็นประวัติการณ์ของปีก่อน",
+   "time": "2026-12-07T06:00:00Z",
+   "source": "https://www.usnews.com/news/business/articles/2026-12-07/chinas-trade-surplus-edges-closer-to-last-years-record-as-november-exports-soar",
+   "source_name": "AP"
+  },
+  {
+   "id": "h11",
    "conflict_id": "iran_us_israel_war",
    "title_th": "ผู้อำนวยการ CIA ระบุรายได้น้ำมันของอิหร่านจะหมดภายในสิ้นปี ขณะ IRGC อ้างเรือบรรทุกน้ำมัน 5 ลำถูกระเบิดในฮอร์มุซ",
    "time": "2026-12-06T16:00:00Z",
@@ -82,7 +90,7 @@
    "source_name": "CBS News"
   },
   {
-   "id": "h11",
+   "id": "h12",
    "conflict_id": "gaza_israel",
    "title_th": "อิสราเอลระบุสังหารผู้นำปีกทหารฮามาส นาเฟซ ซาบิห์ ในกาซา",
    "time": "2026-12-06T10:00:00Z",
@@ -90,7 +98,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h12",
+   "id": "h13",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "ฮูตีขู่โจมตีตึกระฟ้าและสำนักงานใหญ่ Aramco ขณะกองกำลังพันธมิตรซาอุฯ ตอบโต้",
    "time": "2026-12-05T12:00:00Z",
