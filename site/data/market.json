@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-08T04:16:56Z",
- "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 8 ธ.ค. 2569 11:16 น. · ราคาระหว่างวัน: Brent, WTI, ทองคำ spot, DXY, ดอลลาร์/บาท, ยีลด์ 10 ปี, SET, Nikkei 225 · ราคาปิดล่าสุด: S&P 500, Nasdaq 100, VIX · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 11 · ใช้แหล่งสำรอง: S&P 500, Nasdaq 100, VIX",
+ "updated_at": "2026-12-08T05:16:02Z",
+ "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 8 ธ.ค. 2569 12:16 น. · ราคาระหว่างวัน: Brent, WTI, ทองคำ spot, DXY, ดอลลาร์/บาท, ยีลด์ 10 ปี, SET, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 16 · ยังไม่มีค่าใหม่กว่ารอบก่อน: S&P 500, Nasdaq 100, VIX",
  "items": [
   {
    "key": "brent",
@@ -9,7 +9,7 @@
    "unit": "$/บาร์เรล",
    "change_th": "−0.29% (−0.26) จากปิดก่อนหน้า",
    "trend": "down",
-   "as_of": "2026-12-08T04:06:46Z",
+   "as_of": "2026-12-08T05:05:58Z",
    "source": "https://www.cnbc.com/quotes/@LCO.1"
   },
   {
@@ -19,17 +19,17 @@
    "unit": "$/บาร์เรล",
    "change_th": "−0.44% (−0.36) จากปิดก่อนหน้า",
    "trend": "down",
-   "as_of": "2026-12-08T04:06:35Z",
+   "as_of": "2026-12-08T05:05:48Z",
    "source": "https://www.cnbc.com/quotes/@CL.1"
   },
   {
    "key": "gold",
    "label_th": "ทองคำ (spot)",
-   "value": "3775.24",
+   "value": "3773.71",
    "unit": "$/ออนซ์",
-   "change_th": "−0.05% (−1.93) จากปิดก่อนหน้า",
+   "change_th": "−0.09% (−3.46) จากปิดก่อนหน้า",
    "trend": "down",
-   "as_of": "2026-12-08T04:16:56Z",
+   "as_of": "2026-12-08T05:16:02Z",
    "source": "https://www.swissquote.com/"
   },
   {
@@ -37,9 +37,9 @@
    "label_th": "ทองคำแท่ง 96.5% ขายออก (สมาคมค้าทองคำ)",
    "value": "60700",
    "unit": "บาท",
-   "change_th": "ประกาศครั้งที่ 11 เวลา 11:15 น. −50 บาท · +100 จากวันก่อน",
-   "trend": "down",
-   "as_of": "2026-12-08T04:15:00Z",
+   "change_th": "ประกาศครั้งที่ 16 เวลา 12:03 น. +50 บาท · +100 จากวันก่อน",
+   "trend": "up",
+   "as_of": "2026-12-08T05:03:00Z",
    "source": "https://www.goldtraders.or.th/",
    "buy": 60500,
    "ornament_sell": 61500
@@ -47,11 +47,11 @@
   {
    "key": "dxy",
    "label_th": "ดัชนีดอลลาร์ (DXY)",
-   "value": "104.695",
+   "value": "104.768",
    "unit": "จุด",
-   "change_th": "+0.05% (+0.051) จากปิดก่อนหน้า",
+   "change_th": "+0.12% (+0.124) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-08T04:16:56Z",
+   "as_of": "2026-12-08T05:16:01Z",
    "source": "https://www.cnbc.com/quotes/.DXY"
   },
   {
@@ -77,31 +77,31 @@
   {
    "key": "btc",
    "label_th": "Bitcoin",
-   "value": "47057",
+   "value": "47253",
    "unit": "$",
-   "change_th": "−0.21% (−98) ใน 24 ชม.",
+   "change_th": "−0.90% (−427) ใน 24 ชม.",
    "trend": "down",
-   "as_of": "2026-12-08T04:16:35Z",
+   "as_of": "2026-12-08T05:15:26Z",
    "source": "https://www.coingecko.com/en/coins/bitcoin"
   },
   {
    "key": "usdthb",
    "label_th": "ดอลลาร์/บาท",
-   "value": "33.910",
+   "value": "33.930",
    "unit": "บาท/$",
-   "change_th": "+0.18% (+0.060) จากปิดก่อนหน้า",
+   "change_th": "+0.24% (+0.080) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-08T04:16:00Z",
+   "as_of": "2026-12-08T05:16:00Z",
    "source": "https://www.cnbc.com/quotes/THB="
   },
   {
    "key": "us10y",
    "label_th": "ยีลด์พันธบัตรสหรัฐ 10 ปี",
-   "value": "4.987",
+   "value": "4.996",
    "unit": "%",
-   "change_th": "−1.7 bp จากปิดก่อนหน้า",
+   "change_th": "−0.8 bp จากปิดก่อนหน้า",
    "trend": "down",
-   "as_of": "2026-12-08T04:15:12Z",
+   "as_of": "2026-12-08T05:15:56Z",
    "source": "https://www.cnbc.com/quotes/US10Y"
   },
   {
@@ -117,21 +117,21 @@
   {
    "key": "set",
    "label_th": "ดัชนี SET",
-   "value": "1460.65",
+   "value": "1460.10",
    "unit": "จุด",
-   "change_th": "−0.45% (−6.57) จากปิดก่อนหน้า",
+   "change_th": "−0.49% (−7.12) จากปิดก่อนหน้า",
    "trend": "down",
-   "as_of": "2026-12-08T04:01:53Z",
+   "as_of": "2026-12-08T05:01:00Z",
    "source": "https://www.cnbc.com/quotes/.SETI"
   },
   {
    "key": "nikkei",
    "label_th": "Nikkei 225",
-   "value": "59575.50",
+   "value": "59925.64",
    "unit": "จุด",
-   "change_th": "−0.08% (−47.86) จากปิดก่อนหน้า",
-   "trend": "down",
-   "as_of": "2026-12-08T04:16:00Z",
+   "change_th": "+0.51% (+302.28) จากปิดก่อนหน้า",
+   "trend": "up",
+   "as_of": "2026-12-08T05:16:00Z",
    "source": "https://indexes.nikkei.co.jp/en/nkave"
   }
  ]
