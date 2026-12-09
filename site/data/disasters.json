@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-09T04:20:22Z",
- "checked": "2026-12-09T04:20:22Z",
+ "updated": "2026-12-09T05:18:19Z",
+ "checked": "2026-12-09T05:18:19Z",
  "ok": true,
  "message_th": "",
  "feeds": {
   "gdacs": {
    "ok": true,
-   "fetched": "2026-12-09T04:20:22Z",
+   "fetched": "2026-12-09T05:18:19Z",
    "count": 4,
    "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;WF;DR&alertlevel=orange;red&fromDate=2026-10-25&toDate=2026-12-10&pagesize=100&pagenumber=1"
   },
   "usgs": {
    "ok": true,
-   "fetched": "2026-12-09T04:20:22Z",
-   "count": 2,
+   "fetched": "2026-12-09T05:18:19Z",
+   "count": 1,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson"
   }
  },
@@ -147,8 +147,8 @@
    "lat": 7.036,
    "lon": -66.243,
    "start": "2022-09-21T00:00:00Z",
-   "end": "2026-12-06T00:00:00Z",
-   "updated": "2026-12-08T05:57:09Z",
+   "end": "2026-12-07T00:00:00Z",
+   "updated": "2026-12-09T05:18:13Z",
    "alert_level": "orange",
    "severity_th": "ภัยแล้งด้านการเกษตร พื้นที่ราว 1.7 ล้าน ตร.กม.",
    "severity_value": 1683760.0,
@@ -173,27 +173,6 @@
    "severity_value": 6.4,
    "severity_unit": "M",
    "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
-   "source_name": "USGS"
-  },
-  {
-   "id": "usgs-aka2026xvdqji",
-   "type": "earthquake",
-   "title_th": "แผ่นดินไหวขนาด 4.8 ในสหรัฐฯ",
-   "country": "United States",
-   "country_th": "สหรัฐฯ",
-   "countries": [
-    "United States"
-   ],
-   "lat": 61.414,
-   "lon": -150.122,
-   "start": "2026-12-02T05:09:15Z",
-   "end": "2026-12-02T05:09:15Z",
-   "updated": "2026-12-06T06:08:48Z",
-   "alert_level": "green",
-   "severity_th": "ขนาด 4.8 ลึก 38 กม.",
-   "severity_value": 4.8,
-   "severity_unit": "M",
-   "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji",
    "source_name": "USGS"
   }
  ]
