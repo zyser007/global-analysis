@@ -1,8 +1,40 @@
 {
- "updated_at": "2026-12-08T13:13:31Z",
+ "updated_at": "2026-12-09T13:16:00Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "economy",
+   "title_th": "ฟิวเจอร์สสหรัฐผันผวนก่อนเฟดประกาศผลการประชุมดอกเบี้ย ตลาดจับตาทิศทางนโยบาย",
+   "time": "2026-12-09T09:30:00Z",
+   "source": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
+   "source_name": "Yahoo Finance"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "thailand",
+   "title_th": "อนุทินโจมตีการอภิปรายไม่ไว้วางใจว่าวุ่นวายและเต็มไปด้วยคำโกหก",
+   "time": "2026-12-09T09:00:00Z",
+   "source": "https://www.bangkokpost.com/thailand/politics/3368744/anutin-slams-debate-as-shambolic-lieriddled",
+   "source_name": "Bangkok Post"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "กาตาร์กล่าวหาอิหร่านโจมตีเรือขนส่ง LNG Umm Slal ระบุเป็นการยกระดับร้ายแรง ขณะอิหร่านอ้างเรือน้ำมันอีกลำชนทุ่นระเบิด",
+   "time": "2026-12-09T06:00:00Z",
+   "source": "https://thedefensepost.com/2026/12/09/qatar-blames-iran-attack-tanker/",
+   "source_name": "The Defense Post"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "economy",
+   "title_th": "เงินเฟ้อจีนส่อแรงส่งอ่อนลง นักเศรษฐศาสตร์เตือนความเสี่ยงราคาผู้ผลิตกลับไปติดลบ",
+   "time": "2026-12-09T04:00:00Z",
+   "source": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+   "source_name": "CNBC"
+  },
+  {
+   "id": "h5",
    "conflict_id": "economy",
    "title_th": "ฟิวเจอร์สสหรัฐขยับขึ้น หุ้นชิปฟื้น ตลาดรอผลประชุมเฟดวันพุธ นักลงทุนคาดขึ้นดอกเบี้ยอย่างน้อย 25 bp",
    "time": "2026-12-08T12:48:00Z",
@@ -10,7 +42,7 @@
    "source_name": "Yahoo Finance"
   },
   {
-   "id": "h2",
+   "id": "h6",
    "conflict_id": "iran_us_israel_war",
    "title_th": "ซาอุดีอาระเบียสกัดขีปนาวุธพุ่งเป้าริยาด ขณะเจ้าหน้าที่สหรัฐปฏิเสธแผนโจมตีอิหร่านร่วมกับอิสราเอลในเร็ว ๆ นี้",
    "time": "2026-12-08T08:00:00Z",
@@ -18,7 +50,7 @@
    "source_name": "Gulf News"
   },
   {
-   "id": "h3",
+   "id": "h7",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านอ้างเรือบรรทุกน้ำมัน 4 ลำชนทุ่นระเบิดและเกิดไฟไหม้ในช่องแคบฮอร์มุซ",
    "time": "2026-12-07T22:00:00Z",
@@ -26,15 +58,7 @@
    "source_name": "Al Arabiya"
   },
   {
-   "id": "h4",
-   "conflict_id": "economy",
-   "title_th": "Wall Street ปิดลบ Nvidia นำหุ้นชิปร่วง Tesla ดิ่ง ก่อนประชุมเฟด ตลาดเริ่มซื้อขาย 23 ชั่วโมง",
-   "time": "2026-12-07T21:01:00Z",
-   "source": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html",
-   "source_name": "Yahoo Finance"
-  },
-  {
-   "id": "h5",
+   "id": "h8",
    "conflict_id": "iran_us_israel_war",
    "title_th": "ความตึงเครียดรอบฮอร์มุซทวีขึ้น หลัง F-16 สหรัฐถูกยิงตกโดยไม่ตั้งใจและเรือพาณิชย์ถูกโจมตี ขณะเดโมแครตผลักดันจำกัดสงคราม",
    "time": "2026-12-07T20:00:00Z",
@@ -42,7 +66,7 @@
    "source_name": "Stars and Stripes"
   },
   {
-   "id": "h6",
+   "id": "h9",
    "conflict_id": "ukraine_russia",
    "title_th": "ยูเครนโจมตีโรงงานระเบิดและคลังกระสุนรัสเซียในนิจนีนอฟโกรอด เสนาธิการยืนยัน",
    "time": "2026-12-07T09:30:00Z",
@@ -50,15 +74,7 @@
    "source_name": "Kyiv Independent"
   },
   {
-   "id": "h7",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "กองทัพอิหร่านอ้างยิงโดรนสหรัฐตกใกล้ช่องแคบฮอร์มุซ",
-   "time": "2026-12-07T08:00:00Z",
-   "source": "https://tribune.com.pk/story/2644332/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz",
-   "source_name": "Express Tribune"
-  },
-  {
-   "id": "h8",
+   "id": "h10",
    "conflict_id": "thailand",
    "title_th": "สภาเริ่มอภิปรายไม่ไว้วางใจรัฐบาลอนุทิน 18 รัฐมนตรี อภิปรายถึงวันพฤหัสฯ ลงมติวันศุกร์",
    "time": "2026-12-07T07:20:00Z",
@@ -66,28 +82,12 @@
    "source_name": "NST"
   },
   {
-   "id": "h9",
-   "conflict_id": "economy",
-   "title_th": "โปลิตบูโรจีนให้คำมั่นรักษาการจ้างงานและพยุงเศรษฐกิจ ก่อนการประชุมสมัชชาพรรคครั้งที่ 21",
-   "time": "2026-12-07T06:28:00Z",
-   "source": "https://www.scmp.com/economy/china-economy/article/3377096/politburo-vows-secure-jobs-stabilise-economy-amid-domestic-global-uncertainty",
-   "source_name": "SCMP"
-  },
-  {
-   "id": "h10",
+   "id": "h11",
    "conflict_id": "economy",
    "title_th": "ส่งออกจีนเดือน พ.ย. พุ่งราว 30% นำเข้าเพิ่มราว 42% เกินดุลการค้าใกล้ระดับสูงสุดเป็นประวัติการณ์ของปีก่อน",
    "time": "2026-12-07T06:00:00Z",
    "source": "https://www.usnews.com/news/business/articles/2026-12-07/chinas-trade-surplus-edges-closer-to-last-years-record-as-november-exports-soar",
    "source_name": "AP"
-  },
-  {
-   "id": "h11",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "ผู้อำนวยการ CIA ระบุรายได้น้ำมันของอิหร่านจะหมดภายในสิ้นปี ขณะ IRGC อ้างเรือบรรทุกน้ำมัน 5 ลำถูกระเบิดในฮอร์มุซ",
-   "time": "2026-12-06T16:00:00Z",
-   "source": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-   "source_name": "CBS News"
   },
   {
    "id": "h12",
