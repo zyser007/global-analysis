@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-10T01:20:33Z",
+ "updated_at": "2026-12-10T13:15:39Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "lebanon_israel_hezbollah",
+   "title_th": "ทหารอิสราเอลบุกค้นบ้านผู้บัญชาการหน่วยอาซิซของฮิซบอลเลาะห์ที่ถูกสังหาร ในเลบานอนใต้",
+   "time": "2026-12-10T08:00:00Z",
+   "source": "https://jpost.com/israel-news/defense-news/article-917691",
+   "source_name": "The Jerusalem Post"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "economy",
+   "title_th": "วอลล์สตรีทผันผวนแรงแต่ปิดเกือบเท่าเดิม หลังเฟดขึ้นดอกเบี้ยและส่งสัญญาณว่ายังมีขึ้นอีก",
+   "time": "2026-12-09T21:30:00Z",
+   "source": "https://www.bnnbloomberg.ca/markets/2026/12/09/stocks-dip-modestly-after-the-us-federal-reserve-hikes-interest-rates-and-indicates-more-to-come/",
+   "source_name": "BNN Bloomberg"
+  },
+  {
+   "id": "h3",
    "conflict_id": "economy",
    "title_th": "เฟดขึ้นดอกเบี้ย 0.25 จุดเป็นครั้งที่สองในรอบสามเดือน สวนทางทรัมป์ที่เรียกร้องให้ลดดอกเบี้ย",
    "time": "2026-12-09T19:30:00Z",
@@ -10,7 +26,31 @@
    "source_name": "The Washington Post"
   },
   {
-   "id": "h2",
+   "id": "h4",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ตึกระฟ้าในซาอุดีอาระเบียถูกฮูตีโจมตี ผู้บาดเจ็บอย่างน้อย 13 คน",
+   "time": "2026-12-09T18:00:00Z",
+   "source": "https://www.middleeasteye.net/news/saudi-arabian-skyscraper-hit-houthi-strike-least-13-wounded",
+   "source_name": "Middle East Eye"
+  },
+  {
+   "id": "h5",
+   "conflict_id": "ukraine_russia",
+   "title_th": "ปูตินประกาศจะยึดซาปอริซเซียและเขตโดเนตสก์ทั้งหมด ขณะยูเครนโจมตีในรัสเซียตะวันตกมีผู้เสียชีวิต 8 คน",
+   "time": "2026-12-09T16:00:00Z",
+   "source": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h6",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "ผู้เชี่ยวชาญชี้สงครามสหรัฐ-อิหร่านยังไม่จบ ขณะการโจมตีรอบช่องแคบฮอร์มุซยังต่อเนื่อง",
+   "time": "2026-12-09T12:00:00Z",
+   "source": "https://www.jpost.com/middle-east/iran-news/article-917523",
+   "source_name": "The Jerusalem Post"
+  },
+  {
+   "id": "h7",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "กองกำลังพันธมิตรซาอุฯ เร่งรุกฮูตี สู้รบรอบเมืองตาอิซ หลังฮูตีโจมตีตึก Kingdom Tower ในริยาด",
    "time": "2026-12-09T12:00:00Z",
@@ -18,7 +58,7 @@
    "source_name": "The Media Line"
   },
   {
-   "id": "h3",
+   "id": "h8",
    "conflict_id": "thailand",
    "title_th": "อนุทินโจมตีการอภิปรายไม่ไว้วางใจว่าวุ่นวายและเต็มไปด้วยคำโกหก",
    "time": "2026-12-09T09:00:00Z",
@@ -26,7 +66,7 @@
    "source_name": "Bangkok Post"
   },
   {
-   "id": "h4",
+   "id": "h9",
    "conflict_id": "iran_us_israel_war",
    "title_th": "กาตาร์กล่าวหาอิหร่านโจมตีเรือขนส่ง LNG Umm Slal ระบุเป็นการยกระดับร้ายแรง ขณะอิหร่านอ้างเรือน้ำมันอีกลำชนทุ่นระเบิด",
    "time": "2026-12-09T06:00:00Z",
@@ -34,7 +74,7 @@
    "source_name": "The Defense Post"
   },
   {
-   "id": "h5",
+   "id": "h10",
    "conflict_id": "economy",
    "title_th": "เงินเฟ้อจีนส่อแรงส่งอ่อนลง นักเศรษฐศาสตร์เตือนความเสี่ยงราคาผู้ผลิตกลับไปติดลบ",
    "time": "2026-12-09T04:00:00Z",
@@ -42,7 +82,7 @@
    "source_name": "CNBC"
   },
   {
-   "id": "h6",
+   "id": "h11",
    "conflict_id": "iran_us_israel_war",
    "title_th": "ซาอุดีอาระเบียสกัดขีปนาวุธพุ่งเป้าริยาด ขณะเจ้าหน้าที่สหรัฐปฏิเสธแผนโจมตีอิหร่านร่วมกับอิสราเอลในเร็ว ๆ นี้",
    "time": "2026-12-08T08:00:00Z",
@@ -50,7 +90,7 @@
    "source_name": "Gulf News"
   },
   {
-   "id": "h7",
+   "id": "h12",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านอ้างเรือบรรทุกน้ำมัน 4 ลำชนทุ่นระเบิดและเกิดไฟไหม้ในช่องแคบฮอร์มุซ",
    "time": "2026-12-07T22:00:00Z",
@@ -58,15 +98,7 @@
    "source_name": "Al Arabiya"
   },
   {
-   "id": "h8",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "ความตึงเครียดรอบฮอร์มุซทวีขึ้น หลัง F-16 สหรัฐถูกยิงตกโดยไม่ตั้งใจและเรือพาณิชย์ถูกโจมตี ขณะเดโมแครตผลักดันจำกัดสงคราม",
-   "time": "2026-12-07T20:00:00Z",
-   "source": "https://www.stripes.com/theaters/middle_east/2026-12-07/shutdown-funding-iran-hormuz-attacks-ships-f-16-23689659.html",
-   "source_name": "Stars and Stripes"
-  },
-  {
-   "id": "h9",
+   "id": "h13",
    "conflict_id": "ukraine_russia",
    "title_th": "ยูเครนโจมตีโรงงานระเบิดและคลังกระสุนรัสเซียในนิจนีนอฟโกรอด เสนาธิการยืนยัน",
    "time": "2026-12-07T09:30:00Z",
@@ -74,36 +106,12 @@
    "source_name": "Kyiv Independent"
   },
   {
-   "id": "h10",
-   "conflict_id": "thailand",
-   "title_th": "สภาเริ่มอภิปรายไม่ไว้วางใจรัฐบาลอนุทิน 18 รัฐมนตรี อภิปรายถึงวันพฤหัสฯ ลงมติวันศุกร์",
-   "time": "2026-12-07T07:20:00Z",
-   "source": "https://www.nst.com.my/world/world/2026/12/1594488/thai-parliament-starts-no-confidence-debate-against-pm-17-ministers",
-   "source_name": "NST"
-  },
-  {
-   "id": "h11",
+   "id": "h14",
    "conflict_id": "economy",
    "title_th": "ส่งออกจีนเดือน พ.ย. พุ่งราว 30% นำเข้าเพิ่มราว 42% เกินดุลการค้าใกล้ระดับสูงสุดเป็นประวัติการณ์ของปีก่อน",
    "time": "2026-12-07T06:00:00Z",
    "source": "https://www.usnews.com/news/business/articles/2026-12-07/chinas-trade-surplus-edges-closer-to-last-years-record-as-november-exports-soar",
    "source_name": "AP"
-  },
-  {
-   "id": "h12",
-   "conflict_id": "gaza_israel",
-   "title_th": "อิสราเอลระบุสังหารผู้นำปีกทหารฮามาส นาเฟซ ซาบิห์ ในกาซา",
-   "time": "2026-12-06T10:00:00Z",
-   "source": "https://aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h13",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ฮูตีขู่โจมตีตึกระฟ้าและสำนักงานใหญ่ Aramco ขณะกองกำลังพันธมิตรซาอุฯ ตอบโต้",
-   "time": "2026-12-05T12:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
-   "source_name": "Al Jazeera"
   }
  ]
 }
