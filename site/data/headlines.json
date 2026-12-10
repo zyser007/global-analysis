@@ -1,16 +1,24 @@
 {
- "updated_at": "2026-12-09T13:16:00Z",
+ "updated_at": "2026-12-10T01:20:33Z",
  "items": [
   {
    "id": "h1",
    "conflict_id": "economy",
-   "title_th": "ฟิวเจอร์สสหรัฐผันผวนก่อนเฟดประกาศผลการประชุมดอกเบี้ย ตลาดจับตาทิศทางนโยบาย",
-   "time": "2026-12-09T09:30:00Z",
-   "source": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
-   "source_name": "Yahoo Finance"
+   "title_th": "เฟดขึ้นดอกเบี้ย 0.25 จุดเป็นครั้งที่สองในรอบสามเดือน สวนทางทรัมป์ที่เรียกร้องให้ลดดอกเบี้ย",
+   "time": "2026-12-09T19:30:00Z",
+   "source": "https://www.washingtonpost.com/business/2026/12/09/fed-raises-interest-rates-again-trump-demands-cuts/",
+   "source_name": "The Washington Post"
   },
   {
    "id": "h2",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "กองกำลังพันธมิตรซาอุฯ เร่งรุกฮูตี สู้รบรอบเมืองตาอิซ หลังฮูตีโจมตีตึก Kingdom Tower ในริยาด",
+   "time": "2026-12-09T12:00:00Z",
+   "source": "https://themedialine.org/headlines/saudi-led-coalition-intensifies-yemen-offensive-after-houthi-strike-on-riyadh-landmark/",
+   "source_name": "The Media Line"
+  },
+  {
+   "id": "h3",
    "conflict_id": "thailand",
    "title_th": "อนุทินโจมตีการอภิปรายไม่ไว้วางใจว่าวุ่นวายและเต็มไปด้วยคำโกหก",
    "time": "2026-12-09T09:00:00Z",
@@ -18,7 +26,7 @@
    "source_name": "Bangkok Post"
   },
   {
-   "id": "h3",
+   "id": "h4",
    "conflict_id": "iran_us_israel_war",
    "title_th": "กาตาร์กล่าวหาอิหร่านโจมตีเรือขนส่ง LNG Umm Slal ระบุเป็นการยกระดับร้ายแรง ขณะอิหร่านอ้างเรือน้ำมันอีกลำชนทุ่นระเบิด",
    "time": "2026-12-09T06:00:00Z",
@@ -26,20 +34,12 @@
    "source_name": "The Defense Post"
   },
   {
-   "id": "h4",
+   "id": "h5",
    "conflict_id": "economy",
    "title_th": "เงินเฟ้อจีนส่อแรงส่งอ่อนลง นักเศรษฐศาสตร์เตือนความเสี่ยงราคาผู้ผลิตกลับไปติดลบ",
    "time": "2026-12-09T04:00:00Z",
    "source": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
    "source_name": "CNBC"
-  },
-  {
-   "id": "h5",
-   "conflict_id": "economy",
-   "title_th": "ฟิวเจอร์สสหรัฐขยับขึ้น หุ้นชิปฟื้น ตลาดรอผลประชุมเฟดวันพุธ นักลงทุนคาดขึ้นดอกเบี้ยอย่างน้อย 25 bp",
-   "time": "2026-12-08T12:48:00Z",
-   "source": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
-   "source_name": "Yahoo Finance"
   },
   {
    "id": "h6",
