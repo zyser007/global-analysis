@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-10T11:17:11Z",
- "checked": "2026-12-10T11:17:11Z",
+ "updated": "2026-12-10T12:25:40Z",
+ "checked": "2026-12-10T12:25:40Z",
  "ok": true,
  "message_th": "",
  "feeds": {
   "gdacs": {
    "ok": true,
-   "fetched": "2026-12-10T11:17:11Z",
+   "fetched": "2026-12-10T12:25:40Z",
    "count": 4,
    "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;WF;DR&alertlevel=orange;red&fromDate=2026-10-26&toDate=2026-12-11&pagesize=100&pagenumber=1"
   },
   "usgs": {
    "ok": true,
-   "fetched": "2026-12-10T11:17:11Z",
+   "fetched": "2026-12-10T12:25:40Z",
    "count": 1,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson"
   }
@@ -72,16 +72,16 @@
     "El Salvador",
     "United States"
    ],
-   "lat": 18.296,
-   "lon": -95.161,
+   "lat": 17.822,
+   "lon": -95.014,
    "start": "2026-04-21T00:00:00Z",
-   "end": "2026-11-25T00:00:00Z",
-   "updated": "2026-11-27T05:57:09Z",
+   "end": "2026-12-10T11:17:24Z",
+   "updated": "2026-12-10T11:17:34Z",
    "alert_level": "orange",
-   "severity_th": "ภัยแล้งด้านการเกษตร พื้นที่ราว 728,311 ตร.กม.",
-   "severity_value": 728311.0,
+   "severity_th": "ภัยแล้งด้านการเกษตร พื้นที่ราว 667,282 ตร.กม.",
+   "severity_value": 667282.0,
    "severity_unit": "km2",
-   "source_url": "https://www.gdacs.org/report.aspx?eventid=1027449&episodeid=15&eventtype=DR",
+   "source_url": "https://www.gdacs.org/report.aspx?eventid=1027449&episodeid=16&eventtype=DR",
    "source_name": "GDACS"
   },
   {
