@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-10T13:15:39Z",
+ "updated_at": "2026-12-11T01:20:11Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "economy",
+   "title_th": "วอลล์สตรีทดิ่งราว 3% หลังหุ้นเอไอถูกเทขายและเงินเฟ้อสหรัฐยังร้อน ตลาดกังวลเฟดขึ้นดอกเบี้ยต่อ",
+   "time": "2026-12-10T21:30:00Z",
+   "source": "https://www.nst.com.my/business/corporate/2026/12/1596738/wall-st-tumbles-ai-fears-jolt-tech-more-rate-hikes-seen",
+   "source_name": "Reuters (NST)"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "ukraine_russia",
+   "title_th": "ปูตินขู่ตอบโต้ที่ยูเครนโจมตีเรือรัสเซีย อ้างกองทัพถือความริเริ่มเชิงยุทธศาสตร์ในสนามรบ",
+   "time": "2026-12-10T09:00:00Z",
+   "source": "https://uk.news.yahoo.com/ukraine-russia-war-latest-rubio-044229144.html",
+   "source_name": "Yahoo News UK"
+  },
+  {
+   "id": "h3",
    "conflict_id": "lebanon_israel_hezbollah",
    "title_th": "ทหารอิสราเอลบุกค้นบ้านผู้บัญชาการหน่วยอาซิซของฮิซบอลเลาะห์ที่ถูกสังหาร ในเลบานอนใต้",
    "time": "2026-12-10T08:00:00Z",
@@ -10,15 +26,7 @@
    "source_name": "The Jerusalem Post"
   },
   {
-   "id": "h2",
-   "conflict_id": "economy",
-   "title_th": "วอลล์สตรีทผันผวนแรงแต่ปิดเกือบเท่าเดิม หลังเฟดขึ้นดอกเบี้ยและส่งสัญญาณว่ายังมีขึ้นอีก",
-   "time": "2026-12-09T21:30:00Z",
-   "source": "https://www.bnnbloomberg.ca/markets/2026/12/09/stocks-dip-modestly-after-the-us-federal-reserve-hikes-interest-rates-and-indicates-more-to-come/",
-   "source_name": "BNN Bloomberg"
-  },
-  {
-   "id": "h3",
+   "id": "h4",
    "conflict_id": "economy",
    "title_th": "เฟดขึ้นดอกเบี้ย 0.25 จุดเป็นครั้งที่สองในรอบสามเดือน สวนทางทรัมป์ที่เรียกร้องให้ลดดอกเบี้ย",
    "time": "2026-12-09T19:30:00Z",
@@ -26,15 +34,15 @@
    "source_name": "The Washington Post"
   },
   {
-   "id": "h4",
+   "id": "h5",
    "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ตึกระฟ้าในซาอุดีอาระเบียถูกฮูตีโจมตี ผู้บาดเจ็บอย่างน้อย 13 คน",
+   "title_th": "ขีปนาวุธฮูตีพุ่งใส่ตึก Kingdom Tower กลางริยาด ผู้บาดเจ็บ 13 คน",
    "time": "2026-12-09T18:00:00Z",
-   "source": "https://www.middleeasteye.net/news/saudi-arabian-skyscraper-hit-houthi-strike-least-13-wounded",
-   "source_name": "Middle East Eye"
+   "source": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+   "source_name": "Al Jazeera"
   },
   {
-   "id": "h5",
+   "id": "h6",
    "conflict_id": "ukraine_russia",
    "title_th": "ปูตินประกาศจะยึดซาปอริซเซียและเขตโดเนตสก์ทั้งหมด ขณะยูเครนโจมตีในรัสเซียตะวันตกมีผู้เสียชีวิต 8 คน",
    "time": "2026-12-09T16:00:00Z",
@@ -42,7 +50,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h6",
+   "id": "h7",
    "conflict_id": "iran_us_israel_war",
    "title_th": "ผู้เชี่ยวชาญชี้สงครามสหรัฐ-อิหร่านยังไม่จบ ขณะการโจมตีรอบช่องแคบฮอร์มุซยังต่อเนื่อง",
    "time": "2026-12-09T12:00:00Z",
@@ -50,7 +58,7 @@
    "source_name": "The Jerusalem Post"
   },
   {
-   "id": "h7",
+   "id": "h8",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "กองกำลังพันธมิตรซาอุฯ เร่งรุกฮูตี สู้รบรอบเมืองตาอิซ หลังฮูตีโจมตีตึก Kingdom Tower ในริยาด",
    "time": "2026-12-09T12:00:00Z",
@@ -58,7 +66,7 @@
    "source_name": "The Media Line"
   },
   {
-   "id": "h8",
+   "id": "h9",
    "conflict_id": "thailand",
    "title_th": "อนุทินโจมตีการอภิปรายไม่ไว้วางใจว่าวุ่นวายและเต็มไปด้วยคำโกหก",
    "time": "2026-12-09T09:00:00Z",
@@ -66,7 +74,7 @@
    "source_name": "Bangkok Post"
   },
   {
-   "id": "h9",
+   "id": "h10",
    "conflict_id": "iran_us_israel_war",
    "title_th": "กาตาร์กล่าวหาอิหร่านโจมตีเรือขนส่ง LNG Umm Slal ระบุเป็นการยกระดับร้ายแรง ขณะอิหร่านอ้างเรือน้ำมันอีกลำชนทุ่นระเบิด",
    "time": "2026-12-09T06:00:00Z",
@@ -74,7 +82,7 @@
    "source_name": "The Defense Post"
   },
   {
-   "id": "h10",
+   "id": "h11",
    "conflict_id": "economy",
    "title_th": "เงินเฟ้อจีนส่อแรงส่งอ่อนลง นักเศรษฐศาสตร์เตือนความเสี่ยงราคาผู้ผลิตกลับไปติดลบ",
    "time": "2026-12-09T04:00:00Z",
@@ -82,36 +90,12 @@
    "source_name": "CNBC"
   },
   {
-   "id": "h11",
+   "id": "h12",
    "conflict_id": "iran_us_israel_war",
    "title_th": "ซาอุดีอาระเบียสกัดขีปนาวุธพุ่งเป้าริยาด ขณะเจ้าหน้าที่สหรัฐปฏิเสธแผนโจมตีอิหร่านร่วมกับอิสราเอลในเร็ว ๆ นี้",
    "time": "2026-12-08T08:00:00Z",
    "source": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893",
    "source_name": "Gulf News"
-  },
-  {
-   "id": "h12",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "อิหร่านอ้างเรือบรรทุกน้ำมัน 4 ลำชนทุ่นระเบิดและเกิดไฟไหม้ในช่องแคบฮอร์มุซ",
-   "time": "2026-12-07T22:00:00Z",
-   "source": "https://english.alarabiya.net/News/middle-east/2026/12/07/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz",
-   "source_name": "Al Arabiya"
-  },
-  {
-   "id": "h13",
-   "conflict_id": "ukraine_russia",
-   "title_th": "ยูเครนโจมตีโรงงานระเบิดและคลังกระสุนรัสเซียในนิจนีนอฟโกรอด เสนาธิการยืนยัน",
-   "time": "2026-12-07T09:30:00Z",
-   "source": "https://kyivindependent.com/ukraine-war-latest-ukraine-strikes-key-russian-explosives-factory-military-arsenal-in-nizhny-novgorod/",
-   "source_name": "Kyiv Independent"
-  },
-  {
-   "id": "h14",
-   "conflict_id": "economy",
-   "title_th": "ส่งออกจีนเดือน พ.ย. พุ่งราว 30% นำเข้าเพิ่มราว 42% เกินดุลการค้าใกล้ระดับสูงสุดเป็นประวัติการณ์ของปีก่อน",
-   "time": "2026-12-07T06:00:00Z",
-   "source": "https://www.usnews.com/news/business/articles/2026-12-07/chinas-trade-surplus-edges-closer-to-last-years-record-as-november-exports-soar",
-   "source_name": "AP"
   }
  ]
 }
