@@ -1,8 +1,72 @@
 {
- "updated_at": "2026-12-11T01:20:11Z",
+ "updated_at": "2026-12-12T01:18:36Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "economy",
+   "title_th": "วอลล์สตรีทขยับขึ้นหลังน้ำมันดิ่ง หุ้นเอไอนิ่งขึ้น แต่ดัชนีหลักยังปิดสัปดาห์ติดลบหนัก",
+   "time": "2026-12-11T21:00:00Z",
+   "source": "https://www.washingtontimes.com/news/2026/dec/11/wall-street-halting-global-sell-oil-prices-drop-ai-stocks-stabilize/",
+   "source_name": "Washington Times (AP)"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "ukraine_russia",
+   "title_th": "ทรัมป์ระบุปูตินตกลงหยุดยิงช่วงปีใหม่และคริสต์มาสออร์ทอดอกซ์ต้นเดือนมกราคม มอสโกยืนยันภายหลัง",
+   "time": "2026-12-11T19:00:00Z",
+   "source": "https://www.yahoo.com/news/world/articles/friday-december-11-russia-war-175243391.html?fr=yhssrp_catchall",
+   "source_name": "Reuters (Yahoo News)"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "วิกฤตฮอร์มุซลากยาว สหรัฐเปลี่ยนเส้นทางเรือ 170 ลำ การจราจรในช่องแคบลดลงราว 80%",
+   "time": "2026-12-11T16:00:00Z",
+   "source": "https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736",
+   "source_name": "Gulf News"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "ukraine_russia",
+   "title_th": "ระเบิดรถกลางกรุงเคียฟสังหารนายทหารระดับสูงของยูเครน 3 นาย รวมพลจัตวา ขณะรัสเซียโจมตีด้วยขีปนาวุธทั้งคืน",
+   "time": "2026-12-11T15:00:00Z",
+   "source": "https://www.rferl.org/a/ukrainian-general-killed-kyiv-car-explosion-trump-putin-holiday-ceasefire/33918073.html",
+   "source_name": "RFE/RL"
+  },
+  {
+   "id": "h5",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "กองเรือ IRGC ระบุเรือบรรทุกน้ำมัน 2 ลำชนทุ่นระเบิดในช่องแคบฮอร์มุซ เกิดระเบิดและไฟไหม้รุนแรง",
+   "time": "2026-12-11T12:00:00Z",
+   "source": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h6",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "การสู้รบในเยเมนรุนแรงขึ้น ฮูตีเพิ่มการปิดล้อมเมืองตาอิซ รายงานฮูตีเสียชีวิตอย่างน้อย 215 คน",
+   "time": "2026-12-11T10:00:00Z",
+   "source": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h7",
+   "conflict_id": "ukraine_russia",
+   "title_th": "รัสเซียยิงขีปนาวุธใส่ยูเครนช่วงเช้า เกิดระเบิดในเขตแคร์ซีกัน",
+   "time": "2026-12-11T06:00:00Z",
+   "source": "https://kyivindependent.com/russia-launches-missile-attack-on-ukraine-explosions-reported-in-cherkasy-oblast/",
+   "source_name": "Kyiv Independent"
+  },
+  {
+   "id": "h8",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "กองกำลังพันธมิตรซาอุฯ โจมตีเยเมนวงกว้าง หลังฮูตีโจมตีตึกระฟ้ากลางริยาด",
+   "time": "2026-12-11T03:00:00Z",
+   "source": "https://www.manilatimes.net/2026/12/11/world/americas-emea/yemen-hit-anew-after-riyadh-tower-attacked/2488079",
+   "source_name": "Manila Times (AFP)"
+  },
+  {
+   "id": "h9",
    "conflict_id": "economy",
    "title_th": "วอลล์สตรีทดิ่งราว 3% หลังหุ้นเอไอถูกเทขายและเงินเฟ้อสหรัฐยังร้อน ตลาดกังวลเฟดขึ้นดอกเบี้ยต่อ",
    "time": "2026-12-10T21:30:00Z",
@@ -10,23 +74,7 @@
    "source_name": "Reuters (NST)"
   },
   {
-   "id": "h2",
-   "conflict_id": "ukraine_russia",
-   "title_th": "ปูตินขู่ตอบโต้ที่ยูเครนโจมตีเรือรัสเซีย อ้างกองทัพถือความริเริ่มเชิงยุทธศาสตร์ในสนามรบ",
-   "time": "2026-12-10T09:00:00Z",
-   "source": "https://uk.news.yahoo.com/ukraine-russia-war-latest-rubio-044229144.html",
-   "source_name": "Yahoo News UK"
-  },
-  {
-   "id": "h3",
-   "conflict_id": "lebanon_israel_hezbollah",
-   "title_th": "ทหารอิสราเอลบุกค้นบ้านผู้บัญชาการหน่วยอาซิซของฮิซบอลเลาะห์ที่ถูกสังหาร ในเลบานอนใต้",
-   "time": "2026-12-10T08:00:00Z",
-   "source": "https://jpost.com/israel-news/defense-news/article-917691",
-   "source_name": "The Jerusalem Post"
-  },
-  {
-   "id": "h4",
+   "id": "h10",
    "conflict_id": "economy",
    "title_th": "เฟดขึ้นดอกเบี้ย 0.25 จุดเป็นครั้งที่สองในรอบสามเดือน สวนทางทรัมป์ที่เรียกร้องให้ลดดอกเบี้ย",
    "time": "2026-12-09T19:30:00Z",
@@ -34,7 +82,7 @@
    "source_name": "The Washington Post"
   },
   {
-   "id": "h5",
+   "id": "h11",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "ขีปนาวุธฮูตีพุ่งใส่ตึก Kingdom Tower กลางริยาด ผู้บาดเจ็บ 13 คน",
    "time": "2026-12-09T18:00:00Z",
@@ -42,7 +90,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h6",
+   "id": "h12",
    "conflict_id": "ukraine_russia",
    "title_th": "ปูตินประกาศจะยึดซาปอริซเซียและเขตโดเนตสก์ทั้งหมด ขณะยูเครนโจมตีในรัสเซียตะวันตกมีผู้เสียชีวิต 8 คน",
    "time": "2026-12-09T16:00:00Z",
@@ -50,52 +98,12 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h7",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "ผู้เชี่ยวชาญชี้สงครามสหรัฐ-อิหร่านยังไม่จบ ขณะการโจมตีรอบช่องแคบฮอร์มุซยังต่อเนื่อง",
-   "time": "2026-12-09T12:00:00Z",
-   "source": "https://www.jpost.com/middle-east/iran-news/article-917523",
-   "source_name": "The Jerusalem Post"
-  },
-  {
-   "id": "h8",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "กองกำลังพันธมิตรซาอุฯ เร่งรุกฮูตี สู้รบรอบเมืองตาอิซ หลังฮูตีโจมตีตึก Kingdom Tower ในริยาด",
-   "time": "2026-12-09T12:00:00Z",
-   "source": "https://themedialine.org/headlines/saudi-led-coalition-intensifies-yemen-offensive-after-houthi-strike-on-riyadh-landmark/",
-   "source_name": "The Media Line"
-  },
-  {
-   "id": "h9",
+   "id": "h13",
    "conflict_id": "thailand",
    "title_th": "อนุทินโจมตีการอภิปรายไม่ไว้วางใจว่าวุ่นวายและเต็มไปด้วยคำโกหก",
    "time": "2026-12-09T09:00:00Z",
    "source": "https://www.bangkokpost.com/thailand/politics/3368744/anutin-slams-debate-as-shambolic-lieriddled",
    "source_name": "Bangkok Post"
-  },
-  {
-   "id": "h10",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "กาตาร์กล่าวหาอิหร่านโจมตีเรือขนส่ง LNG Umm Slal ระบุเป็นการยกระดับร้ายแรง ขณะอิหร่านอ้างเรือน้ำมันอีกลำชนทุ่นระเบิด",
-   "time": "2026-12-09T06:00:00Z",
-   "source": "https://thedefensepost.com/2026/12/09/qatar-blames-iran-attack-tanker/",
-   "source_name": "The Defense Post"
-  },
-  {
-   "id": "h11",
-   "conflict_id": "economy",
-   "title_th": "เงินเฟ้อจีนส่อแรงส่งอ่อนลง นักเศรษฐศาสตร์เตือนความเสี่ยงราคาผู้ผลิตกลับไปติดลบ",
-   "time": "2026-12-09T04:00:00Z",
-   "source": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
-   "source_name": "CNBC"
-  },
-  {
-   "id": "h12",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "ซาอุดีอาระเบียสกัดขีปนาวุธพุ่งเป้าริยาด ขณะเจ้าหน้าที่สหรัฐปฏิเสธแผนโจมตีอิหร่านร่วมกับอิสราเอลในเร็ว ๆ นี้",
-   "time": "2026-12-08T08:00:00Z",
-   "source": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893",
-   "source_name": "Gulf News"
   }
  ]
 }
