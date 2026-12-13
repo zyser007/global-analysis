@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-12T13:13:39Z",
+ "updated_at": "2026-12-13T01:19:31Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "ukraine_russia",
+   "title_th": "รัสเซียและยูเครนตกลงหยุดยิงช่วงเทศกาล 2 ครั้ง รวมช่วงปีใหม่ 31 ธ.ค.–2 ม.ค. หลังทรัมป์โทรหาผู้นำทั้งสองฝ่าย",
+   "time": "2026-12-12T10:00:00Z",
+   "source": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h2",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านประกาศห้ามเรือที่เคยเข้าท่าเรืออิสราเอลผ่านฮอร์มุซ 24 เดือน เริ่ม 1 ม.ค. 2570",
    "time": "2026-12-12T08:00:00Z",
@@ -10,20 +18,12 @@
    "source_name": "Marine Insight"
   },
   {
-   "id": "h2",
-   "conflict_id": "economy",
-   "title_th": "วอลล์สตรีทขยับขึ้นหลังน้ำมันดิ่ง หุ้นเอไอนิ่งขึ้น แต่ดัชนีหลักยังปิดสัปดาห์ติดลบหนัก",
-   "time": "2026-12-11T21:00:00Z",
-   "source": "https://www.washingtontimes.com/news/2026/dec/11/wall-street-halting-global-sell-oil-prices-drop-ai-stocks-stabilize/",
-   "source_name": "Washington Times (AP)"
-  },
-  {
    "id": "h3",
-   "conflict_id": "ukraine_russia",
-   "title_th": "ทรัมป์ระบุปูตินตกลงหยุดยิงช่วงปีใหม่และคริสต์มาสออร์ทอดอกซ์ต้นเดือนมกราคม มอสโกยืนยันภายหลัง",
-   "time": "2026-12-11T19:00:00Z",
-   "source": "https://www.yahoo.com/news/world/articles/friday-december-11-russia-war-175243391.html?fr=yhssrp_catchall",
-   "source_name": "Reuters (Yahoo News)"
+   "conflict_id": "economy",
+   "title_th": "วอลล์สตรีทปิดสัปดาห์ฟื้นตัวบางส่วนหลังความกังวลฟองสบู่เอไอคลาย ตลาดยุโรปลดการขาดทุน",
+   "time": "2026-12-12T01:00:00Z",
+   "source": "https://www.malaymail.com/news/money/2026/12/12/wall-street-rebounds-as-ai-fears-ease-after-bruising-sell-off/246901",
+   "source_name": "Malay Mail (AFP)"
   },
   {
    "id": "h4",
@@ -51,19 +51,19 @@
   },
   {
    "id": "h7",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "อิหร่านประกาศให้ 12 ธ.ค. เป็นวันหยุดทั่วประเทศ เพื่อประหยัดพลังงานและสกัดไข้หวัดใหญ่",
+   "time": "2026-12-11T10:53:00Z",
+   "source": "https://www.trend.az/iran/4256513.html",
+   "source_name": "Trend News Agency"
+  },
+  {
+   "id": "h8",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "การสู้รบในเยเมนรุนแรงขึ้น ฮูตีเพิ่มการปิดล้อมเมืองตาอิซ รายงานฮูตีเสียชีวิตอย่างน้อย 215 คน",
    "time": "2026-12-11T10:00:00Z",
    "source": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten",
    "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h8",
-   "conflict_id": "ukraine_russia",
-   "title_th": "รัสเซียยิงขีปนาวุธใส่ยูเครนช่วงเช้า เกิดระเบิดในเขตแคร์ซีกัน",
-   "time": "2026-12-11T06:00:00Z",
-   "source": "https://kyivindependent.com/russia-launches-missile-attack-on-ukraine-explosions-reported-in-cherkasy-oblast/",
-   "source_name": "Kyiv Independent"
   },
   {
    "id": "h9",
