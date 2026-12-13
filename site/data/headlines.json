@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-13T01:19:31Z",
+ "updated_at": "2026-12-13T13:12:41Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ฮูตีอ้างโจมตีท่อส่งน้ำมันตะวันออก–ตะวันตก ย่านการเงินริยาด และท่าเรือเจดดาห์ของซาอุฯ",
+   "time": "2026-12-13T06:00:00Z",
+   "source": "https://tribune.com.pk/story/2645332/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port",
+   "source_name": "Express Tribune"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "gaza_israel",
+   "title_th": "อิสราเอลโจมตีฉนวนกาซาเสียชีวิต 4 ราย รวมหญิงตั้งครรภ์ ยอดตายหลังหยุดยิงทะลุ 1,720 ราย",
+   "time": "2026-12-12T15:00:00Z",
+   "source": "https://www.arabnews.pk/middle-east/israeli-strikes-kill-four-in-gaza-emergency-workers-3009775",
+   "source_name": "Arab News (AFP)"
+  },
+  {
+   "id": "h3",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียและยูเครนตกลงหยุดยิงช่วงเทศกาล 2 ครั้ง รวมช่วงปีใหม่ 31 ธ.ค.–2 ม.ค. หลังทรัมป์โทรหาผู้นำทั้งสองฝ่าย",
    "time": "2026-12-12T10:00:00Z",
@@ -10,15 +26,15 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h2",
+   "id": "h4",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านประกาศห้ามเรือที่เคยเข้าท่าเรืออิสราเอลผ่านฮอร์มุซ 24 เดือน เริ่ม 1 ม.ค. 2570",
    "time": "2026-12-12T08:00:00Z",
-   "source": "https://www.marineinsight.com/hormuz-ban-israeli-ports/",
-   "source_name": "Marine Insight"
+   "source": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+   "source_name": "Al Jazeera"
   },
   {
-   "id": "h3",
+   "id": "h5",
    "conflict_id": "economy",
    "title_th": "วอลล์สตรีทปิดสัปดาห์ฟื้นตัวบางส่วนหลังความกังวลฟองสบู่เอไอคลาย ตลาดยุโรปลดการขาดทุน",
    "time": "2026-12-12T01:00:00Z",
@@ -26,7 +42,7 @@
    "source_name": "Malay Mail (AFP)"
   },
   {
-   "id": "h4",
+   "id": "h6",
    "conflict_id": "iran_us_israel_war",
    "title_th": "วิกฤตฮอร์มุซลากยาว สหรัฐเปลี่ยนเส้นทางเรือ 170 ลำ การจราจรในช่องแคบลดลงราว 80%",
    "time": "2026-12-11T16:00:00Z",
@@ -34,7 +50,7 @@
    "source_name": "Gulf News"
   },
   {
-   "id": "h5",
+   "id": "h7",
    "conflict_id": "ukraine_russia",
    "title_th": "ระเบิดรถกลางกรุงเคียฟสังหารนายทหารระดับสูงของยูเครน 3 นาย รวมพลจัตวา ขณะรัสเซียโจมตีด้วยขีปนาวุธทั้งคืน",
    "time": "2026-12-11T15:00:00Z",
@@ -42,7 +58,7 @@
    "source_name": "RFE/RL"
   },
   {
-   "id": "h6",
+   "id": "h8",
    "conflict_id": "iran_us_israel_war",
    "title_th": "กองเรือ IRGC ระบุเรือบรรทุกน้ำมัน 2 ลำชนทุ่นระเบิดในช่องแคบฮอร์มุซ เกิดระเบิดและไฟไหม้รุนแรง",
    "time": "2026-12-11T12:00:00Z",
@@ -50,15 +66,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h7",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "อิหร่านประกาศให้ 12 ธ.ค. เป็นวันหยุดทั่วประเทศ เพื่อประหยัดพลังงานและสกัดไข้หวัดใหญ่",
-   "time": "2026-12-11T10:53:00Z",
-   "source": "https://www.trend.az/iran/4256513.html",
-   "source_name": "Trend News Agency"
-  },
-  {
-   "id": "h8",
+   "id": "h9",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "การสู้รบในเยเมนรุนแรงขึ้น ฮูตีเพิ่มการปิดล้อมเมืองตาอิซ รายงานฮูตีเสียชีวิตอย่างน้อย 215 คน",
    "time": "2026-12-11T10:00:00Z",
@@ -66,7 +74,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h9",
+   "id": "h10",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "กองกำลังพันธมิตรซาอุฯ โจมตีเยเมนวงกว้าง หลังฮูตีโจมตีตึกระฟ้ากลางริยาด",
    "time": "2026-12-11T03:00:00Z",
@@ -74,20 +82,12 @@
    "source_name": "Manila Times (AFP)"
   },
   {
-   "id": "h10",
+   "id": "h11",
    "conflict_id": "economy",
    "title_th": "เฟดขึ้นดอกเบี้ย 0.25 จุดเป็นครั้งที่สองในรอบสามเดือน สวนทางทรัมป์ที่เรียกร้องให้ลดดอกเบี้ย",
    "time": "2026-12-09T19:30:00Z",
    "source": "https://www.washingtonpost.com/business/2026/12/09/fed-raises-interest-rates-again-trump-demands-cuts/",
    "source_name": "The Washington Post"
-  },
-  {
-   "id": "h11",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ขีปนาวุธฮูตีพุ่งใส่ตึก Kingdom Tower กลางริยาด ผู้บาดเจ็บ 13 คน",
-   "time": "2026-12-09T18:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
-   "source_name": "Al Jazeera"
   },
   {
    "id": "h12",
