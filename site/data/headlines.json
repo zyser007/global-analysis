@@ -1,8 +1,64 @@
 {
- "updated_at": "2026-12-13T13:12:41Z",
+ "updated_at": "2026-12-14T13:18:01Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "gaza_israel",
+   "title_th": "อิสราเอลโจมตีทั่วกาซา ชาวปาเลสไตน์เสียชีวิตอย่างน้อย 7 ราย รวมเด็ก 1 คน",
+   "time": "2026-12-14T10:00:00Z",
+   "source": "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
+   "source_name": "Euronews"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "UAE ประณามการโจมตีด้วยโดรนของอิหร่านต่อคูเวตซ้ำอีกครั้ง ขณะสงครามตะวันออกกลางยังตึงเครียด",
+   "time": "2026-12-14T09:00:00Z",
+   "source": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-14-2026",
+   "source_name": "Khaleej Times"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "world",
+   "title_th": "รัฐบาลอิสราเอลชุดใหม่เปิดการสอบสวนเหตุ 7 ต.ค. สวนทางเนทันยาฮู",
+   "time": "2026-12-14T09:00:00Z",
+   "source": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+   "source_name": "NPR"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "โรงพยาบาลในตาอิซถูกโจมตี ขณะการสู้รบในเยเมนรุนแรงขึ้นทั่วประเทศ",
+   "time": "2026-12-14T08:00:00Z",
+   "source": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h5",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ซาอุฯ ประณามการโจมตีของฮูตีต่อพื้นที่พลเรือนในริยาด และเรียกร้องประชาคมโลกดำเนินการ",
+   "time": "2026-12-14T07:00:00Z",
+   "source": "https://www.spa.gov.sa/en/N2731984",
+   "source_name": "Saudi Press Agency"
+  },
+  {
+   "id": "h6",
+   "conflict_id": "taiwan_strait",
+   "title_th": "ไทเปติดต่อสหรัฐเรื่องการขายอาวุธ ก่อนการเจรจาทรัมป์–สี",
+   "time": "2026-12-13T21:00:00Z",
+   "source": "https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869452",
+   "source_name": "Taipei Times"
+  },
+  {
+   "id": "h7",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "Bloomberg: การโจมตีของฮูตีคุกคามเศรษฐกิจ การขายหุ้นไอพีโอ และแผนยุทธศาสตร์ของซาอุดีอาระเบีย",
+   "time": "2026-12-13T20:00:00Z",
+   "source": "https://www.bloomberg.com/news/articles/2026-12-13/saudi-arabia-s-mbs-faces-houthi-war-threat-to-economy-ipos-sports-ambitions",
+   "source_name": "Bloomberg"
+  },
+  {
+   "id": "h8",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "ฮูตีอ้างโจมตีท่อส่งน้ำมันตะวันออก–ตะวันตก ย่านการเงินริยาด และท่าเรือเจดดาห์ของซาอุฯ",
    "time": "2026-12-13T06:00:00Z",
@@ -10,7 +66,7 @@
    "source_name": "Express Tribune"
   },
   {
-   "id": "h2",
+   "id": "h9",
    "conflict_id": "gaza_israel",
    "title_th": "อิสราเอลโจมตีฉนวนกาซาเสียชีวิต 4 ราย รวมหญิงตั้งครรภ์ ยอดตายหลังหยุดยิงทะลุ 1,720 ราย",
    "time": "2026-12-12T15:00:00Z",
@@ -18,7 +74,15 @@
    "source_name": "Arab News (AFP)"
   },
   {
-   "id": "h3",
+   "id": "h10",
+   "conflict_id": "economy",
+   "title_th": "สรุปสัปดาห์: น้ำมันลดราว 7% หุ้นลดราว 3% จับตา 3 ธนาคารกลางประชุมสัปดาห์หน้า",
+   "time": "2026-12-12T12:00:00Z",
+   "source": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026",
+   "source_name": "The Company Chronicle"
+  },
+  {
+   "id": "h11",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียและยูเครนตกลงหยุดยิงช่วงเทศกาล 2 ครั้ง รวมช่วงปีใหม่ 31 ธ.ค.–2 ม.ค. หลังทรัมป์โทรหาผู้นำทั้งสองฝ่าย",
    "time": "2026-12-12T10:00:00Z",
@@ -26,7 +90,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h4",
+   "id": "h12",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านประกาศห้ามเรือที่เคยเข้าท่าเรืออิสราเอลผ่านฮอร์มุซ 24 เดือน เริ่ม 1 ม.ค. 2570",
    "time": "2026-12-12T08:00:00Z",
@@ -34,68 +98,12 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h5",
-   "conflict_id": "economy",
-   "title_th": "วอลล์สตรีทปิดสัปดาห์ฟื้นตัวบางส่วนหลังความกังวลฟองสบู่เอไอคลาย ตลาดยุโรปลดการขาดทุน",
-   "time": "2026-12-12T01:00:00Z",
-   "source": "https://www.malaymail.com/news/money/2026/12/12/wall-street-rebounds-as-ai-fears-ease-after-bruising-sell-off/246901",
-   "source_name": "Malay Mail (AFP)"
-  },
-  {
-   "id": "h6",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "วิกฤตฮอร์มุซลากยาว สหรัฐเปลี่ยนเส้นทางเรือ 170 ลำ การจราจรในช่องแคบลดลงราว 80%",
-   "time": "2026-12-11T16:00:00Z",
-   "source": "https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736",
-   "source_name": "Gulf News"
-  },
-  {
-   "id": "h7",
-   "conflict_id": "ukraine_russia",
-   "title_th": "ระเบิดรถกลางกรุงเคียฟสังหารนายทหารระดับสูงของยูเครน 3 นาย รวมพลจัตวา ขณะรัสเซียโจมตีด้วยขีปนาวุธทั้งคืน",
-   "time": "2026-12-11T15:00:00Z",
-   "source": "https://www.rferl.org/a/ukrainian-general-killed-kyiv-car-explosion-trump-putin-holiday-ceasefire/33918073.html",
-   "source_name": "RFE/RL"
-  },
-  {
-   "id": "h8",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "กองเรือ IRGC ระบุเรือบรรทุกน้ำมัน 2 ลำชนทุ่นระเบิดในช่องแคบฮอร์มุซ เกิดระเบิดและไฟไหม้รุนแรง",
-   "time": "2026-12-11T12:00:00Z",
-   "source": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h9",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "การสู้รบในเยเมนรุนแรงขึ้น ฮูตีเพิ่มการปิดล้อมเมืองตาอิซ รายงานฮูตีเสียชีวิตอย่างน้อย 215 คน",
-   "time": "2026-12-11T10:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h10",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "กองกำลังพันธมิตรซาอุฯ โจมตีเยเมนวงกว้าง หลังฮูตีโจมตีตึกระฟ้ากลางริยาด",
-   "time": "2026-12-11T03:00:00Z",
-   "source": "https://www.manilatimes.net/2026/12/11/world/americas-emea/yemen-hit-anew-after-riyadh-tower-attacked/2488079",
-   "source_name": "Manila Times (AFP)"
-  },
-  {
-   "id": "h11",
+   "id": "h13",
    "conflict_id": "economy",
    "title_th": "เฟดขึ้นดอกเบี้ย 0.25 จุดเป็นครั้งที่สองในรอบสามเดือน สวนทางทรัมป์ที่เรียกร้องให้ลดดอกเบี้ย",
    "time": "2026-12-09T19:30:00Z",
    "source": "https://www.washingtonpost.com/business/2026/12/09/fed-raises-interest-rates-again-trump-demands-cuts/",
    "source_name": "The Washington Post"
-  },
-  {
-   "id": "h12",
-   "conflict_id": "ukraine_russia",
-   "title_th": "ปูตินประกาศจะยึดซาปอริซเซียและเขตโดเนตสก์ทั้งหมด ขณะยูเครนโจมตีในรัสเซียตะวันตกมีผู้เสียชีวิต 8 คน",
-   "time": "2026-12-09T16:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
-   "source_name": "Al Jazeera"
   }
  ]
 }
