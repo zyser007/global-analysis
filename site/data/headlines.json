@@ -1,8 +1,72 @@
 {
- "updated_at": "2026-12-14T13:18:01Z",
+ "updated_at": "2026-12-15T13:16:08Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "UKMTO รายงานเรือถูกโจมตี 4 ครั้งในช่องแคบฮอร์มุซช่วงวันอาทิตย์–จันทร์",
+   "time": "2026-12-15T10:11:00Z",
+   "source": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700",
+   "source_name": "ABC News"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "thailand",
+   "title_th": "SET ปิด 1,441.49 จุด ลด 0.62% มูลค่าซื้อขาย 4.15 หมื่นล้านบาท ต่างชาติยังไหลออก",
+   "time": "2026-12-15T10:00:00Z",
+   "source": "https://www.kaohooninternational.com/markets/596566",
+   "source_name": "Kaohoon International"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "อิหร่านอ้างเรือบรรทุกน้ำมัน 8 ลำชนทุ่นระเบิดในช่องแคบฮอร์มุซภายใน 1 วัน เรือ LNG ของกาตาร์ถูกโจมตี",
+   "time": "2026-12-15T09:00:00Z",
+   "source": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ระบบป้องกันภัยทางอากาศสกัดขีปนาวุธฮูตีใกล้ริยาด ขณะสงครามภูมิภาคยังลุกลาม",
+   "time": "2026-12-15T08:00:00Z",
+   "source": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h5",
+   "conflict_id": "world",
+   "title_th": "ทรัมป์เตรียมเจรจาการค้าและร่วมมื้อค่ำกับสี จิ้นผิง ที่ G20 ขณะข้อตกลงสงบศึกการค้าใกล้หมดอายุ",
+   "time": "2026-12-15T07:00:00Z",
+   "source": "https://www.tbsnews.net/worldbiz/usa/trump-xi-set-trade-talks-us-china-truce-nears-expiry-1633796",
+   "source_name": "TBS News (AFP)"
+  },
+  {
+   "id": "h6",
+   "conflict_id": "economy",
+   "title_th": "ตลาดหุ้นเอเชียปรับลงตาม Wall Street ฮั่งเส็งลง 1.2% เซี่ยงไฮ้คอมโพสิตลง 0.2%",
+   "time": "2026-12-15T06:00:00Z",
+   "source": "https://www.clickorlando.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/",
+   "source_name": "AP"
+  },
+  {
+   "id": "h7",
+   "conflict_id": "economy",
+   "title_th": "Wall Street ปิดลบ S&P 500 ลง 1.15% กลับเข้าสู่ภาวะปรับฐาน หุ้นที่เกี่ยวกับ AI ถูกเทขายอีกครั้ง",
+   "time": "2026-12-15T00:30:00Z",
+   "source": "https://www.clickondetroit.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/",
+   "source_name": "AP"
+  },
+  {
+   "id": "h8",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "มกุฎราชกุมารซาอุฯ เรียกร้องผู้นำ G20 รับรองเสรีภาพการเดินเรือในช่องแคบฮอร์มุซ",
+   "time": "2026-12-14T20:00:00Z",
+   "source": "https://www.justsecurity.org/178846/early-edition-december-15-2026/",
+   "source_name": "Just Security"
+  },
+  {
+   "id": "h9",
    "conflict_id": "gaza_israel",
    "title_th": "อิสราเอลโจมตีทั่วกาซา ชาวปาเลสไตน์เสียชีวิตอย่างน้อย 7 ราย รวมเด็ก 1 คน",
    "time": "2026-12-14T10:00:00Z",
@@ -10,7 +74,7 @@
    "source_name": "Euronews"
   },
   {
-   "id": "h2",
+   "id": "h10",
    "conflict_id": "iran_us_israel_war",
    "title_th": "UAE ประณามการโจมตีด้วยโดรนของอิหร่านต่อคูเวตซ้ำอีกครั้ง ขณะสงครามตะวันออกกลางยังตึงเครียด",
    "time": "2026-12-14T09:00:00Z",
@@ -18,15 +82,7 @@
    "source_name": "Khaleej Times"
   },
   {
-   "id": "h3",
-   "conflict_id": "world",
-   "title_th": "รัฐบาลอิสราเอลชุดใหม่เปิดการสอบสวนเหตุ 7 ต.ค. สวนทางเนทันยาฮู",
-   "time": "2026-12-14T09:00:00Z",
-   "source": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
-   "source_name": "NPR"
-  },
-  {
-   "id": "h4",
+   "id": "h11",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "โรงพยาบาลในตาอิซถูกโจมตี ขณะการสู้รบในเยเมนรุนแรงขึ้นทั่วประเทศ",
    "time": "2026-12-14T08:00:00Z",
@@ -34,15 +90,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h5",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ซาอุฯ ประณามการโจมตีของฮูตีต่อพื้นที่พลเรือนในริยาด และเรียกร้องประชาคมโลกดำเนินการ",
-   "time": "2026-12-14T07:00:00Z",
-   "source": "https://www.spa.gov.sa/en/N2731984",
-   "source_name": "Saudi Press Agency"
-  },
-  {
-   "id": "h6",
+   "id": "h12",
    "conflict_id": "taiwan_strait",
    "title_th": "ไทเปติดต่อสหรัฐเรื่องการขายอาวุธ ก่อนการเจรจาทรัมป์–สี",
    "time": "2026-12-13T21:00:00Z",
@@ -50,39 +98,7 @@
    "source_name": "Taipei Times"
   },
   {
-   "id": "h7",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "Bloomberg: การโจมตีของฮูตีคุกคามเศรษฐกิจ การขายหุ้นไอพีโอ และแผนยุทธศาสตร์ของซาอุดีอาระเบีย",
-   "time": "2026-12-13T20:00:00Z",
-   "source": "https://www.bloomberg.com/news/articles/2026-12-13/saudi-arabia-s-mbs-faces-houthi-war-threat-to-economy-ipos-sports-ambitions",
-   "source_name": "Bloomberg"
-  },
-  {
-   "id": "h8",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ฮูตีอ้างโจมตีท่อส่งน้ำมันตะวันออก–ตะวันตก ย่านการเงินริยาด และท่าเรือเจดดาห์ของซาอุฯ",
-   "time": "2026-12-13T06:00:00Z",
-   "source": "https://tribune.com.pk/story/2645332/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port",
-   "source_name": "Express Tribune"
-  },
-  {
-   "id": "h9",
-   "conflict_id": "gaza_israel",
-   "title_th": "อิสราเอลโจมตีฉนวนกาซาเสียชีวิต 4 ราย รวมหญิงตั้งครรภ์ ยอดตายหลังหยุดยิงทะลุ 1,720 ราย",
-   "time": "2026-12-12T15:00:00Z",
-   "source": "https://www.arabnews.pk/middle-east/israeli-strikes-kill-four-in-gaza-emergency-workers-3009775",
-   "source_name": "Arab News (AFP)"
-  },
-  {
-   "id": "h10",
-   "conflict_id": "economy",
-   "title_th": "สรุปสัปดาห์: น้ำมันลดราว 7% หุ้นลดราว 3% จับตา 3 ธนาคารกลางประชุมสัปดาห์หน้า",
-   "time": "2026-12-12T12:00:00Z",
-   "source": "https://thecompanychronicle.com/story/weekend-brief-december-12-2026",
-   "source_name": "The Company Chronicle"
-  },
-  {
-   "id": "h11",
+   "id": "h13",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียและยูเครนตกลงหยุดยิงช่วงเทศกาล 2 ครั้ง รวมช่วงปีใหม่ 31 ธ.ค.–2 ม.ค. หลังทรัมป์โทรหาผู้นำทั้งสองฝ่าย",
    "time": "2026-12-12T10:00:00Z",
@@ -90,15 +106,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h12",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "อิหร่านประกาศห้ามเรือที่เคยเข้าท่าเรืออิสราเอลผ่านฮอร์มุซ 24 เดือน เริ่ม 1 ม.ค. 2570",
-   "time": "2026-12-12T08:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h13",
+   "id": "h14",
    "conflict_id": "economy",
    "title_th": "เฟดขึ้นดอกเบี้ย 0.25 จุดเป็นครั้งที่สองในรอบสามเดือน สวนทางทรัมป์ที่เรียกร้องให้ลดดอกเบี้ย",
    "time": "2026-12-09T19:30:00Z",
