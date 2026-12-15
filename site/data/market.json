@@ -1,35 +1,35 @@
 {
- "updated_at": "2026-12-15T08:23:28Z",
- "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 15 ธ.ค. 2569 15:23 น. · ราคาระหว่างวัน: Brent, WTI, ทองคำ spot, DXY, ดอลลาร์/บาท, ยีลด์ 10 ปี, SET · ราคาปิดล่าสุด: S&P 500, Nasdaq 100, VIX, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 12 · ใช้แหล่งสำรอง: S&P 500, Nasdaq 100, VIX, Nikkei 225",
+ "updated_at": "2026-12-15T09:20:30Z",
+ "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 15 ธ.ค. 2569 16:20 น. · ราคาระหว่างวัน: Brent, WTI, ทองคำ spot, DXY, ดอลลาร์/บาท, ยีลด์ 10 ปี, SET · ราคาปิดล่าสุด: S&P 500, Nasdaq 100, VIX, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 12 · ใช้แหล่งสำรอง: S&P 500, Nasdaq 100, VIX, Nikkei 225",
  "items": [
   {
    "key": "brent",
    "label_th": "น้ำมัน Brent",
-   "value": "84.92",
+   "value": "84.13",
    "unit": "$/บาร์เรล",
-   "change_th": "+0.17% (+0.14) จากปิดก่อนหน้า",
-   "trend": "up",
-   "as_of": "2026-12-15T08:13:23Z",
+   "change_th": "−0.77% (−0.65) จากปิดก่อนหน้า",
+   "trend": "down",
+   "as_of": "2026-12-15T09:10:27Z",
    "source": "https://www.cnbc.com/quotes/@LCO.1"
   },
   {
    "key": "wti",
    "label_th": "น้ำมัน WTI",
-   "value": "77.83",
+   "value": "77.19",
    "unit": "$/บาร์เรล",
-   "change_th": "+0.40% (+0.31) จากปิดก่อนหน้า",
-   "trend": "up",
-   "as_of": "2026-12-15T08:13:10Z",
+   "change_th": "−0.43% (−0.33) จากปิดก่อนหน้า",
+   "trend": "down",
+   "as_of": "2026-12-15T09:10:22Z",
    "source": "https://www.cnbc.com/quotes/@CL.1"
   },
   {
    "key": "gold",
    "label_th": "ทองคำ (spot)",
-   "value": "3701.95",
+   "value": "3698.68",
    "unit": "$/ออนซ์",
-   "change_th": "+1.02% (+37.20) จากปิดก่อนหน้า",
+   "change_th": "+0.93% (+33.93) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-15T08:23:28Z",
+   "as_of": "2026-12-15T09:20:30Z",
    "source": "https://www.swissquote.com/"
   },
   {
@@ -47,11 +47,11 @@
   {
    "key": "dxy",
    "label_th": "ดัชนีดอลลาร์ (DXY)",
-   "value": "105.927",
+   "value": "105.989",
    "unit": "จุด",
-   "change_th": "+0.01% (+0.008) จากปิดก่อนหน้า",
-   "trend": "flat",
-   "as_of": "2026-12-15T08:23:25Z",
+   "change_th": "+0.07% (+0.070) จากปิดก่อนหน้า",
+   "trend": "up",
+   "as_of": "2026-12-15T09:20:28Z",
    "source": "https://www.cnbc.com/quotes/.DXY"
   },
   {
@@ -77,21 +77,21 @@
   {
    "key": "btc",
    "label_th": "Bitcoin",
-   "value": "43938",
+   "value": "44618",
    "unit": "$",
-   "change_th": "−6.96% (−3,286) ใน 24 ชม.",
+   "change_th": "−5.14% (−2,416) ใน 24 ชม.",
    "trend": "down",
-   "as_of": "2026-12-15T08:22:40Z",
+   "as_of": "2026-12-15T09:19:59Z",
    "source": "https://www.coingecko.com/en/coins/bitcoin"
   },
   {
    "key": "usdthb",
    "label_th": "ดอลลาร์/บาท",
-   "value": "33.940",
+   "value": "33.970",
    "unit": "บาท/$",
-   "change_th": "−0.35% (−0.120) จากปิดก่อนหน้า",
+   "change_th": "−0.26% (−0.090) จากปิดก่อนหน้า",
    "trend": "down",
-   "as_of": "2026-12-15T08:23:00Z",
+   "as_of": "2026-12-15T09:20:00Z",
    "source": "https://www.cnbc.com/quotes/THB="
   },
   {
@@ -101,27 +101,27 @@
    "unit": "%",
    "change_th": "0.0 bp จากปิดก่อนหน้า",
    "trend": "flat",
-   "as_of": "2026-12-15T08:23:13Z",
+   "as_of": "2026-12-15T09:20:04Z",
    "source": "https://www.cnbc.com/quotes/US10Y"
   },
   {
    "key": "vix",
    "label_th": "VIX",
-   "value": "23.84",
+   "value": "23.60",
    "unit": "จุด",
-   "change_th": "ปิด 15 ธ.ค. −3.13% (−0.77)",
+   "change_th": "ปิด 15 ธ.ค. −4.10% (−1.01)",
    "trend": "down",
-   "as_of": "2026-12-15T08:23:16Z",
-   "source": "https://www.cnbc.com/quotes/.VIX"
+   "as_of": "2026-12-15T09:05:31Z",
+   "source": "https://finance.yahoo.com/quote/^VIX/"
   },
   {
    "key": "set",
    "label_th": "ดัชนี SET",
-   "value": "1441.40",
+   "value": "1441.73",
    "unit": "จุด",
-   "change_th": "−0.62% (−9.03) จากปิดก่อนหน้า",
+   "change_th": "−0.60% (−8.70) จากปิดก่อนหน้า",
    "trend": "down",
-   "as_of": "2026-12-15T08:08:26Z",
+   "as_of": "2026-12-15T09:05:25Z",
    "source": "https://www.cnbc.com/quotes/.SETI"
   },
   {
