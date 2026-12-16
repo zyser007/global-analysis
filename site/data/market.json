@@ -1,35 +1,35 @@
 {
- "updated_at": "2026-12-16T22:12:40Z",
- "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 17 ธ.ค. 2569 05:12 น. · ราคาระหว่างวัน: Brent, WTI, ทองคำ spot, DXY, ดอลลาร์/บาท, ยีลด์ 10 ปี · ราคาปิดล่าสุด: S&P 500, Nasdaq 100, VIX, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 15 · ยังไม่มีค่าใหม่กว่ารอบก่อน: SET · ใช้แหล่งสำรอง: S&P 500, Nasdaq 100, VIX, Nikkei 225",
+ "updated_at": "2026-12-16T23:10:59Z",
+ "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 17 ธ.ค. 2569 06:10 น. · ราคาระหว่างวัน: Brent, WTI, ทองคำ spot, DXY, ดอลลาร์/บาท, ยีลด์ 10 ปี · ราคาปิดล่าสุด: S&P 500, Nasdaq 100, VIX, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 15 · ยังไม่มีค่าใหม่กว่ารอบก่อน: SET · ใช้แหล่งสำรอง: S&P 500, Nasdaq 100, VIX, Nikkei 225",
  "items": [
   {
    "key": "brent",
    "label_th": "น้ำมัน Brent",
-   "value": "86.40",
+   "value": "86.50",
    "unit": "$/บาร์เรล",
-   "change_th": "+3.88% (+3.23) จากปิดก่อนหน้า",
+   "change_th": "+4.00% (+3.33) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-16T22:02:28Z",
+   "as_of": "2026-12-16T23:00:00Z",
    "source": "https://www.cnbc.com/quotes/@LCO.1"
   },
   {
    "key": "wti",
    "label_th": "น้ำมัน WTI",
-   "value": "78.72",
+   "value": "78.75",
    "unit": "$/บาร์เรล",
-   "change_th": "+3.47% (+2.64) จากปิดก่อนหน้า",
+   "change_th": "+0.52% (+0.41) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-16T21:59:56Z",
+   "as_of": "2026-12-16T23:00:52Z",
    "source": "https://www.cnbc.com/quotes/@CL.1"
   },
   {
    "key": "gold",
    "label_th": "ทองคำ (spot)",
-   "value": "3656.84",
+   "value": "3662.84",
    "unit": "$/ออนซ์",
-   "change_th": "−0.06% (−2.02) จากปิดก่อนหน้า",
-   "trend": "down",
-   "as_of": "2026-12-16T22:00:00Z",
+   "change_th": "+0.12% (+4.39) จากปิดก่อนหน้า",
+   "trend": "up",
+   "as_of": "2026-12-16T23:10:59Z",
    "source": "https://www.swissquote.com/"
   },
   {
@@ -47,11 +47,11 @@
   {
    "key": "dxy",
    "label_th": "ดัชนีดอลลาร์ (DXY)",
-   "value": "106.565",
+   "value": "106.586",
    "unit": "จุด",
-   "change_th": "+0.80% (+0.844) จากปิดก่อนหน้า",
+   "change_th": "+0.82% (+0.865) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-16T22:12:27Z",
+   "as_of": "2026-12-16T23:04:58Z",
    "source": "https://www.cnbc.com/quotes/.DXY"
   },
   {
@@ -71,17 +71,17 @@
    "unit": "จุด",
    "change_th": "ปิด 16 ธ.ค. +2.04% (+524.20)",
    "trend": "up",
-   "as_of": "2026-12-16T22:12:39Z",
+   "as_of": "2026-12-16T22:15:59Z",
    "source": "https://finance.yahoo.com/quote/^NDX/"
   },
   {
    "key": "btc",
    "label_th": "Bitcoin",
-   "value": "43959",
+   "value": "43949",
    "unit": "$",
-   "change_th": "−2.62% (−1,181) ใน 24 ชม.",
+   "change_th": "−2.08% (−933) ใน 24 ชม.",
    "trend": "down",
-   "as_of": "2026-12-16T22:12:15Z",
+   "as_of": "2026-12-16T23:10:45Z",
    "source": "https://www.coingecko.com/en/coins/bitcoin"
   },
   {
@@ -91,7 +91,7 @@
    "unit": "บาท/$",
    "change_th": "0.00% (0.000) จากปิดก่อนหน้า",
    "trend": "flat",
-   "as_of": "2026-12-16T22:12:00Z",
+   "as_of": "2026-12-16T23:10:00Z",
    "source": "https://www.cnbc.com/quotes/THB="
   },
   {
@@ -99,7 +99,7 @@
    "label_th": "ยีลด์พันธบัตรสหรัฐ 10 ปี",
    "value": "4.903",
    "unit": "%",
-   "change_th": "+6.4 bp จากปิดก่อนหน้า",
+   "change_th": "+0.8 bp จากปิดก่อนหน้า",
    "trend": "up",
    "as_of": "2026-12-16T22:05:00Z",
    "source": "https://www.cnbc.com/quotes/US10Y"
