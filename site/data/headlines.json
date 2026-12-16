@@ -1,8 +1,48 @@
 {
- "updated_at": "2026-12-16T01:13:53Z",
+ "updated_at": "2026-12-16T13:11:09Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "อารักชีระบุอิหร่านพร้อมเปิดช่องแคบฮอร์มุซภายใน 2 วัน หากสหรัฐปฏิบัติตามข้อตกลงอิสลามาบัด",
+   "time": "2026-12-16T10:00:00Z",
+   "source": "https://3news.com/news/world/araghchi-hormuz-reopen-two-days-islamabad-deal",
+   "source_name": "3News"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "IRGC อ้างยึดเรือไร้คนขับของสหรัฐลำที่ 3 ในช่องแคบฮอร์มุซ",
+   "time": "2026-12-16T09:30:00Z",
+   "source": "https://caspianpost.com/iran/iran-s-irgc-claims-to-have-seized-another-unmanned-us-vessel-in-hormuz",
+   "source_name": "Caspian Post"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ฮูตีอ้างโจมตีซาอุดีอาระเบีย 6 ครั้ง หลังซาอุฯ แจ้งสกัดขีปนาวุธได้",
+   "time": "2026-12-16T09:00:00Z",
+   "source": "https://www.newarab.com/news/yemens-houthis-say-launched-six-attacks-saudi-arabia",
+   "source_name": "The New Arab"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "ukraine_russia",
+   "title_th": "รัสเซียโจมตียูเครนหนักข้ามคืน ขณะการแลกเปลี่ยนเชลยครั้งใหญ่สุดเริ่มขึ้น กว่า 3,000 คนใน 2 วัน",
+   "time": "2026-12-16T08:00:00Z",
+   "source": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h5",
+   "conflict_id": "economy",
+   "title_th": "ดัชนีราคาผู้ผลิตสหรัฐที่สูงหนุนเดิมพันเฟดขึ้นดอกเบี้ยเดือน ม.ค. ดัชนีหลักของ Wall Street ติดลบ",
+   "time": "2026-12-16T06:00:00Z",
+   "source": "https://nordfx.com/market-news/market-pulse-december-16-2026",
+   "source_name": "NordFX"
+  },
+  {
+   "id": "h6",
    "conflict_id": "economy",
    "title_th": "หุ้นเอเชียเตรียมปรับลง หลังข้อมูลเงินเฟ้อสหรัฐหนุนเดิมพันเฟดขึ้นดอกเบี้ยอีก น้ำมันใกล้ต่ำสุดรอบ 4 เดือน",
    "time": "2026-12-15T23:00:00Z",
@@ -10,7 +50,7 @@
    "source_name": "Bloomberg"
   },
   {
-   "id": "h2",
+   "id": "h7",
    "conflict_id": "economy",
    "title_th": "Wall Street ปิดลบ S&P 500 ลง 1.3% Nasdaq 100 ลง 0.9% ขณะตลาดจับตาเฟดและหุ้น AI",
    "time": "2026-12-15T21:30:00Z",
@@ -18,15 +58,31 @@
    "source_name": "Bloomberg (swissinfo)"
   },
   {
-   "id": "h3",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "UKMTO รายงานเรือถูกโจมตี 4 ครั้งในช่องแคบฮอร์มุซช่วงวันอาทิตย์–จันทร์",
-   "time": "2026-12-15T10:11:00Z",
-   "source": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700",
-   "source_name": "ABC News"
+   "id": "h8",
+   "conflict_id": "thailand",
+   "title_th": "ครม.ไทยพิจารณาร่างหลักเกณฑ์เก็บค่าธรรมเนียมนักท่องเที่ยว 450 บาท ก่อนเส้นตายเดือน ม.ค.",
+   "time": "2026-12-15T12:00:00Z",
+   "source": "https://thethaiger.com/news/national/thai-cabinet-considers-450-baht-tourist-fee-rules-before-january-deadlines",
+   "source_name": "Thaiger"
   },
   {
-   "id": "h4",
+   "id": "h9",
+   "conflict_id": "world",
+   "title_th": "ทรัมป์เจรจาการค้ากับสี จิ้นผิงที่ฟลอริดา ขณะข้อตกลงสงบศึกการค้าใกล้หมดอายุ",
+   "time": "2026-12-15T12:00:00Z",
+   "source": "https://finance.yahoo.com/news/trump-xi-centre-stage-g20-070528771.html",
+   "source_name": "Reuters (Yahoo Finance)"
+  },
+  {
+   "id": "h10",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ฮูตีอ้างซาอุฯ โจมตีโรงพยาบาลในฮอดัยดาห์ เสียชีวิต 7 ราย",
+   "time": "2026-12-15T12:00:00Z",
+   "source": "https://www.jpost.com/middle-east/article-918153",
+   "source_name": "Jerusalem Post"
+  },
+  {
+   "id": "h11",
    "conflict_id": "thailand",
    "title_th": "SET ปิด 1,441.49 จุด ลด 0.62% มูลค่าซื้อขาย 4.15 หมื่นล้านบาท ต่างชาติยังไหลออก",
    "time": "2026-12-15T10:00:00Z",
@@ -34,7 +90,7 @@
    "source_name": "Kaohoon International"
   },
   {
-   "id": "h5",
+   "id": "h12",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านอ้างเรือบรรทุกน้ำมัน 8 ลำชนทุ่นระเบิดในช่องแคบฮอร์มุซภายใน 1 วัน เรือ LNG ของกาตาร์ถูกโจมตี",
    "time": "2026-12-15T09:00:00Z",
@@ -42,68 +98,12 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h6",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ระบบป้องกันภัยทางอากาศสกัดขีปนาวุธฮูตีใกล้ริยาด ขณะสงครามภูมิภาคยังลุกลาม",
-   "time": "2026-12-15T08:00:00Z",
-   "source": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h7",
-   "conflict_id": "world",
-   "title_th": "ทรัมป์ประชุมการค้าและร่วมมื้อค่ำกับสี จิ้นผิง ช่วงปิดการประชุม G20 ที่ฟลอริดา ขณะข้อตกลงสงบศึกการค้าใกล้หมดอายุ",
-   "time": "2026-12-15T07:30:00Z",
-   "source": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h8",
-   "conflict_id": "economy",
-   "title_th": "ตลาดหุ้นเอเชียปรับลงตาม Wall Street ฮั่งเส็งลง 1.2% เซี่ยงไฮ้คอมโพสิตลง 0.2%",
-   "time": "2026-12-15T06:00:00Z",
-   "source": "https://www.clickorlando.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/",
-   "source_name": "AP"
-  },
-  {
-   "id": "h9",
+   "id": "h13",
    "conflict_id": "world",
    "title_th": "CNBC: G20 ที่ไมอามีทดสอบความสัมพันธ์สหรัฐ–จีน ที่มีแนวโน้มตึงเครียดต่อ",
    "time": "2026-12-15T05:00:00Z",
    "source": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
    "source_name": "CNBC"
-  },
-  {
-   "id": "h10",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "มกุฎราชกุมารซาอุฯ เรียกร้องผู้นำ G20 รับรองเสรีภาพการเดินเรือในช่องแคบฮอร์มุซ",
-   "time": "2026-12-14T20:00:00Z",
-   "source": "https://www.justsecurity.org/178846/early-edition-december-15-2026/",
-   "source_name": "Just Security"
-  },
-  {
-   "id": "h11",
-   "conflict_id": "gaza_israel",
-   "title_th": "อิสราเอลโจมตีทั่วกาซา ชาวปาเลสไตน์เสียชีวิตอย่างน้อย 7 ราย รวมเด็ก 1 คน",
-   "time": "2026-12-14T10:00:00Z",
-   "source": "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
-   "source_name": "Euronews"
-  },
-  {
-   "id": "h12",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "โรงพยาบาลในตาอิซถูกโจมตี ขณะการสู้รบในเยเมนรุนแรงขึ้นทั่วประเทศ",
-   "time": "2026-12-14T08:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h13",
-   "conflict_id": "ukraine_russia",
-   "title_th": "รัสเซียและยูเครนตกลงหยุดยิงช่วงเทศกาล 2 ครั้ง รวมช่วงปีใหม่ 31 ธ.ค.–2 ม.ค. หลังทรัมป์โทรหาผู้นำทั้งสองฝ่าย",
-   "time": "2026-12-12T10:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
-   "source_name": "Al Jazeera"
   }
  ]
 }
