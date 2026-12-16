@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-15T13:16:08Z",
+ "updated_at": "2026-12-16T01:13:53Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "economy",
+   "title_th": "หุ้นเอเชียเตรียมปรับลง หลังข้อมูลเงินเฟ้อสหรัฐหนุนเดิมพันเฟดขึ้นดอกเบี้ยอีก น้ำมันใกล้ต่ำสุดรอบ 4 เดือน",
+   "time": "2026-12-15T23:00:00Z",
+   "source": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+   "source_name": "Bloomberg"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "economy",
+   "title_th": "Wall Street ปิดลบ S&P 500 ลง 1.3% Nasdaq 100 ลง 0.9% ขณะตลาดจับตาเฟดและหุ้น AI",
+   "time": "2026-12-15T21:30:00Z",
+   "source": "https://www.swissinfo.ch/eng/asian-stocks-set-to-drop-as-fed-hike-bets-firm:-markets-wrap-/92549032",
+   "source_name": "Bloomberg (swissinfo)"
+  },
+  {
+   "id": "h3",
    "conflict_id": "iran_us_israel_war",
    "title_th": "UKMTO รายงานเรือถูกโจมตี 4 ครั้งในช่องแคบฮอร์มุซช่วงวันอาทิตย์–จันทร์",
    "time": "2026-12-15T10:11:00Z",
@@ -10,7 +26,7 @@
    "source_name": "ABC News"
   },
   {
-   "id": "h2",
+   "id": "h4",
    "conflict_id": "thailand",
    "title_th": "SET ปิด 1,441.49 จุด ลด 0.62% มูลค่าซื้อขาย 4.15 หมื่นล้านบาท ต่างชาติยังไหลออก",
    "time": "2026-12-15T10:00:00Z",
@@ -18,7 +34,7 @@
    "source_name": "Kaohoon International"
   },
   {
-   "id": "h3",
+   "id": "h5",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านอ้างเรือบรรทุกน้ำมัน 8 ลำชนทุ่นระเบิดในช่องแคบฮอร์มุซภายใน 1 วัน เรือ LNG ของกาตาร์ถูกโจมตี",
    "time": "2026-12-15T09:00:00Z",
@@ -26,7 +42,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h4",
+   "id": "h6",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "ระบบป้องกันภัยทางอากาศสกัดขีปนาวุธฮูตีใกล้ริยาด ขณะสงครามภูมิภาคยังลุกลาม",
    "time": "2026-12-15T08:00:00Z",
@@ -34,15 +50,15 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h5",
+   "id": "h7",
    "conflict_id": "world",
-   "title_th": "ทรัมป์เตรียมเจรจาการค้าและร่วมมื้อค่ำกับสี จิ้นผิง ที่ G20 ขณะข้อตกลงสงบศึกการค้าใกล้หมดอายุ",
-   "time": "2026-12-15T07:00:00Z",
-   "source": "https://www.tbsnews.net/worldbiz/usa/trump-xi-set-trade-talks-us-china-truce-nears-expiry-1633796",
-   "source_name": "TBS News (AFP)"
+   "title_th": "ทรัมป์ประชุมการค้าและร่วมมื้อค่ำกับสี จิ้นผิง ช่วงปิดการประชุม G20 ที่ฟลอริดา ขณะข้อตกลงสงบศึกการค้าใกล้หมดอายุ",
+   "time": "2026-12-15T07:30:00Z",
+   "source": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade",
+   "source_name": "Al Jazeera"
   },
   {
-   "id": "h6",
+   "id": "h8",
    "conflict_id": "economy",
    "title_th": "ตลาดหุ้นเอเชียปรับลงตาม Wall Street ฮั่งเส็งลง 1.2% เซี่ยงไฮ้คอมโพสิตลง 0.2%",
    "time": "2026-12-15T06:00:00Z",
@@ -50,15 +66,15 @@
    "source_name": "AP"
   },
   {
-   "id": "h7",
-   "conflict_id": "economy",
-   "title_th": "Wall Street ปิดลบ S&P 500 ลง 1.15% กลับเข้าสู่ภาวะปรับฐาน หุ้นที่เกี่ยวกับ AI ถูกเทขายอีกครั้ง",
-   "time": "2026-12-15T00:30:00Z",
-   "source": "https://www.clickondetroit.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/",
-   "source_name": "AP"
+   "id": "h9",
+   "conflict_id": "world",
+   "title_th": "CNBC: G20 ที่ไมอามีทดสอบความสัมพันธ์สหรัฐ–จีน ที่มีแนวโน้มตึงเครียดต่อ",
+   "time": "2026-12-15T05:00:00Z",
+   "source": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+   "source_name": "CNBC"
   },
   {
-   "id": "h8",
+   "id": "h10",
    "conflict_id": "iran_us_israel_war",
    "title_th": "มกุฎราชกุมารซาอุฯ เรียกร้องผู้นำ G20 รับรองเสรีภาพการเดินเรือในช่องแคบฮอร์มุซ",
    "time": "2026-12-14T20:00:00Z",
@@ -66,7 +82,7 @@
    "source_name": "Just Security"
   },
   {
-   "id": "h9",
+   "id": "h11",
    "conflict_id": "gaza_israel",
    "title_th": "อิสราเอลโจมตีทั่วกาซา ชาวปาเลสไตน์เสียชีวิตอย่างน้อย 7 ราย รวมเด็ก 1 คน",
    "time": "2026-12-14T10:00:00Z",
@@ -74,28 +90,12 @@
    "source_name": "Euronews"
   },
   {
-   "id": "h10",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "UAE ประณามการโจมตีด้วยโดรนของอิหร่านต่อคูเวตซ้ำอีกครั้ง ขณะสงครามตะวันออกกลางยังตึงเครียด",
-   "time": "2026-12-14T09:00:00Z",
-   "source": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-14-2026",
-   "source_name": "Khaleej Times"
-  },
-  {
-   "id": "h11",
+   "id": "h12",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "โรงพยาบาลในตาอิซถูกโจมตี ขณะการสู้รบในเยเมนรุนแรงขึ้นทั่วประเทศ",
    "time": "2026-12-14T08:00:00Z",
    "source": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen",
    "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h12",
-   "conflict_id": "taiwan_strait",
-   "title_th": "ไทเปติดต่อสหรัฐเรื่องการขายอาวุธ ก่อนการเจรจาทรัมป์–สี",
-   "time": "2026-12-13T21:00:00Z",
-   "source": "https://www.taipeitimes.com/News/front/archives/2026/12/14/2003869452",
-   "source_name": "Taipei Times"
   },
   {
    "id": "h13",
@@ -104,14 +104,6 @@
    "time": "2026-12-12T10:00:00Z",
    "source": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
    "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h14",
-   "conflict_id": "economy",
-   "title_th": "เฟดขึ้นดอกเบี้ย 0.25 จุดเป็นครั้งที่สองในรอบสามเดือน สวนทางทรัมป์ที่เรียกร้องให้ลดดอกเบี้ย",
-   "time": "2026-12-09T19:30:00Z",
-   "source": "https://www.washingtonpost.com/business/2026/12/09/fed-raises-interest-rates-again-trump-demands-cuts/",
-   "source_name": "The Washington Post"
   }
  ]
 }
