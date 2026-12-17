@@ -1,8 +1,32 @@
 {
- "updated_at": "2026-12-16T13:11:09Z",
+ "updated_at": "2026-12-17T01:13:56Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "economy",
+   "title_th": "S&P 500 ปิดบวก 1.17% ที่ 6,974.08 จุด Dow เพิ่ม 202.91 จุด ขณะตลาดจับตาเฟดที่กำลังขึ้นดอกเบี้ย",
+   "time": "2026-12-16T21:00:00Z",
+   "source": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
+   "source_name": "CNBC"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "economy",
+   "title_th": "Wall St แกว่งตัวในกรอบแคบ หุ้นเซมิคอนดักเตอร์ผันผวน ตลาดยังเดิมพันเฟดขึ้นดอกเบี้ยครั้งหน้า",
+   "time": "2026-12-16T17:22:00Z",
+   "source": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
+   "source_name": "Reuters (Yahoo Finance)"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "IRGC อ้างยึดเรือไร้คนขับของสหรัฐลำที่ 3 ในช่องแคบฮอร์มุซ ขณะผู้นำภูมิภาคขยายเส้นทางการค้าเอเชีย–ยุโรป",
+   "time": "2026-12-16T12:00:00Z",
+   "source": "https://gulfnews.com/uae/middle-east-war-trump-regional-leaders-expand-asia-europe-trade-corridor-as-iran-asserts-control-over-strait-of-hormuz-1.500784004",
+   "source_name": "Gulf News"
+  },
+  {
+   "id": "h4",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อารักชีระบุอิหร่านพร้อมเปิดช่องแคบฮอร์มุซภายใน 2 วัน หากสหรัฐปฏิบัติตามข้อตกลงอิสลามาบัด",
    "time": "2026-12-16T10:00:00Z",
@@ -10,7 +34,7 @@
    "source_name": "3News"
   },
   {
-   "id": "h2",
+   "id": "h5",
    "conflict_id": "iran_us_israel_war",
    "title_th": "IRGC อ้างยึดเรือไร้คนขับของสหรัฐลำที่ 3 ในช่องแคบฮอร์มุซ",
    "time": "2026-12-16T09:30:00Z",
@@ -18,7 +42,7 @@
    "source_name": "Caspian Post"
   },
   {
-   "id": "h3",
+   "id": "h6",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "ฮูตีอ้างโจมตีซาอุดีอาระเบีย 6 ครั้ง หลังซาอุฯ แจ้งสกัดขีปนาวุธได้",
    "time": "2026-12-16T09:00:00Z",
@@ -26,7 +50,7 @@
    "source_name": "The New Arab"
   },
   {
-   "id": "h4",
+   "id": "h7",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียโจมตียูเครนหนักข้ามคืน ขณะการแลกเปลี่ยนเชลยครั้งใหญ่สุดเริ่มขึ้น กว่า 3,000 คนใน 2 วัน",
    "time": "2026-12-16T08:00:00Z",
@@ -34,31 +58,15 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h5",
-   "conflict_id": "economy",
-   "title_th": "ดัชนีราคาผู้ผลิตสหรัฐที่สูงหนุนเดิมพันเฟดขึ้นดอกเบี้ยเดือน ม.ค. ดัชนีหลักของ Wall Street ติดลบ",
-   "time": "2026-12-16T06:00:00Z",
-   "source": "https://nordfx.com/market-news/market-pulse-december-16-2026",
-   "source_name": "NordFX"
-  },
-  {
-   "id": "h6",
-   "conflict_id": "economy",
-   "title_th": "หุ้นเอเชียเตรียมปรับลง หลังข้อมูลเงินเฟ้อสหรัฐหนุนเดิมพันเฟดขึ้นดอกเบี้ยอีก น้ำมันใกล้ต่ำสุดรอบ 4 เดือน",
-   "time": "2026-12-15T23:00:00Z",
-   "source": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
-   "source_name": "Bloomberg"
-  },
-  {
-   "id": "h7",
-   "conflict_id": "economy",
-   "title_th": "Wall Street ปิดลบ S&P 500 ลง 1.3% Nasdaq 100 ลง 0.9% ขณะตลาดจับตาเฟดและหุ้น AI",
-   "time": "2026-12-15T21:30:00Z",
-   "source": "https://www.swissinfo.ch/eng/asian-stocks-set-to-drop-as-fed-hike-bets-firm:-markets-wrap-/92549032",
-   "source_name": "Bloomberg (swissinfo)"
-  },
-  {
    "id": "h8",
+   "conflict_id": "lebanon_israel_hezbollah",
+   "title_th": "อิสราเอลโจมตีโครงสร้างใต้ดินของฮิซบอลเลาะห์ในหุบเขาเบกาของเลบานอน ครั้งแรกในรัฐบาลไอเซนคอต",
+   "time": "2026-12-15T15:00:00Z",
+   "source": "https://aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h9",
    "conflict_id": "thailand",
    "title_th": "ครม.ไทยพิจารณาร่างหลักเกณฑ์เก็บค่าธรรมเนียมนักท่องเที่ยว 450 บาท ก่อนเส้นตายเดือน ม.ค.",
    "time": "2026-12-15T12:00:00Z",
@@ -66,20 +74,12 @@
    "source_name": "Thaiger"
   },
   {
-   "id": "h9",
+   "id": "h10",
    "conflict_id": "world",
    "title_th": "ทรัมป์เจรจาการค้ากับสี จิ้นผิงที่ฟลอริดา ขณะข้อตกลงสงบศึกการค้าใกล้หมดอายุ",
    "time": "2026-12-15T12:00:00Z",
    "source": "https://finance.yahoo.com/news/trump-xi-centre-stage-g20-070528771.html",
    "source_name": "Reuters (Yahoo Finance)"
-  },
-  {
-   "id": "h10",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ฮูตีอ้างซาอุฯ โจมตีโรงพยาบาลในฮอดัยดาห์ เสียชีวิต 7 ราย",
-   "time": "2026-12-15T12:00:00Z",
-   "source": "https://www.jpost.com/middle-east/article-918153",
-   "source_name": "Jerusalem Post"
   },
   {
    "id": "h11",
@@ -96,14 +96,6 @@
    "time": "2026-12-15T09:00:00Z",
    "source": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks",
    "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h13",
-   "conflict_id": "world",
-   "title_th": "CNBC: G20 ที่ไมอามีทดสอบความสัมพันธ์สหรัฐ–จีน ที่มีแนวโน้มตึงเครียดต่อ",
-   "time": "2026-12-15T05:00:00Z",
-   "source": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
-   "source_name": "CNBC"
   }
  ]
 }
