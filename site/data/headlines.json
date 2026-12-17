@@ -1,8 +1,40 @@
 {
- "updated_at": "2026-12-17T01:13:56Z",
+ "updated_at": "2026-12-17T13:13:40Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "IRGC ระบุเรือบรรทุกน้ำมัน 2 ลำชนทุ่นระเบิดทางตะวันออกของช่องแคบฮอร์มุซ อ้างเป็นระยะใหม่ของการบริหารช่องแคบ",
+   "time": "2026-12-17T11:33:00Z",
+   "source": "https://www.yahoo.com/news/articles/iran-says-two-tankers-hit-113359011.html",
+   "source_name": "Reuters (Yahoo Finance)"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ซาอุดีอาระเบียแจ้งสกัดขีปนาวุธ 2 ลูกของฮูตีที่ยิงไปทางภาคตะวันออก ขณะเรือบรรทุกน้ำมันถูกโจมตีในฮอร์มุซ",
+   "time": "2026-12-17T10:00:00Z",
+   "source": "https://www.news4jax.com/news/world/2026/12/17/saudi-arabia-intercepts-2-ballistic-missiles-fired-by-houthi-rebels-and-other-mideast-news/",
+   "source_name": "AP"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ซาอุดีอาระเบียแจ้งกระสุนของฮูตีตกใส่โรงไฟฟ้าในจังหวัดญาซาน ไฟฟ้าขัดข้องแต่ไม่มีผู้บาดเจ็บ",
+   "time": "2026-12-17T08:31:00Z",
+   "source": "https://en.yenisafak.com/world/saudi-authorities-say-houthi-projectile-hit-jazan-power-plant-3726828",
+   "source_name": "Yeni Safak"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "world",
+   "title_th": "ทรัมป์บอกสี จิ้นผิงว่าสหรัฐพร้อมส่งออกชิปให้จีนมากขึ้น ตามรายงานของซินหัว",
+   "time": "2026-12-16T23:00:00Z",
+   "source": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+   "source_name": "CNBC"
+  },
+  {
+   "id": "h5",
    "conflict_id": "economy",
    "title_th": "S&P 500 ปิดบวก 1.17% ที่ 6,974.08 จุด Dow เพิ่ม 202.91 จุด ขณะตลาดจับตาเฟดที่กำลังขึ้นดอกเบี้ย",
    "time": "2026-12-16T21:00:00Z",
@@ -10,7 +42,15 @@
    "source_name": "CNBC"
   },
   {
-   "id": "h2",
+   "id": "h6",
+   "conflict_id": "ukraine_russia",
+   "title_th": "ยูเครนรับเชลยศึกกลับบ้านรวม 1,002 คนใน 2 วัน ในการแลกเปลี่ยนเชลยครั้งใหญ่สุดของสงคราม",
+   "time": "2026-12-16T20:00:00Z",
+   "source": "https://kyivindependent.com/ukraine-war-latest-ukraine-returns-1002-pows-over-2-days-in-the-biggest-prisoner-exchange-of-russias-war/",
+   "source_name": "Kyiv Independent"
+  },
+  {
+   "id": "h7",
    "conflict_id": "economy",
    "title_th": "Wall St แกว่งตัวในกรอบแคบ หุ้นเซมิคอนดักเตอร์ผันผวน ตลาดยังเดิมพันเฟดขึ้นดอกเบี้ยครั้งหน้า",
    "time": "2026-12-16T17:22:00Z",
@@ -18,7 +58,7 @@
    "source_name": "Reuters (Yahoo Finance)"
   },
   {
-   "id": "h3",
+   "id": "h8",
    "conflict_id": "iran_us_israel_war",
    "title_th": "IRGC อ้างยึดเรือไร้คนขับของสหรัฐลำที่ 3 ในช่องแคบฮอร์มุซ ขณะผู้นำภูมิภาคขยายเส้นทางการค้าเอเชีย–ยุโรป",
    "time": "2026-12-16T12:00:00Z",
@@ -26,7 +66,7 @@
    "source_name": "Gulf News"
   },
   {
-   "id": "h4",
+   "id": "h9",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อารักชีระบุอิหร่านพร้อมเปิดช่องแคบฮอร์มุซภายใน 2 วัน หากสหรัฐปฏิบัติตามข้อตกลงอิสลามาบัด",
    "time": "2026-12-16T10:00:00Z",
@@ -34,23 +74,7 @@
    "source_name": "3News"
   },
   {
-   "id": "h5",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "IRGC อ้างยึดเรือไร้คนขับของสหรัฐลำที่ 3 ในช่องแคบฮอร์มุซ",
-   "time": "2026-12-16T09:30:00Z",
-   "source": "https://caspianpost.com/iran/iran-s-irgc-claims-to-have-seized-another-unmanned-us-vessel-in-hormuz",
-   "source_name": "Caspian Post"
-  },
-  {
-   "id": "h6",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ฮูตีอ้างโจมตีซาอุดีอาระเบีย 6 ครั้ง หลังซาอุฯ แจ้งสกัดขีปนาวุธได้",
-   "time": "2026-12-16T09:00:00Z",
-   "source": "https://www.newarab.com/news/yemens-houthis-say-launched-six-attacks-saudi-arabia",
-   "source_name": "The New Arab"
-  },
-  {
-   "id": "h7",
+   "id": "h10",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียโจมตียูเครนหนักข้ามคืน ขณะการแลกเปลี่ยนเชลยครั้งใหญ่สุดเริ่มขึ้น กว่า 3,000 คนใน 2 วัน",
    "time": "2026-12-16T08:00:00Z",
@@ -58,7 +82,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h8",
+   "id": "h11",
    "conflict_id": "lebanon_israel_hezbollah",
    "title_th": "อิสราเอลโจมตีโครงสร้างใต้ดินของฮิซบอลเลาะห์ในหุบเขาเบกาของเลบานอน ครั้งแรกในรัฐบาลไอเซนคอต",
    "time": "2026-12-15T15:00:00Z",
@@ -66,36 +90,12 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h9",
+   "id": "h12",
    "conflict_id": "thailand",
    "title_th": "ครม.ไทยพิจารณาร่างหลักเกณฑ์เก็บค่าธรรมเนียมนักท่องเที่ยว 450 บาท ก่อนเส้นตายเดือน ม.ค.",
    "time": "2026-12-15T12:00:00Z",
    "source": "https://thethaiger.com/news/national/thai-cabinet-considers-450-baht-tourist-fee-rules-before-january-deadlines",
    "source_name": "Thaiger"
-  },
-  {
-   "id": "h10",
-   "conflict_id": "world",
-   "title_th": "ทรัมป์เจรจาการค้ากับสี จิ้นผิงที่ฟลอริดา ขณะข้อตกลงสงบศึกการค้าใกล้หมดอายุ",
-   "time": "2026-12-15T12:00:00Z",
-   "source": "https://finance.yahoo.com/news/trump-xi-centre-stage-g20-070528771.html",
-   "source_name": "Reuters (Yahoo Finance)"
-  },
-  {
-   "id": "h11",
-   "conflict_id": "thailand",
-   "title_th": "SET ปิด 1,441.49 จุด ลด 0.62% มูลค่าซื้อขาย 4.15 หมื่นล้านบาท ต่างชาติยังไหลออก",
-   "time": "2026-12-15T10:00:00Z",
-   "source": "https://www.kaohooninternational.com/markets/596566",
-   "source_name": "Kaohoon International"
-  },
-  {
-   "id": "h12",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "อิหร่านอ้างเรือบรรทุกน้ำมัน 8 ลำชนทุ่นระเบิดในช่องแคบฮอร์มุซภายใน 1 วัน เรือ LNG ของกาตาร์ถูกโจมตี",
-   "time": "2026-12-15T09:00:00Z",
-   "source": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks",
-   "source_name": "Al Jazeera"
   }
  ]
 }
