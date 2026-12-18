@@ -1,18 +1,19 @@
 {
- "updated": "2026-12-18T18:16:12Z",
- "checked": "2026-12-18T18:16:12Z",
- "ok": true,
- "message_th": "",
+ "updated": "2026-12-18T19:11:39Z",
+ "checked": "2026-12-18T19:11:39Z",
+ "ok": false,
+ "message_th": "โหลดข้อมูลจาก GDACS ไม่สำเร็จรอบนี้ แสดงเหตุการณ์จากรอบก่อนของแหล่งนั้น",
  "feeds": {
   "gdacs": {
-   "ok": true,
+   "ok": false,
    "fetched": "2026-12-18T18:16:12Z",
    "count": 5,
-   "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;WF;DR&alertlevel=orange;red&fromDate=2026-11-03&toDate=2026-12-19&pagesize=100&pagenumber=1"
+   "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;WF;DR&alertlevel=orange;red&fromDate=2026-11-03&toDate=2026-12-19&pagesize=100&pagenumber=1",
+   "error": "TimeoutError: The read operation timed out"
   },
   "usgs": {
    "ok": true,
-   "fetched": "2026-12-18T18:16:12Z",
+   "fetched": "2026-12-18T19:11:39Z",
    "count": 2,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson"
   }
@@ -204,7 +205,7 @@
    "lon": 147.6085,
    "start": "2026-12-18T12:54:45Z",
    "end": "2026-12-18T12:54:45Z",
-   "updated": "2026-12-18T17:52:19Z",
+   "updated": "2026-12-18T18:59:02Z",
    "alert_level": "yellow",
    "severity_th": "ขนาด 7.1 ลึก 80 กม.",
    "severity_value": 7.1,
