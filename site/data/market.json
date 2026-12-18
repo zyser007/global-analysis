@@ -1,35 +1,35 @@
 {
- "updated_at": "2026-12-18T21:12:10Z",
- "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 19 ธ.ค. 2569 04:12 น. · ราคาระหว่างวัน: Brent, WTI, ทองคำ spot, DXY, ดอลลาร์/บาท, ยีลด์ 10 ปี, VIX · ราคาปิดล่าสุด: S&P 500, Nasdaq 100, SET, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 15 · ใช้แหล่งสำรอง: S&P 500, Nasdaq 100, VIX, Nikkei 225",
+ "updated_at": "2026-12-18T22:12:25Z",
+ "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 19 ธ.ค. 2569 05:12 น. · ราคาปิดล่าสุด: Brent, WTI, ทองคำ spot, DXY, S&P 500, Nasdaq 100, ดอลลาร์/บาท, ยีลด์ 10 ปี, VIX, SET, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 15 · ใช้แหล่งสำรอง: S&P 500, Nasdaq 100, VIX, Nikkei 225",
  "items": [
   {
    "key": "brent",
    "label_th": "น้ำมัน Brent",
-   "value": "90.39",
+   "value": "90.51",
    "unit": "$/บาร์เรล",
-   "change_th": "+0.81% (+0.73) จากปิดก่อนหน้า",
+   "change_th": "ปิด 18 ธ.ค. +0.95% (+0.85) · ตลาดปิดเสาร์–อาทิตย์",
    "trend": "up",
-   "as_of": "2026-12-18T21:02:04Z",
+   "as_of": "2026-12-18T22:02:05Z",
    "source": "https://www.cnbc.com/quotes/@LCO.1"
   },
   {
    "key": "wti",
    "label_th": "น้ำมัน WTI",
-   "value": "81.55",
+   "value": "81.60",
    "unit": "$/บาร์เรล",
-   "change_th": "+0.05% (+0.04) จากปิดก่อนหน้า",
+   "change_th": "ปิด 18 ธ.ค. +0.11% (+0.09) · ตลาดปิดเสาร์–อาทิตย์",
    "trend": "up",
-   "as_of": "2026-12-18T21:00:00Z",
+   "as_of": "2026-12-18T21:50:16Z",
    "source": "https://www.cnbc.com/quotes/@CL.1"
   },
   {
    "key": "gold",
    "label_th": "ทองคำ (spot)",
-   "value": "3653.71",
+   "value": "3657.84",
    "unit": "$/ออนซ์",
-   "change_th": "−1.12% (−41.20) จากปิดก่อนหน้า",
+   "change_th": "ปิด 18 ธ.ค. −1.00% (−37.07) · ตลาดปิดเสาร์–อาทิตย์",
    "trend": "down",
-   "as_of": "2026-12-18T21:12:10Z",
+   "as_of": "2026-12-18T22:00:00Z",
    "source": "https://www.swissquote.com/"
   },
   {
@@ -47,11 +47,11 @@
   {
    "key": "dxy",
    "label_th": "ดัชนีดอลลาร์ (DXY)",
-   "value": "106.417",
+   "value": "106.441",
    "unit": "จุด",
-   "change_th": "+0.35% (+0.372) จากปิดก่อนหน้า",
+   "change_th": "ปิด 18 ธ.ค. +0.37% (+0.396) · ตลาดปิดเสาร์–อาทิตย์",
    "trend": "up",
-   "as_of": "2026-12-18T21:12:05Z",
+   "as_of": "2026-12-18T21:59:58Z",
    "source": "https://www.cnbc.com/quotes/.DXY"
   },
   {
@@ -61,7 +61,7 @@
    "unit": "จุด",
    "change_th": "ปิด 18 ธ.ค. +1.46% (+104.73) · ตลาดปิดเสาร์–อาทิตย์",
    "trend": "up",
-   "as_of": "2026-12-18T21:12:10Z",
+   "as_of": "2026-12-18T21:40:32Z",
    "source": "https://finance.yahoo.com/quote/^GSPC/"
   },
   {
@@ -71,47 +71,47 @@
    "unit": "จุด",
    "change_th": "ปิด 18 ธ.ค. +1.53% (+420.47) · ตลาดปิดเสาร์–อาทิตย์",
    "trend": "up",
-   "as_of": "2026-12-18T21:12:10Z",
+   "as_of": "2026-12-18T22:12:25Z",
    "source": "https://finance.yahoo.com/quote/^NDX/"
   },
   {
    "key": "btc",
    "label_th": "Bitcoin",
-   "value": "45490",
+   "value": "45925",
    "unit": "$",
-   "change_th": "−1.09% (−500) ใน 24 ชม.",
-   "trend": "down",
-   "as_of": "2026-12-18T21:11:37Z",
+   "change_th": "+0.33% (+150) ใน 24 ชม.",
+   "trend": "up",
+   "as_of": "2026-12-18T22:11:13Z",
    "source": "https://www.coingecko.com/en/coins/bitcoin"
   },
   {
    "key": "usdthb",
    "label_th": "ดอลลาร์/บาท",
-   "value": "34.240",
+   "value": "34.200",
    "unit": "บาท/$",
-   "change_th": "+0.59% (+0.200) จากปิดก่อนหน้า",
-   "trend": "up",
-   "as_of": "2026-12-18T21:11:00Z",
+   "change_th": "ปิด 18 ธ.ค. 0.00% (0.000) · ตลาดปิดเสาร์–อาทิตย์",
+   "trend": "flat",
+   "as_of": "2026-12-18T22:12:00Z",
    "source": "https://www.cnbc.com/quotes/THB="
   },
   {
    "key": "us10y",
    "label_th": "ยีลด์พันธบัตรสหรัฐ 10 ปี",
-   "value": "4.983",
+   "value": "4.985",
    "unit": "%",
-   "change_th": "+1.2 bp จากปิดก่อนหน้า",
+   "change_th": "ปิด 18 ธ.ค. +1.4 bp · ตลาดปิดเสาร์–อาทิตย์",
    "trend": "up",
-   "as_of": "2026-12-18T21:12:02Z",
+   "as_of": "2026-12-18T22:05:00Z",
    "source": "https://www.cnbc.com/quotes/US10Y"
   },
   {
    "key": "vix",
    "label_th": "VIX",
-   "value": "17.38",
+   "value": "17.39",
    "unit": "จุด",
-   "change_th": "−14.72% (−3.00) จากปิดก่อนหน้า",
+   "change_th": "ปิด 18 ธ.ค. −14.67% (−2.99) · ตลาดปิดเสาร์–อาทิตย์",
    "trend": "down",
-   "as_of": "2026-12-18T20:57:01Z",
+   "as_of": "2026-12-18T21:15:01Z",
    "source": "https://finance.yahoo.com/quote/^VIX/"
   },
   {
