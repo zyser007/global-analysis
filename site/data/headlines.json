@@ -1,8 +1,56 @@
 {
- "updated_at": "2026-12-17T13:13:40Z",
+ "updated_at": "2026-12-18T13:10:38Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "อิหร่านอ้างเริ่มทำลายการปิดล้อมท่าเรือของสหรัฐรอบฮอร์มุซ ขณะ UKMTO รายงานเรือบรรทุกน้ำมันถูกยิงด้วยกระสุน",
+   "time": "2026-12-18T09:00:00Z",
+   "source": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "ukraine_russia",
+   "title_th": "ยูเครนระบุทำลายการผลิตขีปนาวุธ Iskander ของรัสเซีย 250 ลูก ตามเสนาธิการทหาร",
+   "time": "2026-12-18T08:00:00Z",
+   "source": "https://kyivindependent.com/ukraine-war-latest-ukraine-disrupts-production-of-250-russian-iskander-missiles-all-planned-yars-missiles-general-staff-says/",
+   "source_name": "Kyiv Independent"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "ukraine_russia",
+   "title_th": "มีรายงานเกิดระเบิดใกล้สะพานไครเมียอีกครั้งในช่วงเช้า หลังยูเครนโจมตีเป้าหมายสำคัญของรัสเซีย",
+   "time": "2026-12-18T06:30:00Z",
+   "source": "https://uk.news.yahoo.com/ukraine-russia-war-latest-crimea-071908864.html",
+   "source_name": "Yahoo News UK"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "economy",
+   "title_th": "เงินบาทอ่อนสุดในรอบ 20 เดือน จากเงินทุนต่างชาติไหลออกจากตลาดหุ้นไทย",
+   "time": "2026-12-18T06:00:00Z",
+   "source": "https://www.businesstoday.com.my/2026/12/18/thai-baht-hits-20-month-low-as-foreign-investor-outflows-mount/",
+   "source_name": "Business Today Malaysia"
+  },
+  {
+   "id": "h5",
+   "conflict_id": "economy",
+   "title_th": "Nasdaq พุ่ง 4.14% ปิด 24,420 S&P 500 เพิ่ม 3.19% ที่ 7,197 จุด หลัง Nvidia ทะยานเกือบ 12%",
+   "time": "2026-12-17T21:00:00Z",
+   "source": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+   "source_name": "CNBC"
+  },
+  {
+   "id": "h6",
+   "conflict_id": "economy",
+   "title_th": "S&P 500 และ Nasdaq ขึ้น 2% หุ้นชิปฟื้นต่อเนื่องเป็นวันที่สอง ตลาดจับตาการให้ปากคำของ Lutnick",
+   "time": "2026-12-17T15:00:00Z",
+   "source": "https://finance.yahoo.com/news/wall-st-set-rise-open-135625127.html",
+   "source_name": "Reuters (Yahoo Finance)"
+  },
+  {
+   "id": "h7",
    "conflict_id": "iran_us_israel_war",
    "title_th": "IRGC ระบุเรือบรรทุกน้ำมัน 2 ลำชนทุ่นระเบิดทางตะวันออกของช่องแคบฮอร์มุซ อ้างเป็นระยะใหม่ของการบริหารช่องแคบ",
    "time": "2026-12-17T11:33:00Z",
@@ -10,7 +58,7 @@
    "source_name": "Reuters (Yahoo Finance)"
   },
   {
-   "id": "h2",
+   "id": "h8",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "ซาอุดีอาระเบียแจ้งสกัดขีปนาวุธ 2 ลูกของฮูตีที่ยิงไปทางภาคตะวันออก ขณะเรือบรรทุกน้ำมันถูกโจมตีในฮอร์มุซ",
    "time": "2026-12-17T10:00:00Z",
@@ -18,15 +66,7 @@
    "source_name": "AP"
   },
   {
-   "id": "h3",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ซาอุดีอาระเบียแจ้งกระสุนของฮูตีตกใส่โรงไฟฟ้าในจังหวัดญาซาน ไฟฟ้าขัดข้องแต่ไม่มีผู้บาดเจ็บ",
-   "time": "2026-12-17T08:31:00Z",
-   "source": "https://en.yenisafak.com/world/saudi-authorities-say-houthi-projectile-hit-jazan-power-plant-3726828",
-   "source_name": "Yeni Safak"
-  },
-  {
-   "id": "h4",
+   "id": "h9",
    "conflict_id": "world",
    "title_th": "ทรัมป์บอกสี จิ้นผิงว่าสหรัฐพร้อมส่งออกชิปให้จีนมากขึ้น ตามรายงานของซินหัว",
    "time": "2026-12-16T23:00:00Z",
@@ -34,52 +74,12 @@
    "source_name": "CNBC"
   },
   {
-   "id": "h5",
-   "conflict_id": "economy",
-   "title_th": "S&P 500 ปิดบวก 1.17% ที่ 6,974.08 จุด Dow เพิ่ม 202.91 จุด ขณะตลาดจับตาเฟดที่กำลังขึ้นดอกเบี้ย",
-   "time": "2026-12-16T21:00:00Z",
-   "source": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
-   "source_name": "CNBC"
-  },
-  {
-   "id": "h6",
+   "id": "h10",
    "conflict_id": "ukraine_russia",
    "title_th": "ยูเครนรับเชลยศึกกลับบ้านรวม 1,002 คนใน 2 วัน ในการแลกเปลี่ยนเชลยครั้งใหญ่สุดของสงคราม",
    "time": "2026-12-16T20:00:00Z",
    "source": "https://kyivindependent.com/ukraine-war-latest-ukraine-returns-1002-pows-over-2-days-in-the-biggest-prisoner-exchange-of-russias-war/",
    "source_name": "Kyiv Independent"
-  },
-  {
-   "id": "h7",
-   "conflict_id": "economy",
-   "title_th": "Wall St แกว่งตัวในกรอบแคบ หุ้นเซมิคอนดักเตอร์ผันผวน ตลาดยังเดิมพันเฟดขึ้นดอกเบี้ยครั้งหน้า",
-   "time": "2026-12-16T17:22:00Z",
-   "source": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
-   "source_name": "Reuters (Yahoo Finance)"
-  },
-  {
-   "id": "h8",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "IRGC อ้างยึดเรือไร้คนขับของสหรัฐลำที่ 3 ในช่องแคบฮอร์มุซ ขณะผู้นำภูมิภาคขยายเส้นทางการค้าเอเชีย–ยุโรป",
-   "time": "2026-12-16T12:00:00Z",
-   "source": "https://gulfnews.com/uae/middle-east-war-trump-regional-leaders-expand-asia-europe-trade-corridor-as-iran-asserts-control-over-strait-of-hormuz-1.500784004",
-   "source_name": "Gulf News"
-  },
-  {
-   "id": "h9",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "อารักชีระบุอิหร่านพร้อมเปิดช่องแคบฮอร์มุซภายใน 2 วัน หากสหรัฐปฏิบัติตามข้อตกลงอิสลามาบัด",
-   "time": "2026-12-16T10:00:00Z",
-   "source": "https://3news.com/news/world/araghchi-hormuz-reopen-two-days-islamabad-deal",
-   "source_name": "3News"
-  },
-  {
-   "id": "h10",
-   "conflict_id": "ukraine_russia",
-   "title_th": "รัสเซียโจมตียูเครนหนักข้ามคืน ขณะการแลกเปลี่ยนเชลยครั้งใหญ่สุดเริ่มขึ้น กว่า 3,000 คนใน 2 วัน",
-   "time": "2026-12-16T08:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
-   "source_name": "Al Jazeera"
   },
   {
    "id": "h11",
@@ -91,11 +91,11 @@
   },
   {
    "id": "h12",
-   "conflict_id": "thailand",
-   "title_th": "ครม.ไทยพิจารณาร่างหลักเกณฑ์เก็บค่าธรรมเนียมนักท่องเที่ยว 450 บาท ก่อนเส้นตายเดือน ม.ค.",
-   "time": "2026-12-15T12:00:00Z",
-   "source": "https://thethaiger.com/news/national/thai-cabinet-considers-450-baht-tourist-fee-rules-before-january-deadlines",
-   "source_name": "Thaiger"
+   "conflict_id": "economy",
+   "title_th": "ค่าเงินบาทอาจอ่อนถึง 34.50 ต่อดอลลาร์ในครึ่งแรกปี 2570 เมื่อส่วนต่างดอกเบี้ยไทย-สหรัฐกว้างขึ้น",
+   "time": "2026-12-15T06:00:00Z",
+   "source": "https://www.nationthailand.com/business/economy/40074657",
+   "source_name": "Nation Thailand"
   }
  ]
 }
