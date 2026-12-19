@@ -1,23 +1,46 @@
 {
- "updated": "2026-12-19T21:10:52Z",
- "checked": "2026-12-19T21:10:52Z",
+ "updated": "2026-12-19T22:11:20Z",
+ "checked": "2026-12-19T22:11:20Z",
  "ok": true,
  "message_th": "",
  "feeds": {
   "gdacs": {
    "ok": true,
-   "fetched": "2026-12-19T21:10:52Z",
-   "count": 5,
+   "fetched": "2026-12-19T22:11:20Z",
+   "count": 6,
    "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;WF;DR&alertlevel=orange;red&fromDate=2026-11-04&toDate=2026-12-20&pagesize=100&pagenumber=1"
   },
   "usgs": {
    "ok": true,
-   "fetched": "2026-12-19T21:10:52Z",
+   "fetched": "2026-12-19T22:11:20Z",
    "count": 2,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson"
   }
  },
  "items": [
+  {
+   "id": "gdacs-eq-1583419",
+   "type": "earthquake",
+   "title_th": "แผ่นดินไหวขนาด 5.8 ในตุรกี",
+   "country": "Turkey",
+   "country_th": "ตุรกี",
+   "countries": [
+    "Turkey"
+   ],
+   "lat": 38.91,
+   "lon": 43.7259,
+   "start": "2026-12-19T21:36:22Z",
+   "end": "2026-12-19T21:36:22Z",
+   "updated": "2026-12-19T22:09:03Z",
+   "alert_level": "orange",
+   "severity_th": "ขนาด 5.8 ลึก 10 กม.",
+   "severity_value": 5.8,
+   "severity_unit": "M",
+   "source_url": "https://www.gdacs.org/report.aspx?eventid=1583419&episodeid=1753424&eventtype=EQ",
+   "source_name": "GDACS",
+   "alt_source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+   "alt_source_name": "USGS"
+  },
   {
    "id": "gdacs-dr-1027450",
    "type": "drought",
