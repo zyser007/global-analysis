@@ -1,8 +1,48 @@
 {
- "updated_at": "2026-12-19T01:12:10Z",
+ "updated_at": "2026-12-19T13:10:15Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "WaPo: อิหร่านขยายการโจมตีเรือรอบฮอร์มุซ ตั้งแต่เรือน้ำมันนอกชายฝั่ง UAE ถึงเรือในอิรักใต้ ขณะเจรจายุติสงครามชะงัก",
+   "time": "2026-12-19T10:00:00Z",
+   "source": "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
+   "source_name": "The Washington Post"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "IRGC ระบุเรือบรรทุกน้ำมัน 2 ลำเกิดไฟไหม้ในฮอร์มุซหลังชนทุ่นระเบิด ขณะเตหะรานกล่าวหาสหรัฐติดอาวุธให้ผู้เห็นต่าง",
+   "time": "2026-12-19T09:00:00Z",
+   "source": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "gaza_israel",
+   "title_th": "อิสราเอลโจมตีฉนวนกาซาดับ 2 ราย ขณะกองทัพเพิ่มกำลังในเวสต์แบงก์",
+   "time": "2026-12-19T09:00:00Z",
+   "source": "https://www.wsls.com/news/world/2026/12/19/israeli-strike-kills-2-in-gaza-as-army-ramps-up-forces-in-west-bank-and-other-mideast-news/",
+   "source_name": "AP"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "ukraine_russia",
+   "title_th": "การโจมตีของรัสเซียทั่วยูเครนใน 1 วันทำให้เสียชีวิต 8 ราย บาดเจ็บอย่างน้อย 39 ราย",
+   "time": "2026-12-19T08:00:00Z",
+   "source": "https://kyivindependent.com/russian-attacks-kill-8-injure-at-least-39-across-ukraine-over-past-day-as-russia-deploys-attack-helicopter-against-civilians/",
+   "source_name": "Kyiv Independent"
+  },
+  {
+   "id": "h5",
+   "conflict_id": "ukraine_russia",
+   "title_th": "ยูเครนโจมตีสะพานเคิร์ชเชื่อมรัสเซียกับไครเมียอีกครั้ง ตามผู้ว่าการที่มอสโกแต่งตั้ง",
+   "time": "2026-12-19T07:00:00Z",
+   "source": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
+   "source_name": "CBS News"
+  },
+  {
+   "id": "h6",
    "conflict_id": "economy",
    "title_th": "หุ้นสหรัฐ Dow, S&P 500 และ Nasdaq ปรับขึ้นต่อเป็นวันที่สาม ช่วยลดการขาดทุนของเดือนธันวาคม",
    "time": "2026-12-18T14:13:00Z",
@@ -10,7 +50,7 @@
    "source_name": "Yahoo Finance"
   },
   {
-   "id": "h2",
+   "id": "h7",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านประกาศจะทลายการปิดล้อมของสหรัฐ มีรายงานขยายเป้าโจมตีในฮอร์มุซไปยังเรือที่ไม่ได้ขนน้ำมัน",
    "time": "2026-12-18T13:36:00Z",
@@ -18,7 +58,7 @@
    "source_name": "Yahoo News"
   },
   {
-   "id": "h3",
+   "id": "h8",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านอ้างเริ่มทำลายการปิดล้อมท่าเรือของสหรัฐรอบฮอร์มุซ ขณะ UKMTO รายงานเรือบรรทุกน้ำมันถูกยิงด้วยกระสุน",
    "time": "2026-12-18T09:00:00Z",
@@ -26,7 +66,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h4",
+   "id": "h9",
    "conflict_id": "ukraine_russia",
    "title_th": "ยูเครนระบุทำลายการผลิตขีปนาวุธ Iskander ของรัสเซีย 250 ลูก ตามเสนาธิการทหาร",
    "time": "2026-12-18T08:00:00Z",
@@ -34,31 +74,15 @@
    "source_name": "Kyiv Independent"
   },
   {
-   "id": "h5",
+   "id": "h10",
    "conflict_id": "economy",
-   "title_th": "เงินบาทอ่อนสุดในรอบ 20 เดือน จากเงินทุนต่างชาติไหลออกจากตลาดหุ้นไทย",
-   "time": "2026-12-18T06:00:00Z",
-   "source": "https://www.businesstoday.com.my/2026/12/18/thai-baht-hits-20-month-low-as-foreign-investor-outflows-mount/",
-   "source_name": "Business Today Malaysia"
+   "title_th": "เงินบาทอ่อนสุดในรอบ 20 เดือน จากเงินทุนไหลออกตลาดหุ้นและความเสี่ยงด้านการท่องเที่ยว",
+   "time": "2026-12-18T07:00:00Z",
+   "source": "https://www.bloomberg.com/news/articles/2026-12-18/usdd-thb-thai-baht-falls-to-20-month-low-on-stock-outflows-tourism-risks",
+   "source_name": "Bloomberg"
   },
   {
-   "id": "h6",
-   "conflict_id": "ukraine_russia",
-   "title_th": "ปูตินเพิ่มแรงกดดันนาโต้ ประกาศขยายกำลังทหาร ขณะสงครามยูเครนยังดำเนินต่อ",
-   "time": "2026-12-18T05:20:00Z",
-   "source": "https://nz.news.yahoo.com/ukraine-russia-war-latest-zelensky-052031749.html",
-   "source_name": "The Independent (Yahoo)"
-  },
-  {
-   "id": "h7",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "IRGC ระบุเรือบรรทุกน้ำมัน 2 ลำชนทุ่นระเบิดทางตะวันออกของช่องแคบฮอร์มุซ อ้างเป็นระยะใหม่ของการบริหารช่องแคบ",
-   "time": "2026-12-17T11:33:00Z",
-   "source": "https://www.yahoo.com/news/articles/iran-says-two-tankers-hit-113359011.html",
-   "source_name": "Reuters (Yahoo Finance)"
-  },
-  {
-   "id": "h8",
+   "id": "h11",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "ซาอุดีอาระเบียแจ้งสกัดขีปนาวุธ 2 ลูกของฮูตีที่ยิงไปทางภาคตะวันออก ขณะเรือบรรทุกน้ำมันถูกโจมตีในฮอร์มุซ",
    "time": "2026-12-17T10:00:00Z",
@@ -66,7 +90,7 @@
    "source_name": "AP"
   },
   {
-   "id": "h9",
+   "id": "h12",
    "conflict_id": "world",
    "title_th": "ทรัมป์บอกสี จิ้นผิงว่าสหรัฐพร้อมส่งออกชิปให้จีนมากขึ้น ตามรายงานของซินหัว",
    "time": "2026-12-16T23:00:00Z",
@@ -74,28 +98,12 @@
    "source_name": "CNBC"
   },
   {
-   "id": "h10",
+   "id": "h13",
    "conflict_id": "ukraine_russia",
    "title_th": "ยูเครนรับเชลยศึกกลับบ้านรวม 1,002 คนใน 2 วัน ในการแลกเปลี่ยนเชลยครั้งใหญ่สุดของสงคราม",
    "time": "2026-12-16T20:00:00Z",
    "source": "https://kyivindependent.com/ukraine-war-latest-ukraine-returns-1002-pows-over-2-days-in-the-biggest-prisoner-exchange-of-russias-war/",
    "source_name": "Kyiv Independent"
-  },
-  {
-   "id": "h11",
-   "conflict_id": "lebanon_israel_hezbollah",
-   "title_th": "อิสราเอลโจมตีโครงสร้างใต้ดินของฮิซบอลเลาะห์ในหุบเขาเบกาของเลบานอน ครั้งแรกในรัฐบาลไอเซนคอต",
-   "time": "2026-12-15T15:00:00Z",
-   "source": "https://aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h12",
-   "conflict_id": "economy",
-   "title_th": "ค่าเงินบาทอาจอ่อนถึง 34.50 ต่อดอลลาร์ในครึ่งแรกปี 2570 เมื่อส่วนต่างดอกเบี้ยไทย-สหรัฐกว้างขึ้น",
-   "time": "2026-12-15T06:00:00Z",
-   "source": "https://www.nationthailand.com/business/economy/40074657",
-   "source_name": "Nation Thailand"
   }
  ]
 }
