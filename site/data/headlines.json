@@ -1,8 +1,32 @@
 {
- "updated_at": "2026-12-20T01:12:14Z",
+ "updated_at": "2026-12-20T13:09:42Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "รูบิโอระบุการขนส่งผ่านฮอร์มุซฟื้นราว 80% ของระดับปกติ เหลือเพียงน้ำมันอิหร่านที่ถูกสกัด ยังไม่เห็นจุดสิ้นสุดสงคราม",
+   "time": "2026-12-20T09:00:00Z",
+   "source": "https://www.businesstoday.in/world/story/rubio-says-strait-of-hormuz-oil-flows-are-80-back-leaving-only-iranian-crude-blocked-574567-2026-12-20",
+   "source_name": "Business Today"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "IRGC ระบุเรือบรรทุกน้ำมัน 4 ลำเกิดไฟไหม้หลังเกิดระเบิดขณะถ่ายโอนน้ำมันในช่องแคบฮอร์มุซ",
+   "time": "2026-12-20T08:00:00Z",
+   "source": "https://tribune.com.pk/story/2646505/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says",
+   "source_name": "Reuters (via Express Tribune)"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "taiwan_strait",
+   "title_th": "กระทรวงการต่างประเทศสหรัฐโต้คำแถลงของจีนเรื่องถ้อยคำของทรัมป์ต่อไต้หวันในมื้อค่ำกับสี จิ้นผิง ย้ำนโยบายไม่เปลี่ยน",
+   "time": "2026-12-19T20:00:00Z",
+   "source": "https://www.pbs.org/newshour/politics/state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi",
+   "source_name": "PBS NewsHour (AP)"
+  },
+  {
+   "id": "h4",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านปิดช่องแคบฮอร์มุซชั่วคราวตั้งแต่เย็นวันเสาร์ถึงเช้าวันอาทิตย์ อ้างพายุรุนแรงและคลื่นสูง",
    "time": "2026-12-19T18:00:00Z",
@@ -10,7 +34,7 @@
    "source_name": "Anadolu Agency"
   },
   {
-   "id": "h2",
+   "id": "h5",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านโจมตีเรือด้วยโดรนและขีปนาวุธ ขณะส่งออกน้ำมันภูมิภาคฟื้นเกือบ 3 ใน 4 ของระดับก่อนสงคราม",
    "time": "2026-12-19T12:00:00Z",
@@ -18,7 +42,7 @@
    "source_name": "Iran International"
   },
   {
-   "id": "h3",
+   "id": "h6",
    "conflict_id": "iran_us_israel_war",
    "title_th": "WaPo: อิหร่านขยายการโจมตีเรือรอบฮอร์มุซ ตั้งแต่เรือน้ำมันนอกชายฝั่ง UAE ถึงเรือในอิรักใต้ ขณะเจรจายุติสงครามชะงัก",
    "time": "2026-12-19T10:00:00Z",
@@ -26,7 +50,7 @@
    "source_name": "The Washington Post"
   },
   {
-   "id": "h4",
+   "id": "h7",
    "conflict_id": "iran_us_israel_war",
    "title_th": "IRGC ระบุเรือบรรทุกน้ำมัน 2 ลำเกิดไฟไหม้ในฮอร์มุซหลังชนทุ่นระเบิด ขณะเตหะรานกล่าวหาสหรัฐติดอาวุธให้ผู้เห็นต่าง",
    "time": "2026-12-19T09:00:00Z",
@@ -34,7 +58,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h5",
+   "id": "h8",
    "conflict_id": "gaza_israel",
    "title_th": "อิสราเอลโจมตีฉนวนกาซาดับ 2 ราย ขณะกองทัพเพิ่มกำลังในเวสต์แบงก์",
    "time": "2026-12-19T09:00:00Z",
@@ -42,7 +66,7 @@
    "source_name": "AP"
   },
   {
-   "id": "h6",
+   "id": "h9",
    "conflict_id": "ukraine_russia",
    "title_th": "การโจมตีของรัสเซียทั่วยูเครนใน 1 วันทำให้เสียชีวิต 8 ราย บาดเจ็บอย่างน้อย 39 ราย",
    "time": "2026-12-19T08:00:00Z",
@@ -50,7 +74,7 @@
    "source_name": "Kyiv Independent"
   },
   {
-   "id": "h7",
+   "id": "h10",
    "conflict_id": "ukraine_russia",
    "title_th": "ยูเครนโจมตีสะพานเคิร์ชเชื่อมรัสเซียกับไครเมียอีกครั้ง ตามผู้ว่าการที่มอสโกแต่งตั้ง",
    "time": "2026-12-19T07:00:00Z",
@@ -58,7 +82,7 @@
    "source_name": "CBS News"
   },
   {
-   "id": "h8",
+   "id": "h11",
    "conflict_id": "economy",
    "title_th": "หุ้นสหรัฐ Dow, S&P 500 และ Nasdaq ปรับขึ้นต่อเป็นวันที่สาม ช่วยลดการขาดทุนของเดือนธันวาคม",
    "time": "2026-12-18T14:13:00Z",
@@ -66,44 +90,12 @@
    "source_name": "Yahoo Finance"
   },
   {
-   "id": "h9",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "อิหร่านอ้างเริ่มทำลายการปิดล้อมท่าเรือของสหรัฐรอบฮอร์มุซ ขณะ UKMTO รายงานเรือบรรทุกน้ำมันถูกยิงด้วยกระสุน",
-   "time": "2026-12-18T09:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h10",
-   "conflict_id": "ukraine_russia",
-   "title_th": "ยูเครนระบุทำลายการผลิตขีปนาวุธ Iskander ของรัสเซีย 250 ลูก ตามเสนาธิการทหาร",
-   "time": "2026-12-18T08:00:00Z",
-   "source": "https://kyivindependent.com/ukraine-war-latest-ukraine-disrupts-production-of-250-russian-iskander-missiles-all-planned-yars-missiles-general-staff-says/",
-   "source_name": "Kyiv Independent"
-  },
-  {
-   "id": "h11",
+   "id": "h12",
    "conflict_id": "economy",
    "title_th": "เงินบาทอ่อนสุดในรอบ 20 เดือน จากเงินทุนไหลออกตลาดหุ้นและความเสี่ยงด้านการท่องเที่ยว",
    "time": "2026-12-18T07:00:00Z",
    "source": "https://www.bloomberg.com/news/articles/2026-12-18/usdd-thb-thai-baht-falls-to-20-month-low-on-stock-outflows-tourism-risks",
    "source_name": "Bloomberg"
-  },
-  {
-   "id": "h12",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ซาอุดีอาระเบียแจ้งสกัดขีปนาวุธ 2 ลูกของฮูตีที่ยิงไปทางภาคตะวันออก ขณะเรือบรรทุกน้ำมันถูกโจมตีในฮอร์มุซ",
-   "time": "2026-12-17T10:00:00Z",
-   "source": "https://www.news4jax.com/news/world/2026/12/17/saudi-arabia-intercepts-2-ballistic-missiles-fired-by-houthi-rebels-and-other-mideast-news/",
-   "source_name": "AP"
-  },
-  {
-   "id": "h13",
-   "conflict_id": "world",
-   "title_th": "ทรัมป์บอกสี จิ้นผิงว่าสหรัฐพร้อมส่งออกชิปให้จีนมากขึ้น ตามรายงานของซินหัว",
-   "time": "2026-12-16T23:00:00Z",
-   "source": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-   "source_name": "CNBC"
   }
  ]
 }
