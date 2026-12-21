@@ -1,16 +1,24 @@
 {
- "updated_at": "2026-12-21T01:16:46Z",
+ "updated_at": "2026-12-21T13:12:18Z",
  "items": [
   {
    "id": "h1",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "UKMTO: เรือบรรทุกสินค้าเทกองในช่องแคบฮอร์มุซถูกกระสุนปริศนาโจมตี",
-   "time": "2026-12-21T00:00:00Z",
-   "source": "https://www.arabnews.pk/middle-east/bulk-carrier-struck-by-projectile-in-strait-of-hormuz-ukmto-says-3010608",
-   "source_name": "Arab News (Reuters)"
+   "conflict_id": "economy",
+   "title_th": "ฟิวเจอร์สหุ้นสหรัฐบวกต้นสัปดาห์ หลังดัชนีหลักขึ้น 3 วันติด ก่อนสัปดาห์คริสต์มาส ตลาดเอเชียส่วนใหญ่ปรับขึ้น",
+   "time": "2026-12-21T08:30:00Z",
+   "source": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+   "source_name": "CNBC"
   },
   {
    "id": "h2",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "UKMTO: เรือบรรทุกสินค้าเทกองและเรือน้ำมันถูกกระสุนปริศนาโจมตีในช่องแคบฮอร์มุซ เกิดไฟไหม้ทั้งสองลำ",
+   "time": "2026-12-21T00:00:00Z",
+   "source": "https://gcaptain.com/two-vessels-struck-by-projectiles-in-strait-of-hormuz/",
+   "source_name": "gCaptain (Reuters)"
+  },
+  {
+   "id": "h3",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียโจมตีซาปอริซเซียดับ 4 ราย เจ็บ 65 ราย ขณะรัสเซียระบุยูเครนโจมตีสะพานไครเมียทำรถไฟหยุดวิ่ง",
    "time": "2026-12-20T20:31:00Z",
@@ -18,7 +26,7 @@
    "source_name": "France 24"
   },
   {
-   "id": "h3",
+   "id": "h4",
    "conflict_id": "iran_us_israel_war",
    "title_th": "IRGC ระบุเรือบรรทุกน้ำมัน 2 ลำชนทุ่นระเบิดและเกิดไฟไหม้ขณะแล่นผ่านฮอร์มุซโดยไม่ได้รับอนุญาต",
    "time": "2026-12-20T20:00:00Z",
@@ -26,7 +34,7 @@
    "source_name": "Tribune India (ANI)"
   },
   {
-   "id": "h4",
+   "id": "h5",
    "conflict_id": "lebanon_israel_hezbollah",
    "title_th": "ผู้สนับสนุนฮิซบอลเลาะห์ไหลเข้ากรุงเบรุต ชุมนุมต่อต้านรัฐบาลใหญ่สุดในหลายสัปดาห์",
    "time": "2026-12-20T18:00:00Z",
@@ -34,7 +42,7 @@
    "source_name": "Asharq Al-Awsat"
   },
   {
-   "id": "h5",
+   "id": "h6",
    "conflict_id": "iran_us_israel_war",
    "title_th": "รูบิโอระบุการขนส่งผ่านฮอร์มุซฟื้นราว 80% ของระดับปกติ เหลือเพียงน้ำมันอิหร่านที่ถูกสกัด ยังไม่เห็นจุดสิ้นสุดสงคราม",
    "time": "2026-12-20T09:00:00Z",
@@ -42,7 +50,7 @@
    "source_name": "Business Today"
   },
   {
-   "id": "h6",
+   "id": "h7",
    "conflict_id": "taiwan_strait",
    "title_th": "กระทรวงการต่างประเทศสหรัฐโต้คำแถลงของจีนเรื่องถ้อยคำของทรัมป์ต่อไต้หวันในมื้อค่ำกับสี จิ้นผิง ย้ำนโยบายไม่เปลี่ยน",
    "time": "2026-12-19T20:00:00Z",
@@ -50,7 +58,7 @@
    "source_name": "PBS NewsHour (AP)"
   },
   {
-   "id": "h7",
+   "id": "h8",
    "conflict_id": "iran_us_israel_war",
    "title_th": "WaPo: อิหร่านขยายการโจมตีเรือรอบฮอร์มุซ ตั้งแต่เรือน้ำมันนอกชายฝั่ง UAE ถึงเรือในอิรักใต้ ขณะเจรจายุติสงครามชะงัก",
    "time": "2026-12-19T10:00:00Z",
@@ -58,7 +66,7 @@
    "source_name": "The Washington Post"
   },
   {
-   "id": "h8",
+   "id": "h9",
    "conflict_id": "gaza_israel",
    "title_th": "อิสราเอลโจมตีฉนวนกาซาดับ 2 ราย ขณะกองทัพเพิ่มกำลังในเวสต์แบงก์",
    "time": "2026-12-19T09:00:00Z",
@@ -66,7 +74,7 @@
    "source_name": "AP"
   },
   {
-   "id": "h9",
+   "id": "h10",
    "conflict_id": "ukraine_russia",
    "title_th": "การโจมตีของรัสเซียทั่วยูเครนใน 1 วันทำให้เสียชีวิต 8 ราย บาดเจ็บอย่างน้อย 39 ราย",
    "time": "2026-12-19T08:00:00Z",
@@ -74,20 +82,12 @@
    "source_name": "Kyiv Independent"
   },
   {
-   "id": "h10",
+   "id": "h11",
    "conflict_id": "ukraine_russia",
    "title_th": "ยูเครนโจมตีสะพานเคิร์ชเชื่อมรัสเซียกับไครเมียอีกครั้ง ตามผู้ว่าการที่มอสโกแต่งตั้ง",
    "time": "2026-12-19T07:00:00Z",
    "source": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
    "source_name": "CBS News"
-  },
-  {
-   "id": "h11",
-   "conflict_id": "economy",
-   "title_th": "หุ้นสหรัฐ Dow, S&P 500 และ Nasdaq ปรับขึ้นต่อเป็นวันที่สาม ช่วยลดการขาดทุนของเดือนธันวาคม",
-   "time": "2026-12-18T14:13:00Z",
-   "source": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
-   "source_name": "Yahoo Finance"
   },
   {
    "id": "h12",
