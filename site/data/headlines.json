@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-21T13:12:18Z",
+ "updated_at": "2026-12-22T01:14:03Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "เรือบรรทุกสินค้าเทกองและเรือน้ำมันถูกกระสุนโจมตีในฮอร์มุซอีก 2 ลำ อิหร่านยืนยันไม่ยอมก้มหัวต่อแรงกดดันสหรัฐ",
+   "time": "2026-12-21T10:00:00Z",
+   "source": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h2",
    "conflict_id": "economy",
    "title_th": "ฟิวเจอร์สหุ้นสหรัฐบวกต้นสัปดาห์ หลังดัชนีหลักขึ้น 3 วันติด ก่อนสัปดาห์คริสต์มาส ตลาดเอเชียส่วนใหญ่ปรับขึ้น",
    "time": "2026-12-21T08:30:00Z",
@@ -10,20 +18,12 @@
    "source_name": "CNBC"
   },
   {
-   "id": "h2",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "UKMTO: เรือบรรทุกสินค้าเทกองและเรือน้ำมันถูกกระสุนปริศนาโจมตีในช่องแคบฮอร์มุซ เกิดไฟไหม้ทั้งสองลำ",
-   "time": "2026-12-21T00:00:00Z",
-   "source": "https://gcaptain.com/two-vessels-struck-by-projectiles-in-strait-of-hormuz/",
-   "source_name": "gCaptain (Reuters)"
-  },
-  {
    "id": "h3",
    "conflict_id": "ukraine_russia",
-   "title_th": "รัสเซียโจมตีซาปอริซเซียดับ 4 ราย เจ็บ 65 ราย ขณะรัสเซียระบุยูเครนโจมตีสะพานไครเมียทำรถไฟหยุดวิ่ง",
+   "title_th": "รัสเซียโจมตีซาปอริซเซียดับ 4 ราย เจ็บ 65 ราย ขณะยูเครนโจมตีสะพานไครเมียอีกครั้ง",
    "time": "2026-12-20T20:31:00Z",
-   "source": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says",
-   "source_name": "France 24"
+   "source": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again",
+   "source_name": "Al Jazeera"
   },
   {
    "id": "h4",
