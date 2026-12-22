@@ -1,8 +1,80 @@
 {
- "updated_at": "2026-12-22T01:14:03Z",
+ "updated_at": "2026-12-22T13:12:26Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "อิหร่านอ้างเรือบรรทุกน้ำมันอีก 2 ลำชนทุ่นระเบิดในช่องแคบฮอร์มุซ ท่ามกลางภัยคุกคามต่อการขนส่งน้ำมัน",
+   "time": "2026-12-22T09:00:00Z",
+   "source": "https://www.yahoo.com/news/world/articles/iran-claims-two-more-oil-094500384.html",
+   "source_name": "Yahoo News"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ตุรกีออกแถลงการณ์ประณามการโจมตีซาอุดีอาระเบียและเยเมนของกลุ่มฮูตี",
+   "time": "2026-12-22T09:00:00Z",
+   "source": "https://www.mfa.gov.tr/no_-252_-husilerin-suudi-arabistan-ve-yemen-de-gerceklestirdigi-saldirilar-hk.en.mfa",
+   "source_name": "กระทรวงการต่างประเทศตุรกี"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "ukraine_russia",
+   "title_th": "โดรนยูเครนโจมตีสะพานในเฮนิเชสก์ที่รัสเซียยึดครอง ตัดเส้นทางสำรองไปไครเมีย",
+   "time": "2026-12-22T08:28:00Z",
+   "source": "https://newsukraine.rbc.ua/war-in-ukraine",
+   "source_name": "RBC-Ukraine"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "gaza_israel",
+   "title_th": "กองทัพอิสราเอลระบุโจมตีโรงงานผลิตอาวุธของฮามาสในกาซา 2 แห่ง ขณะการโจมตีทางอากาศยังต่อเนื่อง",
+   "time": "2026-12-22T08:00:00Z",
+   "source": "https://www.timesofisrael.com/liveblog-december-22-2026/",
+   "source_name": "Times of Israel"
+  },
+  {
+   "id": "h5",
+   "conflict_id": "economy",
+   "title_th": "S&P 500 ปิดบวก 0.66% ที่ 7,349 แต่ต้นทุนการกู้ยืมสหรัฐทะลุ 5%",
+   "time": "2026-12-22T06:00:00Z",
+   "source": "https://www.riotimesonline.com/global-economy-briefing-december-22-2026/",
+   "source_name": "Rio Times"
+  },
+  {
+   "id": "h6",
+   "conflict_id": "taiwan_strait",
+   "title_th": "สื่อไต้หวันรายงานซินหัวระบุทรัมป์บอกสีว่านโยบายสหรัฐต่อไต้หวันไม่เปลี่ยน",
+   "time": "2026-12-22T00:00:00Z",
+   "source": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/22/2003869908",
+   "source_name": "Taipei Times"
+  },
+  {
+   "id": "h7",
+   "conflict_id": "economy",
+   "title_th": "หุ้นสหรัฐบวกต่อเป็นวันที่ 4 ขณะอัตราผลตอบแทนพันธบัตร 10 ปีขยับขึ้นเหนือ 5% ตามราคาน้ำมัน",
+   "time": "2026-12-21T20:00:00Z",
+   "source": "https://www.washingtontimes.com/news/2026/dec/21/us-stocks-tick-higher-wall-street-heads-fourth-straight-gain/",
+   "source_name": "AP / Washington Times"
+  },
+  {
+   "id": "h8",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "อิหร่านสั่งปิดหน่วยงานรัฐทั่วประเทศ 22 ธ.ค. และเรียนออนไลน์ เพื่อลดการใช้พลังงานท่ามกลางการปิดล้อม",
+   "time": "2026-12-21T18:00:00Z",
+   "source": "https://avddemocracy.substack.com/p/avdd-strait-of-hormuz-sitrep-6a5",
+   "source_name": "AVDD (อ้างอิง Bloomberg)"
+  },
+  {
+   "id": "h9",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "รัฐมนตรีต่างประเทศภูมิภาคและยุโรปในเบอร์ลินประณามการปิดล้อมเมืองไตซ์และการโจมตีซาอุดีอาระเบียของฮูตี",
+   "time": "2026-12-21T15:00:00Z",
+   "source": "https://thotharis.substack.com/p/briefing-note-25-yemen-war-21-december",
+   "source_name": "Briefing Note (Yemen War)"
+  },
+  {
+   "id": "h10",
    "conflict_id": "iran_us_israel_war",
    "title_th": "เรือบรรทุกสินค้าเทกองและเรือน้ำมันถูกกระสุนโจมตีในฮอร์มุซอีก 2 ลำ อิหร่านยืนยันไม่ยอมก้มหัวต่อแรงกดดันสหรัฐ",
    "time": "2026-12-21T10:00:00Z",
@@ -10,15 +82,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h2",
-   "conflict_id": "economy",
-   "title_th": "ฟิวเจอร์สหุ้นสหรัฐบวกต้นสัปดาห์ หลังดัชนีหลักขึ้น 3 วันติด ก่อนสัปดาห์คริสต์มาส ตลาดเอเชียส่วนใหญ่ปรับขึ้น",
-   "time": "2026-12-21T08:30:00Z",
-   "source": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
-   "source_name": "CNBC"
-  },
-  {
-   "id": "h3",
+   "id": "h11",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียโจมตีซาปอริซเซียดับ 4 ราย เจ็บ 65 ราย ขณะยูเครนโจมตีสะพานไครเมียอีกครั้ง",
    "time": "2026-12-20T20:31:00Z",
@@ -26,15 +90,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h4",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "IRGC ระบุเรือบรรทุกน้ำมัน 2 ลำชนทุ่นระเบิดและเกิดไฟไหม้ขณะแล่นผ่านฮอร์มุซโดยไม่ได้รับอนุญาต",
-   "time": "2026-12-20T20:00:00Z",
-   "source": "https://www.tribuneindia.com/news/world/two-oil-tankers-catch-fire-after-hitting-sea-mines-in-strait-of-hormuz-report",
-   "source_name": "Tribune India (ANI)"
-  },
-  {
-   "id": "h5",
+   "id": "h12",
    "conflict_id": "lebanon_israel_hezbollah",
    "title_th": "ผู้สนับสนุนฮิซบอลเลาะห์ไหลเข้ากรุงเบรุต ชุมนุมต่อต้านรัฐบาลใหญ่สุดในหลายสัปดาห์",
    "time": "2026-12-20T18:00:00Z",
@@ -42,55 +98,7 @@
    "source_name": "Asharq Al-Awsat"
   },
   {
-   "id": "h6",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "รูบิโอระบุการขนส่งผ่านฮอร์มุซฟื้นราว 80% ของระดับปกติ เหลือเพียงน้ำมันอิหร่านที่ถูกสกัด ยังไม่เห็นจุดสิ้นสุดสงคราม",
-   "time": "2026-12-20T09:00:00Z",
-   "source": "https://www.businesstoday.in/world/story/rubio-says-strait-of-hormuz-oil-flows-are-80-back-leaving-only-iranian-crude-blocked-574567-2026-12-20",
-   "source_name": "Business Today"
-  },
-  {
-   "id": "h7",
-   "conflict_id": "taiwan_strait",
-   "title_th": "กระทรวงการต่างประเทศสหรัฐโต้คำแถลงของจีนเรื่องถ้อยคำของทรัมป์ต่อไต้หวันในมื้อค่ำกับสี จิ้นผิง ย้ำนโยบายไม่เปลี่ยน",
-   "time": "2026-12-19T20:00:00Z",
-   "source": "https://www.pbs.org/newshour/politics/state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi",
-   "source_name": "PBS NewsHour (AP)"
-  },
-  {
-   "id": "h8",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "WaPo: อิหร่านขยายการโจมตีเรือรอบฮอร์มุซ ตั้งแต่เรือน้ำมันนอกชายฝั่ง UAE ถึงเรือในอิรักใต้ ขณะเจรจายุติสงครามชะงัก",
-   "time": "2026-12-19T10:00:00Z",
-   "source": "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
-   "source_name": "The Washington Post"
-  },
-  {
-   "id": "h9",
-   "conflict_id": "gaza_israel",
-   "title_th": "อิสราเอลโจมตีฉนวนกาซาดับ 2 ราย ขณะกองทัพเพิ่มกำลังในเวสต์แบงก์",
-   "time": "2026-12-19T09:00:00Z",
-   "source": "https://www.wsls.com/news/world/2026/12/19/israeli-strike-kills-2-in-gaza-as-army-ramps-up-forces-in-west-bank-and-other-mideast-news/",
-   "source_name": "AP"
-  },
-  {
-   "id": "h10",
-   "conflict_id": "ukraine_russia",
-   "title_th": "การโจมตีของรัสเซียทั่วยูเครนใน 1 วันทำให้เสียชีวิต 8 ราย บาดเจ็บอย่างน้อย 39 ราย",
-   "time": "2026-12-19T08:00:00Z",
-   "source": "https://kyivindependent.com/russian-attacks-kill-8-injure-at-least-39-across-ukraine-over-past-day-as-russia-deploys-attack-helicopter-against-civilians/",
-   "source_name": "Kyiv Independent"
-  },
-  {
-   "id": "h11",
-   "conflict_id": "ukraine_russia",
-   "title_th": "ยูเครนโจมตีสะพานเคิร์ชเชื่อมรัสเซียกับไครเมียอีกครั้ง ตามผู้ว่าการที่มอสโกแต่งตั้ง",
-   "time": "2026-12-19T07:00:00Z",
-   "source": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
-   "source_name": "CBS News"
-  },
-  {
-   "id": "h12",
+   "id": "h13",
    "conflict_id": "economy",
    "title_th": "เงินบาทอ่อนสุดในรอบ 20 เดือน จากเงินทุนไหลออกตลาดหุ้นและความเสี่ยงด้านการท่องเที่ยว",
    "time": "2026-12-18T07:00:00Z",
