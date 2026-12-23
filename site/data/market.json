@@ -1,35 +1,35 @@
 {
- "updated_at": "2026-12-23T21:11:59Z",
- "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 24 ธ.ค. 2569 04:11 น. · ราคาระหว่างวัน: Brent, WTI, ทองคำ spot, DXY, ดอลลาร์/บาท, ยีลด์ 10 ปี, VIX · ราคาปิดล่าสุด: S&P 500, Nasdaq 100, SET, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 11 · ใช้แหล่งสำรอง: S&P 500, Nasdaq 100, VIX, Nikkei 225",
+ "updated_at": "2026-12-23T22:12:41Z",
+ "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 24 ธ.ค. 2569 05:12 น. · ราคาระหว่างวัน: Brent, WTI, ทองคำ spot, DXY, ดอลลาร์/บาท, ยีลด์ 10 ปี · ราคาปิดล่าสุด: S&P 500, Nasdaq 100, VIX, SET, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 11 · ใช้แหล่งสำรอง: S&P 500, Nasdaq 100, VIX, Nikkei 225",
  "items": [
   {
    "key": "brent",
    "label_th": "น้ำมัน Brent",
-   "value": "90.67",
+   "value": "90.34",
    "unit": "$/บาร์เรล",
-   "change_th": "−3.44% (−3.23) จากปิดก่อนหน้า",
+   "change_th": "−3.79% (−3.56) จากปิดก่อนหน้า",
    "trend": "down",
-   "as_of": "2026-12-23T21:01:51Z",
+   "as_of": "2026-12-23T22:02:30Z",
    "source": "https://www.cnbc.com/quotes/@LCO.1"
   },
   {
    "key": "wti",
    "label_th": "น้ำมัน WTI",
-   "value": "81.37",
+   "value": "81.18",
    "unit": "$/บาร์เรล",
-   "change_th": "−3.52% (−2.97) จากปิดก่อนหน้า",
+   "change_th": "−3.75% (−3.16) จากปิดก่อนหน้า",
    "trend": "down",
-   "as_of": "2026-12-23T21:01:50Z",
+   "as_of": "2026-12-23T21:59:58Z",
    "source": "https://www.cnbc.com/quotes/@CL.1"
   },
   {
    "key": "gold",
    "label_th": "ทองคำ (spot)",
-   "value": "3622.80",
+   "value": "3624.01",
    "unit": "$/ออนซ์",
-   "change_th": "+0.70% (+25.25) จากปิดก่อนหน้า",
+   "change_th": "+0.02% (+0.87) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-23T21:11:59Z",
+   "as_of": "2026-12-23T22:00:00Z",
    "source": "https://www.swissquote.com/"
   },
   {
@@ -47,11 +47,11 @@
   {
    "key": "dxy",
    "label_th": "ดัชนีดอลลาร์ (DXY)",
-   "value": "106.336",
+   "value": "106.337",
    "unit": "จุด",
-   "change_th": "+0.21% (+0.227) จากปิดก่อนหน้า",
+   "change_th": "+0.21% (+0.228) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-23T21:11:57Z",
+   "as_of": "2026-12-23T22:12:39Z",
    "source": "https://www.cnbc.com/quotes/.DXY"
   },
   {
@@ -61,7 +61,7 @@
    "unit": "จุด",
    "change_th": "ปิด 23 ธ.ค. +0.82% (+60.37)",
    "trend": "up",
-   "as_of": "2026-12-23T21:11:59Z",
+   "as_of": "2026-12-23T21:31:24Z",
    "source": "https://finance.yahoo.com/quote/^GSPC/"
   },
   {
@@ -71,27 +71,27 @@
    "unit": "จุด",
    "change_th": "ปิด 23 ธ.ค. +1.22% (+336.78)",
    "trend": "up",
-   "as_of": "2026-12-23T21:11:59Z",
+   "as_of": "2026-12-23T22:12:40Z",
    "source": "https://finance.yahoo.com/quote/^NDX/"
   },
   {
    "key": "btc",
    "label_th": "Bitcoin",
-   "value": "46979",
+   "value": "47145",
    "unit": "$",
-   "change_th": "−0.66% (−312) ใน 24 ชม.",
+   "change_th": "−2.43% (−1,174) ใน 24 ชม.",
    "trend": "down",
-   "as_of": "2026-12-23T21:11:35Z",
+   "as_of": "2026-12-23T22:12:08Z",
    "source": "https://www.coingecko.com/en/coins/bitcoin"
   },
   {
    "key": "usdthb",
    "label_th": "ดอลลาร์/บาท",
-   "value": "34.050",
+   "value": "34.060",
    "unit": "บาท/$",
-   "change_th": "0.00% (0.000) จากปิดก่อนหน้า",
-   "trend": "flat",
-   "as_of": "2026-12-23T21:11:00Z",
+   "change_th": "+0.06% (+0.020) จากปิดก่อนหน้า",
+   "trend": "up",
+   "as_of": "2026-12-23T22:12:00Z",
    "source": "https://www.cnbc.com/quotes/THB="
   },
   {
@@ -101,17 +101,17 @@
    "unit": "%",
    "change_th": "+0.7 bp จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-23T21:11:25Z",
+   "as_of": "2026-12-23T22:05:00Z",
    "source": "https://www.cnbc.com/quotes/US10Y"
   },
   {
    "key": "vix",
    "label_th": "VIX",
-   "value": "15.81",
+   "value": "15.68",
    "unit": "จุด",
-   "change_th": "−8.88% (−1.54) จากปิดก่อนหน้า",
+   "change_th": "ปิด 23 ธ.ค. −9.63% (−1.67)",
    "trend": "down",
-   "as_of": "2026-12-23T20:57:01Z",
+   "as_of": "2026-12-23T21:15:01Z",
    "source": "https://finance.yahoo.com/quote/^VIX/"
   },
   {
