@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-22T13:12:26Z",
+ "updated_at": "2026-12-23T01:12:39Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "economy",
+   "title_th": "หุ้นเทคฯ สหรัฐอ่อนตัว นำโดย Nvidia และกลุ่มชิป คุกคามสถิติบวก 4 วันติด หลังสภาผ่านร่างกฎหมายคุมส่งออกชิป",
+   "time": "2026-12-23T00:00:00Z",
+   "source": "https://www.koreatimes.co.kr/world/20261223/drops-for-nvidia-other-chip-stocks-threaten-wall-streets-4-day-winning-streak",
+   "source_name": "AP / Korea Times"
+  },
+  {
+   "id": "h2",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านอ้างเรือบรรทุกน้ำมันอีก 2 ลำชนทุ่นระเบิดในช่องแคบฮอร์มุซ ท่ามกลางภัยคุกคามต่อการขนส่งน้ำมัน",
    "time": "2026-12-22T09:00:00Z",
@@ -10,7 +18,7 @@
    "source_name": "Yahoo News"
   },
   {
-   "id": "h2",
+   "id": "h3",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "ตุรกีออกแถลงการณ์ประณามการโจมตีซาอุดีอาระเบียและเยเมนของกลุ่มฮูตี",
    "time": "2026-12-22T09:00:00Z",
@@ -18,7 +26,7 @@
    "source_name": "กระทรวงการต่างประเทศตุรกี"
   },
   {
-   "id": "h3",
+   "id": "h4",
    "conflict_id": "ukraine_russia",
    "title_th": "โดรนยูเครนโจมตีสะพานในเฮนิเชสก์ที่รัสเซียยึดครอง ตัดเส้นทางสำรองไปไครเมีย",
    "time": "2026-12-22T08:28:00Z",
@@ -26,7 +34,15 @@
    "source_name": "RBC-Ukraine"
   },
   {
-   "id": "h4",
+   "id": "h5",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "IRGC อ้างยิงขีปนาวุธใส่ระบบ Patriot ของสหรัฐที่ฐานทัพอาลี อัล ซาเล็ม คูเวตประณามการโจมตี",
+   "time": "2026-12-22T08:14:00Z",
+   "source": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h6",
    "conflict_id": "gaza_israel",
    "title_th": "กองทัพอิสราเอลระบุโจมตีโรงงานผลิตอาวุธของฮามาสในกาซา 2 แห่ง ขณะการโจมตีทางอากาศยังต่อเนื่อง",
    "time": "2026-12-22T08:00:00Z",
@@ -34,15 +50,15 @@
    "source_name": "Times of Israel"
   },
   {
-   "id": "h5",
-   "conflict_id": "economy",
-   "title_th": "S&P 500 ปิดบวก 0.66% ที่ 7,349 แต่ต้นทุนการกู้ยืมสหรัฐทะลุ 5%",
-   "time": "2026-12-22T06:00:00Z",
-   "source": "https://www.riotimesonline.com/global-economy-briefing-december-22-2026/",
-   "source_name": "Rio Times"
+   "id": "h7",
+   "conflict_id": "ukraine_russia",
+   "title_th": "เซเลนสกีเตือนรัสเซียเตรียมโจมตีด้วยขีปนาวุธใหม่ก่อนหยุดยิงคริสต์มาสที่สหรัฐเป็นตัวกลาง",
+   "time": "2026-12-22T05:06:00Z",
+   "source": "https://uk.news.yahoo.com/ukraine-russia-war-latest-putin-044224186.html",
+   "source_name": "Yahoo News UK"
   },
   {
-   "id": "h6",
+   "id": "h8",
    "conflict_id": "taiwan_strait",
    "title_th": "สื่อไต้หวันรายงานซินหัวระบุทรัมป์บอกสีว่านโยบายสหรัฐต่อไต้หวันไม่เปลี่ยน",
    "time": "2026-12-22T00:00:00Z",
@@ -50,28 +66,12 @@
    "source_name": "Taipei Times"
   },
   {
-   "id": "h7",
+   "id": "h9",
    "conflict_id": "economy",
    "title_th": "หุ้นสหรัฐบวกต่อเป็นวันที่ 4 ขณะอัตราผลตอบแทนพันธบัตร 10 ปีขยับขึ้นเหนือ 5% ตามราคาน้ำมัน",
    "time": "2026-12-21T20:00:00Z",
    "source": "https://www.washingtontimes.com/news/2026/dec/21/us-stocks-tick-higher-wall-street-heads-fourth-straight-gain/",
    "source_name": "AP / Washington Times"
-  },
-  {
-   "id": "h8",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "อิหร่านสั่งปิดหน่วยงานรัฐทั่วประเทศ 22 ธ.ค. และเรียนออนไลน์ เพื่อลดการใช้พลังงานท่ามกลางการปิดล้อม",
-   "time": "2026-12-21T18:00:00Z",
-   "source": "https://avddemocracy.substack.com/p/avdd-strait-of-hormuz-sitrep-6a5",
-   "source_name": "AVDD (อ้างอิง Bloomberg)"
-  },
-  {
-   "id": "h9",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "รัฐมนตรีต่างประเทศภูมิภาคและยุโรปในเบอร์ลินประณามการปิดล้อมเมืองไตซ์และการโจมตีซาอุดีอาระเบียของฮูตี",
-   "time": "2026-12-21T15:00:00Z",
-   "source": "https://thotharis.substack.com/p/briefing-note-25-yemen-war-21-december",
-   "source_name": "Briefing Note (Yemen War)"
   },
   {
    "id": "h10",
@@ -99,6 +99,14 @@
   },
   {
    "id": "h13",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ฮูตีระบุการโจมตีของซาอุดีอาระเบียในซานาทำให้เสียชีวิต 10 ราย",
+   "time": "2026-12-20T12:00:00Z",
+   "source": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
+   "source_name": "Euronews"
+  },
+  {
+   "id": "h14",
    "conflict_id": "economy",
    "title_th": "เงินบาทอ่อนสุดในรอบ 20 เดือน จากเงินทุนไหลออกตลาดหุ้นและความเสี่ยงด้านการท่องเที่ยว",
    "time": "2026-12-18T07:00:00Z",
