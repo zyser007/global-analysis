@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-23T13:11:29Z",
+ "updated_at": "2026-12-24T01:12:49Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "taiwan_strait",
+   "title_th": "ABC วิเคราะห์ทรัมป์-สีกำลังเขียนกติกาใหม่เรื่องไต้หวัน ขณะจีนเร่งยุทธศาสตร์รวมชาติ",
+   "time": "2026-12-24T00:00:00Z",
+   "source": "https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702",
+   "source_name": "ABC News (Australia)"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "economy",
+   "title_th": "Dow ทะลุ 50,000 จุด หุ้นเทคฯ ฟื้น น้ำมันร่วง ตลาดมองข้ามตัวเลข PCE ที่สูงสุดในรอบ 3 ปี",
+   "time": "2026-12-23T22:00:00Z",
+   "source": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-221938421.html",
+   "source_name": "Yahoo Finance"
+  },
+  {
+   "id": "h3",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "ฮูตีระบุการโจมตีของซาอุดีอาระเบียใกล้ซานา ทำให้ผู้เสียชีวิตเพิ่มเป็นอย่างน้อย 17 ราย",
    "time": "2026-12-23T08:00:00Z",
@@ -10,7 +26,7 @@
    "source_name": "New Straits Times (AFP)"
   },
   {
-   "id": "h2",
+   "id": "h4",
    "conflict_id": "lebanon_israel_hezbollah",
    "title_th": "ผู้สนับสนุนฮิซบอลเลาะห์ปิดถนนในเบรุต การชุมนุมทวีความรุนแรง ขณะอิสราเอลโจมตีกาซาดับอย่างน้อย 3 ราย",
    "time": "2026-12-23T08:00:00Z",
@@ -18,47 +34,23 @@
    "source_name": "AP / WHIO"
   },
   {
-   "id": "h3",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "กองทัพเรืออิหร่านระบุเรือบรรทุกน้ำมันติดไฟหลังชนทุ่นระเบิดทางตะวันออกของฮอร์มุซ เป็นลำที่ 3 ใน 24 ชม.",
-   "time": "2026-12-23T06:00:00Z",
-   "source": "https://www.yahoo.com/news/world/articles/iran-reports-another-oil-tanker-100000443.html",
-   "source_name": "Yahoo News"
-  },
-  {
-   "id": "h4",
-   "conflict_id": "economy",
-   "title_th": "หุ้นเทคฯ สหรัฐอ่อนตัว นำโดย Nvidia และกลุ่มชิป คุกคามสถิติบวก 4 วันติด หลังสภาผ่านร่างกฎหมายคุมส่งออกชิป",
-   "time": "2026-12-23T00:00:00Z",
-   "source": "https://www.koreatimes.co.kr/world/20261223/drops-for-nvidia-other-chip-stocks-threaten-wall-streets-4-day-winning-streak",
-   "source_name": "AP / Korea Times"
-  },
-  {
    "id": "h5",
-   "conflict_id": "economy",
-   "title_th": "น้ำมันดิบพุ่งราว 3% หลังโจมตีสถานีพลังงานซาอุฯ ขณะหุ้นเทคฯ ร่วงจากกฎหมายคุมชิปส่งออกจีน",
-   "time": "2026-12-22T16:00:00Z",
-   "source": "https://finimize.com/content/treasury-yields-hold-steady-as-oil-rises-and-stocks-fall",
-   "source_name": "Finimize"
+   "conflict_id": "thailand_cambodia",
+   "title_th": "อนุทินระบุจะพิจารณาเปิดชายแดนไทย-กัมพูชาอีกครั้ง",
+   "time": "2026-12-23T08:00:00Z",
+   "source": "https://www.bangkokpost.com/thailand/general/3377857/pm-anutin-to-consider-reopening-border-with-cambodia",
+   "source_name": "Bangkok Post"
   },
   {
    "id": "h6",
    "conflict_id": "iran_us_israel_war",
-   "title_th": "อิหร่านอ้างเรือบรรทุกน้ำมันอีก 2 ลำชนทุ่นระเบิดในช่องแคบฮอร์มุซ ท่ามกลางภัยคุกคามต่อการขนส่งน้ำมัน",
-   "time": "2026-12-22T09:00:00Z",
-   "source": "https://www.yahoo.com/news/world/articles/iran-claims-two-more-oil-094500384.html",
-   "source_name": "Yahoo News"
+   "title_th": "กองทัพเรืออิหร่านระบุเรือบรรทุกน้ำมันติดไฟหลังชนทุ่นระเบิดใกล้ฮอร์มุซ เป็นเหตุการณ์ที่ 3 ใน 24 ชม.",
+   "time": "2026-12-23T06:00:00Z",
+   "source": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+   "source_name": "OilPrice.com"
   },
   {
    "id": "h7",
-   "conflict_id": "ukraine_russia",
-   "title_th": "โดรนยูเครนโจมตีสะพานในเฮนิเชสก์ที่รัสเซียยึดครอง ตัดเส้นทางสำรองไปไครเมีย",
-   "time": "2026-12-22T08:28:00Z",
-   "source": "https://newsukraine.rbc.ua/war-in-ukraine",
-   "source_name": "RBC-Ukraine"
-  },
-  {
-   "id": "h8",
    "conflict_id": "iran_us_israel_war",
    "title_th": "IRGC อ้างยิงขีปนาวุธใส่ระบบ Patriot ของสหรัฐที่ฐานทัพอาลี อัล ซาเล็ม คูเวตประณามการโจมตี",
    "time": "2026-12-22T08:14:00Z",
@@ -66,7 +58,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h9",
+   "id": "h8",
    "conflict_id": "gaza_israel",
    "title_th": "กองทัพอิสราเอลระบุโจมตีโรงงานผลิตอาวุธของฮามาสในกาซา 2 แห่ง ขณะการโจมตีทางอากาศยังต่อเนื่อง",
    "time": "2026-12-22T08:00:00Z",
@@ -74,7 +66,7 @@
    "source_name": "Times of Israel"
   },
   {
-   "id": "h10",
+   "id": "h9",
    "conflict_id": "ukraine_russia",
    "title_th": "เซเลนสกีเตือนรัสเซียเตรียมโจมตีด้วยขีปนาวุธใหม่ก่อนหยุดยิงคริสต์มาสที่สหรัฐเป็นตัวกลาง",
    "time": "2026-12-22T05:06:00Z",
@@ -82,23 +74,23 @@
    "source_name": "Yahoo News UK"
   },
   {
+   "id": "h10",
+   "conflict_id": "thailand",
+   "title_th": "อนุทินระบุการประกาศออกจากการเมืองของทักษิณเปลี่ยนแปลงสถานการณ์เพียงเล็กน้อย",
+   "time": "2026-12-21T08:00:00Z",
+   "source": "https://www.bangkokpost.com/thailand/politics/3376414/anutin-says-thaksins-exit-changes-little",
+   "source_name": "Bangkok Post"
+  },
+  {
    "id": "h11",
-   "conflict_id": "taiwan_strait",
-   "title_th": "สื่อไต้หวันรายงานซินหัวระบุทรัมป์บอกสีว่านโยบายสหรัฐต่อไต้หวันไม่เปลี่ยน",
-   "time": "2026-12-22T00:00:00Z",
-   "source": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/22/2003869908",
-   "source_name": "Taipei Times"
+   "conflict_id": "ukraine_russia",
+   "title_th": "สมเด็จพระสันตะปาปายินดีการหยุดยิงช่วงคริสต์มาสรัสเซีย-ยูเครน และเรียกร้องสันติภาพที่ยั่งยืน",
+   "time": "2026-12-20T12:00:00Z",
+   "source": "https://www.vaticannews.va/en/pope/news/2026-12/pope-angelus-christmas-truce-ukraine-russia-cuba-detainees-peace.html",
+   "source_name": "Vatican News"
   },
   {
    "id": "h12",
-   "conflict_id": "economy",
-   "title_th": "หุ้นสหรัฐบวกต่อเป็นวันที่ 4 ขณะอัตราผลตอบแทนพันธบัตร 10 ปีขยับขึ้นเหนือ 5% ตามราคาน้ำมัน",
-   "time": "2026-12-21T20:00:00Z",
-   "source": "https://www.washingtontimes.com/news/2026/dec/21/us-stocks-tick-higher-wall-street-heads-fourth-straight-gain/",
-   "source_name": "AP / Washington Times"
-  },
-  {
-   "id": "h13",
    "conflict_id": "economy",
    "title_th": "เงินบาทอ่อนสุดในรอบ 20 เดือน จากเงินทุนไหลออกตลาดหุ้นและความเสี่ยงด้านการท่องเที่ยว",
    "time": "2026-12-18T07:00:00Z",
