@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T19:11:24Z",
- "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 25 ธ.ค. 2569 02:11 น. · ราคาระหว่างวัน: Brent, WTI, ทองคำ spot, DXY, S&P 500, Nasdaq 100, ดอลลาร์/บาท, ยีลด์ 10 ปี, VIX · ราคาปิดล่าสุด: SET, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 17 · ใช้แหล่งสำรอง: S&P 500, Nasdaq 100, VIX, Nikkei 225",
+ "updated_at": "2026-12-24T20:14:12Z",
+ "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 25 ธ.ค. 2569 03:14 น. · ราคาระหว่างวัน: Brent, WTI, ทองคำ spot, DXY, S&P 500, Nasdaq 100, ดอลลาร์/บาท, ยีลด์ 10 ปี, VIX · ราคาปิดล่าสุด: SET, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 17 · ใช้แหล่งสำรอง: S&P 500, Nasdaq 100, VIX, Nikkei 225",
  "items": [
   {
    "key": "brent",
@@ -47,11 +47,11 @@
   {
    "key": "dxy",
    "label_th": "ดัชนีดอลลาร์ (DXY)",
-   "value": "106.078",
+   "value": "106.113",
    "unit": "จุด",
-   "change_th": "−0.27% (−0.287) จากปิดก่อนหน้า",
+   "change_th": "−0.24% (−0.252) จากปิดก่อนหน้า",
    "trend": "down",
-   "as_of": "2026-12-24T19:11:16Z",
+   "as_of": "2026-12-24T20:14:03Z",
    "source": "https://www.cnbc.com/quotes/.DXY"
   },
   {
@@ -71,17 +71,17 @@
    "unit": "จุด",
    "change_th": "+0.50% (+138.47) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-24T19:11:23Z",
+   "as_of": "2026-12-24T19:15:59Z",
    "source": "https://finance.yahoo.com/quote/^NDX/"
   },
   {
    "key": "btc",
    "label_th": "Bitcoin",
-   "value": "48412",
+   "value": "48251",
    "unit": "$",
-   "change_th": "+3.02% (+1,420) ใน 24 ชม.",
+   "change_th": "+2.54% (+1,196) ใน 24 ชม.",
    "trend": "up",
-   "as_of": "2026-12-24T19:10:23Z",
+   "as_of": "2026-12-24T20:13:33Z",
    "source": "https://www.coingecko.com/en/coins/bitcoin"
   },
   {
@@ -91,17 +91,17 @@
    "unit": "บาท/$",
    "change_th": "−0.41% (−0.140) จากปิดก่อนหน้า",
    "trend": "down",
-   "as_of": "2026-12-24T19:11:00Z",
+   "as_of": "2026-12-24T20:13:00Z",
    "source": "https://www.cnbc.com/quotes/THB="
   },
   {
    "key": "us10y",
    "label_th": "ยีลด์พันธบัตรสหรัฐ 10 ปี",
-   "value": "5.030",
+   "value": "5.028",
    "unit": "%",
-   "change_th": "+0.2 bp จากปิดก่อนหน้า",
-   "trend": "up",
-   "as_of": "2026-12-24T19:00:38Z",
+   "change_th": "0.0 bp จากปิดก่อนหน้า",
+   "trend": "flat",
+   "as_of": "2026-12-24T19:30:00Z",
    "source": "https://www.cnbc.com/quotes/US10Y"
   },
   {
