@@ -1,8 +1,24 @@
 {
- "updated_at": "2026-12-24T01:12:49Z",
+ "updated_at": "2026-12-24T13:11:27Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "ukraine_russia",
+   "title_th": "เซเลนสกีเสนอขยายหยุดยิงคริสต์มาสเป็น 2 สัปดาห์ แต่รัสเซียกล่าวหายูเครนละเมิดข้อตกลง 48 ชม. แรก",
+   "time": "2026-12-24T10:00:00Z",
+   "source": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "economy",
+   "title_th": "หุ้นสหรัฐปิดบวก ลุ้น Santa Claus rally แม้ core PCE พุ่งสูงสุดรอบ 3 ปีที่ 3.4% และเฟดอยู่ในวัฏจักรขึ้นดอกเบี้ย",
+   "time": "2026-12-24T03:00:00Z",
+   "source": "https://www.manilatimes.net/2026/12/24/world/americas-emea/us-stocks-rise-stoking-santa-claus-rally-hopes-despite-high-inflation/2497098",
+   "source_name": "Manila Times (AFP)"
+  },
+  {
+   "id": "h3",
    "conflict_id": "taiwan_strait",
    "title_th": "ABC วิเคราะห์ทรัมป์-สีกำลังเขียนกติกาใหม่เรื่องไต้หวัน ขณะจีนเร่งยุทธศาสตร์รวมชาติ",
    "time": "2026-12-24T00:00:00Z",
@@ -10,15 +26,7 @@
    "source_name": "ABC News (Australia)"
   },
   {
-   "id": "h2",
-   "conflict_id": "economy",
-   "title_th": "Dow ทะลุ 50,000 จุด หุ้นเทคฯ ฟื้น น้ำมันร่วง ตลาดมองข้ามตัวเลข PCE ที่สูงสุดในรอบ 3 ปี",
-   "time": "2026-12-23T22:00:00Z",
-   "source": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-221938421.html",
-   "source_name": "Yahoo Finance"
-  },
-  {
-   "id": "h3",
+   "id": "h4",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "ฮูตีระบุการโจมตีของซาอุดีอาระเบียใกล้ซานา ทำให้ผู้เสียชีวิตเพิ่มเป็นอย่างน้อย 17 ราย",
    "time": "2026-12-23T08:00:00Z",
@@ -26,7 +34,7 @@
    "source_name": "New Straits Times (AFP)"
   },
   {
-   "id": "h4",
+   "id": "h5",
    "conflict_id": "lebanon_israel_hezbollah",
    "title_th": "ผู้สนับสนุนฮิซบอลเลาะห์ปิดถนนในเบรุต การชุมนุมทวีความรุนแรง ขณะอิสราเอลโจมตีกาซาดับอย่างน้อย 3 ราย",
    "time": "2026-12-23T08:00:00Z",
@@ -34,7 +42,7 @@
    "source_name": "AP / WHIO"
   },
   {
-   "id": "h5",
+   "id": "h6",
    "conflict_id": "thailand_cambodia",
    "title_th": "อนุทินระบุจะพิจารณาเปิดชายแดนไทย-กัมพูชาอีกครั้ง",
    "time": "2026-12-23T08:00:00Z",
@@ -42,7 +50,7 @@
    "source_name": "Bangkok Post"
   },
   {
-   "id": "h6",
+   "id": "h7",
    "conflict_id": "iran_us_israel_war",
    "title_th": "กองทัพเรืออิหร่านระบุเรือบรรทุกน้ำมันติดไฟหลังชนทุ่นระเบิดใกล้ฮอร์มุซ เป็นเหตุการณ์ที่ 3 ใน 24 ชม.",
    "time": "2026-12-23T06:00:00Z",
@@ -50,7 +58,7 @@
    "source_name": "OilPrice.com"
   },
   {
-   "id": "h7",
+   "id": "h8",
    "conflict_id": "iran_us_israel_war",
    "title_th": "IRGC อ้างยิงขีปนาวุธใส่ระบบ Patriot ของสหรัฐที่ฐานทัพอาลี อัล ซาเล็ม คูเวตประณามการโจมตี",
    "time": "2026-12-22T08:14:00Z",
@@ -58,7 +66,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h8",
+   "id": "h9",
    "conflict_id": "gaza_israel",
    "title_th": "กองทัพอิสราเอลระบุโจมตีโรงงานผลิตอาวุธของฮามาสในกาซา 2 แห่ง ขณะการโจมตีทางอากาศยังต่อเนื่อง",
    "time": "2026-12-22T08:00:00Z",
@@ -66,7 +74,7 @@
    "source_name": "Times of Israel"
   },
   {
-   "id": "h9",
+   "id": "h10",
    "conflict_id": "ukraine_russia",
    "title_th": "เซเลนสกีเตือนรัสเซียเตรียมโจมตีด้วยขีปนาวุธใหม่ก่อนหยุดยิงคริสต์มาสที่สหรัฐเป็นตัวกลาง",
    "time": "2026-12-22T05:06:00Z",
@@ -74,7 +82,15 @@
    "source_name": "Yahoo News UK"
   },
   {
-   "id": "h10",
+   "id": "h11",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "เรือพาณิชย์ 2 ลำถูกโจมตีในช่องแคบฮอร์มุซ ขณะอิหร่านหาเส้นทางส่งออกน้ำมันใหม่หลบการปิดล้อมของสหรัฐ",
+   "time": "2026-12-21T12:00:00Z",
+   "source": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h12",
    "conflict_id": "thailand",
    "title_th": "อนุทินระบุการประกาศออกจากการเมืองของทักษิณเปลี่ยนแปลงสถานการณ์เพียงเล็กน้อย",
    "time": "2026-12-21T08:00:00Z",
@@ -82,7 +98,7 @@
    "source_name": "Bangkok Post"
   },
   {
-   "id": "h11",
+   "id": "h13",
    "conflict_id": "ukraine_russia",
    "title_th": "สมเด็จพระสันตะปาปายินดีการหยุดยิงช่วงคริสต์มาสรัสเซีย-ยูเครน และเรียกร้องสันติภาพที่ยั่งยืน",
    "time": "2026-12-20T12:00:00Z",
@@ -90,7 +106,7 @@
    "source_name": "Vatican News"
   },
   {
-   "id": "h12",
+   "id": "h14",
    "conflict_id": "economy",
    "title_th": "เงินบาทอ่อนสุดในรอบ 20 เดือน จากเงินทุนไหลออกตลาดหุ้นและความเสี่ยงด้านการท่องเที่ยว",
    "time": "2026-12-18T07:00:00Z",
