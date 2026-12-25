@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-25T07:14:55Z",
- "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 25 ธ.ค. 2569 14:14 น. · ราคาระหว่างวัน: ดอลลาร์/บาท · ราคาปิดล่าสุด: ทองคำ spot, DXY, S&P 500, Nasdaq 100, ยีลด์ 10 ปี, VIX, SET, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 1 · ยังไม่มีค่าใหม่กว่ารอบก่อน: Brent, WTI · ใช้แหล่งสำรอง: DXY, S&P 500, Nasdaq 100, VIX, Nikkei 225",
+ "updated_at": "2026-12-25T08:17:22Z",
+ "note_th": "ดึงราคาตรงจากแหล่งข้อมูลฟรี ไม่ผ่าน AI เมื่อ 25 ธ.ค. 2569 15:17 น. · ราคาระหว่างวัน: ดอลลาร์/บาท, SET · ราคาปิดล่าสุด: ทองคำ spot, S&P 500, Nasdaq 100, ยีลด์ 10 ปี, VIX, Nikkei 225 · Bitcoin ซื้อขายตลอด 24 ชม. · ทองคำแท่งไทยตามประกาศสมาคมค้าทองคำครั้งที่ 1 · ยังไม่มีค่าใหม่กว่ารอบก่อน: Brent, WTI, DXY · ใช้แหล่งสำรอง: S&P 500, Nasdaq 100, VIX, Nikkei 225",
  "items": [
   {
    "key": "brent",
@@ -59,10 +59,10 @@
    "label_th": "S&P 500",
    "value": "7430.93",
    "unit": "จุด",
-   "change_th": "ปิด 24 ธ.ค. 0.00% (0.00)",
-   "trend": "flat",
+   "change_th": "ปิด 24 ธ.ค. +0.71% (+52.49)",
+   "trend": "up",
    "as_of": "2026-12-24T21:00:00Z",
-   "source": "https://www.cnbc.com/quotes/.SPX"
+   "source": "https://finance.yahoo.com/quote/^GSPC/"
   },
   {
    "key": "ndx",
@@ -77,21 +77,21 @@
   {
    "key": "btc",
    "label_th": "Bitcoin",
-   "value": "49769",
+   "value": "49740",
    "unit": "$",
-   "change_th": "+4.35% (+2,072) ใน 24 ชม.",
+   "change_th": "+3.81% (+1,827) ใน 24 ชม.",
    "trend": "up",
-   "as_of": "2026-12-25T07:14:32Z",
+   "as_of": "2026-12-25T08:16:53Z",
    "source": "https://www.coingecko.com/en/coins/bitcoin"
   },
   {
    "key": "usdthb",
    "label_th": "ดอลลาร์/บาท",
-   "value": "33.980",
+   "value": "34.020",
    "unit": "บาท/$",
-   "change_th": "+0.24% (+0.080) จากปิดก่อนหน้า",
+   "change_th": "+0.35% (+0.120) จากปิดก่อนหน้า",
    "trend": "up",
-   "as_of": "2026-12-25T07:14:00Z",
+   "as_of": "2026-12-25T08:17:00Z",
    "source": "https://www.cnbc.com/quotes/THB="
   },
   {
@@ -109,19 +109,19 @@
    "label_th": "VIX",
    "value": "14.82",
    "unit": "จุด",
-   "change_th": "ปิด 24 ธ.ค. 0.00% (0.00)",
-   "trend": "flat",
+   "change_th": "ปิด 24 ธ.ค. −5.48% (−0.86)",
+   "trend": "down",
    "as_of": "2026-12-24T21:15:00Z",
-   "source": "https://www.cnbc.com/quotes/.VIX"
+   "source": "https://finance.yahoo.com/quote/^VIX/"
   },
   {
    "key": "set",
    "label_th": "ดัชนี SET",
-   "value": "1465.87",
+   "value": "1463.33",
    "unit": "จุด",
-   "change_th": "ปิดภาคเช้า 25 ธ.ค. +0.10% (+1.50)",
-   "trend": "up",
-   "as_of": "2026-12-25T06:59:36Z",
+   "change_th": "−0.07% (−1.04) จากปิดก่อนหน้า",
+   "trend": "down",
+   "as_of": "2026-12-25T08:02:12Z",
    "source": "https://www.cnbc.com/quotes/.SETI"
   },
   {
