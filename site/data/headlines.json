@@ -1,16 +1,96 @@
 {
- "updated_at": "2026-12-25T01:12:32Z",
+ "updated_at": "2026-12-26T01:11:54Z",
  "items": [
   {
    "id": "h1",
    "conflict_id": "iran_us_israel_war",
-   "title_th": "ทรัมป์ระบุสหรัฐควบคุมน้ำมันอิหร่านและช่องแคบฮอร์มุซ เตือนอิหร่านจะอยู่ได้ไม่นาน",
-   "time": "2026-12-25T00:19:00Z",
-   "source": "https://www.iranintl.com/en/liveblog/202612223424",
-   "source_name": "Iran International"
+   "title_th": "กองทัพเรืออิหร่านอ้างเรือบรรทุกน้ำมัน 2 ลำชนทุ่นระเบิดในฮอร์มุซ สหรัฐโต้ว่าอิหร่านโกหก",
+   "time": "2026-12-25T23:40:00Z",
+   "source": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+   "source_name": "Al Jazeera"
   },
   {
    "id": "h2",
+   "conflict_id": "iraq_militias",
+   "title_th": "กลุ่มติดอาวุธอิรักอ้างโจมตีด้วยโดรนใส่คูเวต จอร์แดนออกมาประณาม",
+   "time": "2026-12-25T22:40:00Z",
+   "source": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "ukraine_russia",
+   "title_th": "หยุดยิงคริสต์มาสรัสเซีย-ยูเครนสิ้นสุด แม้ยูเครนและยุโรปขอขยายเวลา เครมลินระบุยังไม่ได้หารือ",
+   "time": "2026-12-25T20:00:00Z",
+   "source": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+   "source_name": "NBC News"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "อิหร่านอ้างยิงโดรนสหรัฐตก 3 ลำ ขณะทรัมป์ยืนยันสหรัฐควบคุมน้ำมันอิหร่านและฮอร์มุซ",
+   "time": "2026-12-25T12:00:00Z",
+   "source": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
+   "source_name": "Gulf News"
+  },
+  {
+   "id": "h5",
+   "conflict_id": "gaza_israel",
+   "title_th": "อิสราเอลโจมตีหลายพื้นที่ในกาซาช่วงคริสต์มาส รวมถึงทางตอนเหนือของเมืองกาซา",
+   "time": "2026-12-25T10:00:00Z",
+   "source": "https://www.arabnews.com/middle-east/israeli-strikes-hit-across-gaza-3017749",
+   "source_name": "Arab News"
+  },
+  {
+   "id": "h6",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ฮูตีประกาศโจมตีซาอุดีอาระเบียรอบใหม่ ขณะกองกำลังพันธมิตรสกัดขีปนาวุธมุ่งหน้าภาคตะวันออก",
+   "time": "2026-12-25T09:00:00Z",
+   "source": "https://www.timesfreepress.com/news/2026/dec/25/attacks-hit-gaza-and-saudi-arabia-beiruts-christmas-tree-is-replaced-and-other-mideast-news/",
+   "source_name": "AP / Times Free Press"
+  },
+  {
+   "id": "h7",
+   "conflict_id": "disaster",
+   "title_th": "ฝนตกหนัก 4 วันท่วมกินชาซา เมืองหลวง DR Congo ดับอย่างน้อย 115 ราย",
+   "time": "2026-12-25T08:00:00Z",
+   "source": "https://sg.news.yahoo.com/latest-news-bulletin-december-25th-170026238.html",
+   "source_name": "AFP / Yahoo News"
+  },
+  {
+   "id": "h8",
+   "conflict_id": "economy",
+   "title_th": "USD/THB แตะ 34.075 วันที่ 25 ธ.ค. เงินบาทอ่อนลงราว 0.46% จากวันก่อน",
+   "time": "2026-12-25T07:00:00Z",
+   "source": "https://tradingeconomics.com/thailand/currency",
+   "source_name": "Trading Economics"
+  },
+  {
+   "id": "h9",
+   "conflict_id": "myanmar_civil_war",
+   "title_th": "ทหารรัฐบาลเมียนมารุกเข้าหมู่บ้านในเมืองลองลอน ชาวบ้านกังวลสถานการณ์ตึงเครียด",
+   "time": "2026-12-25T06:00:00Z",
+   "source": "https://eng.mizzima.com/2026/12/25/42349",
+   "source_name": "Mizzima"
+  },
+  {
+   "id": "h10",
+   "conflict_id": "thailand",
+   "title_th": "บอร์ดการบินไทยประชุม 25 ธ.ค. ขณะ ก.ท่องเที่ยวตั้งเป้าฟื้นรายได้ปี 2570 หลังปีนี้หดตัว",
+   "time": "2026-12-25T02:00:00Z",
+   "source": "https://www.bernama.com/en/world/news.php?id=2651783",
+   "source_name": "Bernama"
+  },
+  {
+   "id": "h11",
+   "conflict_id": "economy",
+   "title_th": "Dow ปิด 50,539 จุด บวก 0.86% ก่อนตลาดสหรัฐหยุดวันคริสต์มาส",
+   "time": "2026-12-24T21:00:00Z",
+   "source": "https://tradingeconomics.com/united-states/stock-market",
+   "source_name": "Trading Economics"
+  },
+  {
+   "id": "h12",
    "conflict_id": "iran_us_israel_war",
    "title_th": "UKMTO รายงานเรือบรรทุกถูกโจมตีใกล้โอมาน มีผู้ได้รับบาดเจ็บหลายราย ขณะสหรัฐปิดล้อมท่าเรืออิหร่านต่อเนื่อง",
    "time": "2026-12-24T20:00:00Z",
@@ -18,23 +98,7 @@
    "source_name": "ABC News"
   },
   {
-   "id": "h3",
-   "conflict_id": "ukraine_russia",
-   "title_th": "รัสเซียและยูเครนกล่าวหากันละเมิดหยุดยิงคริสต์มาส 2 วัน แม้เซเลนสกีระบุยังโดยรวมค่อนข้างเงียบ",
-   "time": "2026-12-24T18:00:00Z",
-   "source": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
-   "source_name": "AP / PBS"
-  },
-  {
-   "id": "h4",
-   "conflict_id": "economy",
-   "title_th": "Wall Street ปิดบวกวันคริสต์มาสอีฟ S&P 500 ขึ้น 0.71% Dow ขึ้น 0.86% เปิดช่วง Santa Claus rally",
-   "time": "2026-12-24T18:00:00Z",
-   "source": "https://finance.yahoo.com/markets/stocks/articles/santa-claus-rally-boost-401-230338440.html",
-   "source_name": "Yahoo Finance"
-  },
-  {
-   "id": "h5",
+   "id": "h13",
    "conflict_id": "economy",
    "title_th": "หุ้นสหรัฐเปิดบวก หลังสหรัฐ-จีนขยายเวลาพักรบการค้า",
    "time": "2026-12-24T14:35:00Z",
@@ -42,76 +106,12 @@
    "source_name": "Reuters via Investing.com"
   },
   {
-   "id": "h6",
-   "conflict_id": "ukraine_russia",
-   "title_th": "เซเลนสกีเสนอขยายหยุดยิงคริสต์มาสเป็น 2 สัปดาห์ แต่รัสเซียกล่าวหายูเครนละเมิดข้อตกลง 48 ชม. แรก",
-   "time": "2026-12-24T10:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h7",
+   "id": "h14",
    "conflict_id": "thailand_cambodia",
    "title_th": "อนุทินปฏิเสธข่าวเตรียมฟื้นความสัมพันธ์ทางการทูตกับกัมพูชา ระบุการเปิดจุดผ่านแดนจะเป็นขั้นตอนสุดท้าย",
    "time": "2026-12-24T09:00:00Z",
    "source": "https://www.nationthailand.com/news/politics/40075020",
    "source_name": "Nation Thailand"
-  },
-  {
-   "id": "h8",
-   "conflict_id": "taiwan_strait",
-   "title_th": "ABC วิเคราะห์ทรัมป์-สีกำลังเขียนกติกาใหม่เรื่องไต้หวัน ขณะจีนเร่งยุทธศาสตร์รวมชาติ",
-   "time": "2026-12-24T00:00:00Z",
-   "source": "https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702",
-   "source_name": "ABC News (Australia)"
-  },
-  {
-   "id": "h9",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ฮูตีอ้างโจมตีท่าเรือจาซาน โรงแยกก๊าซอุษมานิยะห์ และสถานที่ของอารามโกในซาอุดีอาระเบีย",
-   "time": "2026-12-23T10:00:00Z",
-   "source": "https://www.koreatimes.co.kr/world/20261223/yemens-houthis-say-they-carried-out-multiple-attacks-across-saudi-arabia",
-   "source_name": "The Korea Times (AFP)"
-  },
-  {
-   "id": "h10",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "ฮูตีระบุการโจมตีของซาอุดีอาระเบียใกล้ซานา ทำให้ผู้เสียชีวิตเพิ่มเป็นอย่างน้อย 17 ราย",
-   "time": "2026-12-23T08:00:00Z",
-   "source": "https://www.nst.com.my/world/world/2026/12/1604354/yemens-houthis-say-17-killed-saudi-strike-sanaa-outskirts",
-   "source_name": "New Straits Times (AFP)"
-  },
-  {
-   "id": "h11",
-   "conflict_id": "lebanon_israel_hezbollah",
-   "title_th": "ผู้สนับสนุนฮิซบอลเลาะห์ปิดถนนในเบรุต การชุมนุมทวีความรุนแรง ขณะอิสราเอลโจมตีกาซาดับอย่างน้อย 3 ราย",
-   "time": "2026-12-23T08:00:00Z",
-   "source": "https://www.whio.com/news/world/protests-beirut/N63EDV7FLE2XRNITM6MVCBCYBU/",
-   "source_name": "AP / WHIO"
-  },
-  {
-   "id": "h12",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "IRGC อ้างยิงขีปนาวุธใส่ระบบ Patriot ของสหรัฐที่ฐานทัพอาลี อัล ซาเล็ม คูเวตประณามการโจมตี",
-   "time": "2026-12-22T08:14:00Z",
-   "source": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h13",
-   "conflict_id": "thailand",
-   "title_th": "อนุทินมองไม่กระทบเจรจาภาษีสหรัฐ หลังพบชาวบังกลาเทศและโรฮีนจาถูกช่วยเหลือนอกชายฝั่งกระบี่",
-   "time": "2026-12-21T08:00:00Z",
-   "source": "https://www.nationthailand.com/news/general/40074878",
-   "source_name": "Nation Thailand"
-  },
-  {
-   "id": "h14",
-   "conflict_id": "economy",
-   "title_th": "เงินบาทอ่อนสุดในรอบ 20 เดือน จากเงินทุนไหลออกตลาดหุ้นและความเสี่ยงด้านการท่องเที่ยว",
-   "time": "2026-12-18T07:00:00Z",
-   "source": "https://www.bloomberg.com/news/articles/2026-12-18/usdd-thb-thai-baht-falls-to-20-month-low-on-stock-outflows-tourism-risks",
-   "source_name": "Bloomberg"
   }
  ]
 }
