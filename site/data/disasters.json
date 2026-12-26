@@ -1,23 +1,44 @@
 {
- "updated": "2026-12-26T09:13:02Z",
- "checked": "2026-12-26T09:13:02Z",
+ "updated": "2026-12-26T10:11:53Z",
+ "checked": "2026-12-26T10:11:53Z",
  "ok": true,
  "message_th": "",
  "feeds": {
   "gdacs": {
    "ok": true,
-   "fetched": "2026-12-26T09:13:02Z",
-   "count": 5,
+   "fetched": "2026-12-26T10:11:53Z",
+   "count": 6,
    "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;WF;DR&alertlevel=orange;red&fromDate=2026-11-11&toDate=2026-12-27&pagesize=100&pagenumber=1"
   },
   "usgs": {
    "ok": true,
-   "fetched": "2026-12-26T09:13:02Z",
+   "fetched": "2026-12-26T10:11:53Z",
    "count": 0,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson"
   }
  },
  "items": [
+  {
+   "id": "gdacs-eq-1584449",
+   "type": "earthquake",
+   "title_th": "แผ่นดินไหวขนาด 5.1 ในจีน",
+   "country": "China",
+   "country_th": "จีน",
+   "countries": [
+    "China"
+   ],
+   "lat": 29.0843,
+   "lon": 105.6369,
+   "start": "2026-12-26T08:58:07Z",
+   "end": "2026-12-26T08:58:07Z",
+   "updated": "2026-12-26T10:02:30Z",
+   "alert_level": "orange",
+   "severity_th": "ขนาด 5.1 ลึก 10 กม.",
+   "severity_value": 5.1,
+   "severity_unit": "M",
+   "source_url": "https://www.gdacs.org/report.aspx?eventid=1584449&episodeid=1754545&eventtype=EQ",
+   "source_name": "GDACS"
+  },
   {
    "id": "gdacs-eq-1583419",
    "type": "earthquake",
