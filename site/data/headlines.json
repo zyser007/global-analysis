@@ -1,8 +1,32 @@
 {
- "updated_at": "2026-12-27T13:09:40Z",
+ "updated_at": "2026-12-28T13:12:48Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "อิหร่านอ้างเรือบรรทุกน้ำมันอีกหลายลำชนทุ่นระเบิดและไฟไหม้ใกล้ช่องแคบฮอร์มุซ การเดินเรือยังติดขัดหนัก",
+   "time": "2026-12-28T07:10:00Z",
+   "source": "https://openthemagazine.com/world/strait-of-hormuz-iran-claims-three-more-tankers-caught-fire-after-hitting-naval-mines",
+   "source_name": "Open The Magazine"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "กองกำลังรัฐบาลเยเมนโจมตีทางอากาศที่มั่นฮูตีในไตซ์ ละห์จ และมาริบ ฮูตีอ้างถูกโจมตีเกือบ 200 ครั้ง",
+   "time": "2026-12-27T15:00:00Z",
+   "source": "https://briev.ai/story/yemen-government-forces-bomb-houthi-positions-in-taiz-marib-e8a70dc9",
+   "source_name": "Briev"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "ukraine_russia",
+   "title_th": "เซเลนสกีระบุยูเครนโจมตีเป้าหมายในรัสเซียด้วยขีปนาวุธบาลลิสติกที่ผลิตเองเป็นครั้งแรก",
+   "time": "2026-12-27T14:00:00Z",
+   "source": "https://ktvz.com/news/national-world/cnn-world/2026/12/27/ukraine-strikes-inside-russia-using-its-own-ballistic-missile-for-first-time-zelensky-says/",
+   "source_name": "CNN"
+  },
+  {
+   "id": "h4",
    "conflict_id": "lebanon_israel_hezbollah",
    "title_th": "อิสราเอลอ้างสังหารเสนาธิการฮิซบอลเลาะห์ บิลัล อาบู อิสซา ด้วยการโจมตีทางอากาศใกล้เบรุต ฮิซบอลเลาะห์ยังไม่ยืนยัน",
    "time": "2026-12-27T08:00:00Z",
@@ -10,7 +34,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h2",
+   "id": "h5",
    "conflict_id": "iraq_militias",
    "title_th": "อิรักยกระดับเตือนภัยสูงสุด หลังกาตาอิบ ฮิซบอลเลาะห์ เตือนผู้อยู่ใกล้สถานทูตสหรัฐให้อพยพ",
    "time": "2026-12-27T07:30:00Z",
@@ -18,15 +42,15 @@
    "source_name": "Gulf News"
   },
   {
-   "id": "h3",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "IRGC อ้างเรือบรรทุกน้ำมัน 4 ลำชนทุ่นระเบิดและเกิดไฟไหม้ใกล้ช่องแคบฮอร์มุซ หลังเข้าพื้นที่ห้ามเข้า",
-   "time": "2026-12-27T07:00:00Z",
-   "source": "https://thepeninsulaqatar.com/article/27/12/2026/iran-says-4-violating-oil-tankers-explode-after-hitting-mines-in-hormuz-strait",
-   "source_name": "The Peninsula Qatar"
+   "id": "h6",
+   "conflict_id": "lebanon_israel_hezbollah",
+   "title_th": "อิสราเอลโจมตีทางอากาศหลายระลอกในหุบเขาเบกาอ ตะวันออกของเลบานอน หลังสังหารผู้บัญชาการทหารฮิซบอลเลาะห์",
+   "time": "2026-12-27T06:08:00Z",
+   "source": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+   "source_name": "CNBC (Reuters)"
   },
   {
-   "id": "h4",
+   "id": "h7",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียใช้โดรน 229 ลำโจมตียูเครนข้ามคืน เซเลนสกีเตือนอาจมีการโจมตีครั้งใหญ่ก่อนปีใหม่",
    "time": "2026-12-27T06:00:00Z",
@@ -34,7 +58,7 @@
    "source_name": "Malay Mail (AFP)"
   },
   {
-   "id": "h5",
+   "id": "h8",
    "conflict_id": "gaza_israel",
    "title_th": "อิสราเอลโจมตีกาซาดับอย่างน้อย 9–11 ราย อ้างเล็งผู้นำระดับสูงของฮามาส แม้อยู่ในช่วงหยุดยิง",
    "time": "2026-12-27T05:00:00Z",
@@ -42,7 +66,7 @@
    "source_name": "Deccan Herald (Reuters)"
   },
   {
-   "id": "h6",
+   "id": "h9",
    "conflict_id": "thailand",
    "title_th": "กรมอุตุฯ คาดอุณหภูมิลดลงอีก ลมแรงตอนบน ขณะภาคใต้ฝนตกหนัก 4 จังหวัด",
    "time": "2026-12-27T03:00:00Z",
@@ -50,7 +74,7 @@
    "source_name": "Khaosod English"
   },
   {
-   "id": "h7",
+   "id": "h10",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "เศษซากขีปนาวุธฮูตีตกกรุงริยาด หญิง 2 รายเสียชีวิต บาดเจ็บ 24 ราย",
    "time": "2026-12-26T18:00:00Z",
@@ -58,7 +82,7 @@
    "source_name": "The National"
   },
   {
-   "id": "h8",
+   "id": "h11",
    "conflict_id": "economy",
    "title_th": "ตลาดจับตารายงานการประชุม Fed สัปดาห์ปิดปี หลังขึ้นดอกเบี้ยเดือน ธ.ค. คาดขึ้นอีกในเดือน ม.ค.",
    "time": "2026-12-26T08:00:00Z",
@@ -66,7 +90,7 @@
    "source_name": "AP / Boston Globe"
   },
   {
-   "id": "h9",
+   "id": "h12",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียยิงขีปนาวุธใส่เคียฟหลังหยุดยิงคริสต์มาสสิ้นสุดราว 1 ชั่วโมง ดับ 1 เจ็บกว่า 10 ราย น้ำประปาขาดหลายพื้นที่",
    "time": "2026-12-26T07:00:00Z",
@@ -74,15 +98,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h10",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "อารักชีบอกยังไม่มีการเจรจาหยุดยิงจริงจังกับสหรัฐ ขณะสงครามเข้าสู่วันที่ 300 กว่า",
-   "time": "2026-12-26T06:00:00Z",
-   "source": "https://www.iranintl.com/en/202612264914",
-   "source_name": "Iran International"
-  },
-  {
-   "id": "h11",
+   "id": "h13",
    "conflict_id": "disaster",
    "title_th": "ฝนตกหนัก 4 วันท่วมกินชาซา เมืองหลวง DR Congo ดับอย่างน้อย 115 ราย",
    "time": "2026-12-25T08:00:00Z",
@@ -90,20 +106,12 @@
    "source_name": "AFP / Yahoo News"
   },
   {
-   "id": "h12",
-   "conflict_id": "taiwan_strait",
-   "title_th": "ไต้หวันชี้จีนยังไม่ลดแรงกดดันทางทหาร หลังไล่ติดตามเรือและเครื่องบินจีนรอบเกาะ",
-   "time": "2026-12-24T10:04:00Z",
-   "source": "https://focustaiwan.tw/politics/202612240015",
-   "source_name": "Focus Taiwan (CNA)"
-  },
-  {
-   "id": "h13",
-   "conflict_id": "thailand_cambodia",
-   "title_th": "อนุทินปฏิเสธข่าวเตรียมฟื้นความสัมพันธ์ทางการทูตกับกัมพูชา ระบุการเปิดจุดผ่านแดนจะเป็นขั้นตอนสุดท้าย",
-   "time": "2026-12-24T09:00:00Z",
-   "source": "https://www.nationthailand.com/news/politics/40075020",
-   "source_name": "Nation Thailand"
+   "id": "h14",
+   "conflict_id": "economy",
+   "title_th": "Dow ปิดเหนือ 50,000 จุดครั้งแรก ตลาดสหรัฐมองข้ามความกังวลเงินเฟ้อและการขึ้นดอกเบี้ย Fed",
+   "time": "2026-12-25T07:19:00Z",
+   "source": "https://www.investing.com/analysis/dow-crosses-50000-as-wall-street-shrugs-off-inflation-and-fed-rate-fears-200694257",
+   "source_name": "Investing.com"
   }
  ]
 }
