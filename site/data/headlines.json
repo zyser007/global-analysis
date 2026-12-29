@@ -1,8 +1,32 @@
 {
- "updated_at": "2026-12-29T01:16:03Z",
+ "updated_at": "2026-12-29T13:11:47Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "economy",
+   "title_th": "ฟิวเจอร์สหุ้นสหรัฐเปลี่ยนแปลงเล็กน้อยช่วงปลายปี นักลงทุนรอรายงานการประชุม Fed วันพุธ",
+   "time": "2026-12-29T12:40:00Z",
+   "source": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+   "source_name": "Yahoo Finance"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "lebanon_israel_hezbollah",
+   "title_th": "อิสราเอลสังหารผู้นำระดับสูงฮามาสและฮิซบอลเลาะห์ช่วงสุดสัปดาห์ รัฐบาลไอเซนคอตเดินหน้าปฏิบัติการทางทหาร",
+   "time": "2026-12-29T05:00:00Z",
+   "source": "https://english.news.cn/20261229/3b64b18fa4d94df2801cb11b889eb39c/c.html",
+   "source_name": "Xinhua"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "thailand",
+   "title_th": "SET ปิดที่ 1,468.94 จุด ขยับขึ้น 0.09% นักลงทุนรอมาตรการตลาดทุน",
+   "time": "2026-12-29T01:00:00Z",
+   "source": "https://www.thailand-business-news.com/news/348135-thailand-business-news-morning-briefing-29-december-2026",
+   "source_name": "Thailand Business News"
+  },
+  {
+   "id": "h4",
    "conflict_id": "economy",
    "title_th": "ผลตอบแทนพันธบัตรสหรัฐทรงตัวหลังนักลงทุนกลับจากวันหยุด ตลาดหุ้นสหรัฐปิดลบจากความกังวลกลุ่มชิป",
    "time": "2026-12-28T21:00:00Z",
@@ -10,31 +34,39 @@
    "source_name": "CNBC"
   },
   {
-   "id": "h2",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "ทรัมป์อ้างสหรัฐ ควบคุมช่องแคบฮอร์มุซได้เต็มที่ ขณะอิหร่านเตรียมเพิ่มงบป้องกันประเทศ",
-   "time": "2026-12-28T12:00:00Z",
-   "source": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h3",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "กองกำลังรัฐบาลเยเมนรุกคืบในไตซ์และละห์จ ขณะรัฐบาลอ้างขีปนาวุธฮูตีสังหาร 18 รายในตลาดไตซ์",
-   "time": "2026-12-28T12:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h4",
-   "conflict_id": "ukraine_russia",
-   "title_th": "เซเลนสกีเตือนรัสเซียเตรียมโจมตีโครงสร้างพื้นฐานครั้งใหญ่ด้วยขีปนาวุธราว 70 ลูก",
-   "time": "2026-12-28T11:00:00Z",
-   "source": "https://www.usnews.com/news/world/articles/2026-12-28/zelensky-says-russia-gearing-up-for-new-mass-attacks-on-infrastructure",
-   "source_name": "Reuters / US News"
-  },
-  {
    "id": "h5",
+   "conflict_id": "ukraine_russia",
+   "title_th": "เซเลนสกีเผยข่าวกรองชี้รัสเซียเตรียมโจมตียูเครนครั้งใหญ่ใหม่ หลังโจมตีทำไฟดับและมีผู้เสียชีวิต",
+   "time": "2026-12-28T18:30:00Z",
+   "source": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire",
+   "source_name": "PBS NewsHour"
+  },
+  {
+   "id": "h6",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "ทรัมป์ระบุสหรัฐควบคุมช่องแคบฮอร์มุซได้เต็มที่ และรอดูว่าอิหร่านจะเปิดเจรจาหรือไม่",
+   "time": "2026-12-28T15:00:00Z",
+   "source": "https://www.thenationalnews.com/news/mena/2026/12/28/live-iran-war-trump-total-control-hormuz/",
+   "source_name": "The National"
+  },
+  {
+   "id": "h7",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "กองทัพสหรัฐระบุทำลายโดรนใต้น้ำของ IRGC ที่สงสัยว่าพยายามวางทุ่นระเบิดในช่องแคบฮอร์มุซ",
+   "time": "2026-12-28T14:00:00Z",
+   "source": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway",
+   "source_name": "Fox News"
+  },
+  {
+   "id": "h8",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "สื่อฮูตีระบุการโจมตีของซาอุฯ ในตลาดไตซ์ดับ 11 ราย บาดเจ็บ 21 ราย",
+   "time": "2026-12-28T13:00:00Z",
+   "source": "https://www.jpost.com/middle-east/article-919508",
+   "source_name": "Jerusalem Post"
+  },
+  {
+   "id": "h9",
    "conflict_id": "taiwan_strait",
    "title_th": "ไต้หวันปฏิเสธคำพูดของทรัมป์ที่ระบุว่าไต้หวันเป็นส่วนหนึ่งของจีน ย้ำ ไต้หวันคือไต้หวัน",
    "time": "2026-12-28T10:00:00Z",
@@ -42,15 +74,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h6",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "อิหร่านอ้างเรือบรรทุกน้ำมันอีกหลายลำชนทุ่นระเบิดและไฟไหม้ใกล้ช่องแคบฮอร์มุซ การเดินเรือยังติดขัดหนัก",
-   "time": "2026-12-28T07:10:00Z",
-   "source": "https://openthemagazine.com/world/strait-of-hormuz-iran-claims-three-more-tankers-caught-fire-after-hitting-naval-mines",
-   "source_name": "Open The Magazine"
-  },
-  {
-   "id": "h7",
+   "id": "h10",
    "conflict_id": "lebanon_israel_hezbollah",
    "title_th": "อิสราเอลเพิ่มการโจมตีเลบานอนตะวันออก หลังสังหารผู้บัญชาการทหารฮิซบอลเลาะห์ ฮิซบอลเลาะห์เตือนตอบโต้",
    "time": "2026-12-28T06:00:00Z",
@@ -58,7 +82,7 @@
    "source_name": "ABC News"
   },
   {
-   "id": "h8",
+   "id": "h11",
    "conflict_id": "ukraine_russia",
    "title_th": "เซเลนสกีระบุยูเครนโจมตีเป้าหมายในรัสเซียด้วยขีปนาวุธบาลลิสติกที่ผลิตเองเป็นครั้งแรก",
    "time": "2026-12-27T14:00:00Z",
@@ -66,15 +90,7 @@
    "source_name": "CNN"
   },
   {
-   "id": "h9",
-   "conflict_id": "lebanon_israel_hezbollah",
-   "title_th": "อิสราเอลอ้างสังหารเสนาธิการฮิซบอลเลาะห์ บิลัล อาบู อิสซา ด้วยการโจมตีทางอากาศใกล้เบรุต ฮิซบอลเลาะห์ยังไม่ยืนยัน",
-   "time": "2026-12-27T08:00:00Z",
-   "source": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h10",
+   "id": "h12",
    "conflict_id": "iraq_militias",
    "title_th": "อิรักยกระดับเตือนภัยสูงสุด หลังกาตาอิบ ฮิซบอลเลาะห์ เตือนผู้อยู่ใกล้สถานทูตสหรัฐให้อพยพ",
    "time": "2026-12-27T07:30:00Z",
@@ -82,31 +98,7 @@
    "source_name": "Gulf News"
   },
   {
-   "id": "h11",
-   "conflict_id": "gaza_israel",
-   "title_th": "อิสราเอลโจมตีกาซาดับอย่างน้อย 9–11 ราย อ้างเล็งผู้นำระดับสูงของฮามาส แม้อยู่ในช่วงหยุดยิง",
-   "time": "2026-12-27T05:00:00Z",
-   "source": "https://www.deccanherald.com/world/west-asia/israeli-strikes-in-gaza-kill-nine-including-child-hamas-media-reports-a-commander-killed-4268727",
-   "source_name": "Deccan Herald (Reuters)"
-  },
-  {
-   "id": "h12",
-   "conflict_id": "thailand",
-   "title_th": "กรมอุตุฯ คาดอุณหภูมิลดลงอีก ลมแรงตอนบน ขณะภาคใต้ฝนตกหนัก 4 จังหวัด",
-   "time": "2026-12-27T03:00:00Z",
-   "source": "https://www.khaosodenglish.com/news/2026/12/27/thailand-weather-forecast-temperatures-to-drop-as-heavy-rain-hits-south/",
-   "source_name": "Khaosod English"
-  },
-  {
    "id": "h13",
-   "conflict_id": "economy",
-   "title_th": "ตลาดจับตารายงานการประชุม Fed สัปดาห์ปิดปี หลังขึ้นดอกเบี้ยเดือน ธ.ค. คาดขึ้นอีกในเดือน ม.ค.",
-   "time": "2026-12-26T08:00:00Z",
-   "source": "https://www.bostonglobe.com/2026/12/26/business/inflation-fight-federal-reserve-holiday-shortened-week/",
-   "source_name": "AP / Boston Globe"
-  },
-  {
-   "id": "h14",
    "conflict_id": "disaster",
    "title_th": "ฝนตกหนัก 4 วันท่วมกินชาซา เมืองหลวง DR Congo ดับอย่างน้อย 115 ราย",
    "time": "2026-12-25T08:00:00Z",
