@@ -1,8 +1,48 @@
 {
- "updated_at": "2026-12-28T13:12:48Z",
+ "updated_at": "2026-12-29T01:16:03Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "economy",
+   "title_th": "ผลตอบแทนพันธบัตรสหรัฐทรงตัวหลังนักลงทุนกลับจากวันหยุด ตลาดหุ้นสหรัฐปิดลบจากความกังวลกลุ่มชิป",
+   "time": "2026-12-28T21:00:00Z",
+   "source": "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html",
+   "source_name": "CNBC"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "ทรัมป์อ้างสหรัฐ ควบคุมช่องแคบฮอร์มุซได้เต็มที่ ขณะอิหร่านเตรียมเพิ่มงบป้องกันประเทศ",
+   "time": "2026-12-28T12:00:00Z",
+   "source": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "กองกำลังรัฐบาลเยเมนรุกคืบในไตซ์และละห์จ ขณะรัฐบาลอ้างขีปนาวุธฮูตีสังหาร 18 รายในตลาดไตซ์",
+   "time": "2026-12-28T12:00:00Z",
+   "source": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "ukraine_russia",
+   "title_th": "เซเลนสกีเตือนรัสเซียเตรียมโจมตีโครงสร้างพื้นฐานครั้งใหญ่ด้วยขีปนาวุธราว 70 ลูก",
+   "time": "2026-12-28T11:00:00Z",
+   "source": "https://www.usnews.com/news/world/articles/2026-12-28/zelensky-says-russia-gearing-up-for-new-mass-attacks-on-infrastructure",
+   "source_name": "Reuters / US News"
+  },
+  {
+   "id": "h5",
+   "conflict_id": "taiwan_strait",
+   "title_th": "ไต้หวันปฏิเสธคำพูดของทรัมป์ที่ระบุว่าไต้หวันเป็นส่วนหนึ่งของจีน ย้ำ ไต้หวันคือไต้หวัน",
+   "time": "2026-12-28T10:00:00Z",
+   "source": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h6",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านอ้างเรือบรรทุกน้ำมันอีกหลายลำชนทุ่นระเบิดและไฟไหม้ใกล้ช่องแคบฮอร์มุซ การเดินเรือยังติดขัดหนัก",
    "time": "2026-12-28T07:10:00Z",
@@ -10,15 +50,15 @@
    "source_name": "Open The Magazine"
   },
   {
-   "id": "h2",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "กองกำลังรัฐบาลเยเมนโจมตีทางอากาศที่มั่นฮูตีในไตซ์ ละห์จ และมาริบ ฮูตีอ้างถูกโจมตีเกือบ 200 ครั้ง",
-   "time": "2026-12-27T15:00:00Z",
-   "source": "https://briev.ai/story/yemen-government-forces-bomb-houthi-positions-in-taiz-marib-e8a70dc9",
-   "source_name": "Briev"
+   "id": "h7",
+   "conflict_id": "lebanon_israel_hezbollah",
+   "title_th": "อิสราเอลเพิ่มการโจมตีเลบานอนตะวันออก หลังสังหารผู้บัญชาการทหารฮิซบอลเลาะห์ ฮิซบอลเลาะห์เตือนตอบโต้",
+   "time": "2026-12-28T06:00:00Z",
+   "source": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456",
+   "source_name": "ABC News"
   },
   {
-   "id": "h3",
+   "id": "h8",
    "conflict_id": "ukraine_russia",
    "title_th": "เซเลนสกีระบุยูเครนโจมตีเป้าหมายในรัสเซียด้วยขีปนาวุธบาลลิสติกที่ผลิตเองเป็นครั้งแรก",
    "time": "2026-12-27T14:00:00Z",
@@ -26,7 +66,7 @@
    "source_name": "CNN"
   },
   {
-   "id": "h4",
+   "id": "h9",
    "conflict_id": "lebanon_israel_hezbollah",
    "title_th": "อิสราเอลอ้างสังหารเสนาธิการฮิซบอลเลาะห์ บิลัล อาบู อิสซา ด้วยการโจมตีทางอากาศใกล้เบรุต ฮิซบอลเลาะห์ยังไม่ยืนยัน",
    "time": "2026-12-27T08:00:00Z",
@@ -34,7 +74,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h5",
+   "id": "h10",
    "conflict_id": "iraq_militias",
    "title_th": "อิรักยกระดับเตือนภัยสูงสุด หลังกาตาอิบ ฮิซบอลเลาะห์ เตือนผู้อยู่ใกล้สถานทูตสหรัฐให้อพยพ",
    "time": "2026-12-27T07:30:00Z",
@@ -42,23 +82,7 @@
    "source_name": "Gulf News"
   },
   {
-   "id": "h6",
-   "conflict_id": "lebanon_israel_hezbollah",
-   "title_th": "อิสราเอลโจมตีทางอากาศหลายระลอกในหุบเขาเบกาอ ตะวันออกของเลบานอน หลังสังหารผู้บัญชาการทหารฮิซบอลเลาะห์",
-   "time": "2026-12-27T06:08:00Z",
-   "source": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
-   "source_name": "CNBC (Reuters)"
-  },
-  {
-   "id": "h7",
-   "conflict_id": "ukraine_russia",
-   "title_th": "รัสเซียใช้โดรน 229 ลำโจมตียูเครนข้ามคืน เซเลนสกีเตือนอาจมีการโจมตีครั้งใหญ่ก่อนปีใหม่",
-   "time": "2026-12-27T06:00:00Z",
-   "source": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604",
-   "source_name": "Malay Mail (AFP)"
-  },
-  {
-   "id": "h8",
+   "id": "h11",
    "conflict_id": "gaza_israel",
    "title_th": "อิสราเอลโจมตีกาซาดับอย่างน้อย 9–11 ราย อ้างเล็งผู้นำระดับสูงของฮามาส แม้อยู่ในช่วงหยุดยิง",
    "time": "2026-12-27T05:00:00Z",
@@ -66,7 +90,7 @@
    "source_name": "Deccan Herald (Reuters)"
   },
   {
-   "id": "h9",
+   "id": "h12",
    "conflict_id": "thailand",
    "title_th": "กรมอุตุฯ คาดอุณหภูมิลดลงอีก ลมแรงตอนบน ขณะภาคใต้ฝนตกหนัก 4 จังหวัด",
    "time": "2026-12-27T03:00:00Z",
@@ -74,15 +98,7 @@
    "source_name": "Khaosod English"
   },
   {
-   "id": "h10",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "เศษซากขีปนาวุธฮูตีตกกรุงริยาด หญิง 2 รายเสียชีวิต บาดเจ็บ 24 ราย",
-   "time": "2026-12-26T18:00:00Z",
-   "source": "https://thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh",
-   "source_name": "The National"
-  },
-  {
-   "id": "h11",
+   "id": "h13",
    "conflict_id": "economy",
    "title_th": "ตลาดจับตารายงานการประชุม Fed สัปดาห์ปิดปี หลังขึ้นดอกเบี้ยเดือน ธ.ค. คาดขึ้นอีกในเดือน ม.ค.",
    "time": "2026-12-26T08:00:00Z",
@@ -90,28 +106,12 @@
    "source_name": "AP / Boston Globe"
   },
   {
-   "id": "h12",
-   "conflict_id": "ukraine_russia",
-   "title_th": "รัสเซียยิงขีปนาวุธใส่เคียฟหลังหยุดยิงคริสต์มาสสิ้นสุดราว 1 ชั่วโมง ดับ 1 เจ็บกว่า 10 ราย น้ำประปาขาดหลายพื้นที่",
-   "time": "2026-12-26T07:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h13",
+   "id": "h14",
    "conflict_id": "disaster",
    "title_th": "ฝนตกหนัก 4 วันท่วมกินชาซา เมืองหลวง DR Congo ดับอย่างน้อย 115 ราย",
    "time": "2026-12-25T08:00:00Z",
    "source": "https://sg.news.yahoo.com/latest-news-bulletin-december-25th-170026238.html",
    "source_name": "AFP / Yahoo News"
-  },
-  {
-   "id": "h14",
-   "conflict_id": "economy",
-   "title_th": "Dow ปิดเหนือ 50,000 จุดครั้งแรก ตลาดสหรัฐมองข้ามความกังวลเงินเฟ้อและการขึ้นดอกเบี้ย Fed",
-   "time": "2026-12-25T07:19:00Z",
-   "source": "https://www.investing.com/analysis/dow-crosses-50000-as-wall-street-shrugs-off-inflation-and-fed-rate-fears-200694257",
-   "source_name": "Investing.com"
   }
  ]
 }
