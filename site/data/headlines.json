@@ -1,8 +1,72 @@
 {
- "updated_at": "2026-12-30T01:12:37Z",
+ "updated_at": "2026-12-30T13:11:07Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "อิหร่านระบุอิสราเอลอยู่เบื้องหลังการลอบสังหารผู้ที่รายงานว่าเป็นหัวหน้าโครงการอาวุธเคมี",
+   "time": "2026-12-30T10:00:00Z",
+   "source": "https://www.timesofisrael.com/liveblog-december-30-2026/",
+   "source_name": "Times of Israel"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "ฮูตีอ้างโจมตีโรงงานพลังงานและสนามบินในซาอุฯ 4 จุด พร้อมเตือนให้อพยพท่าเรือทะเลแดงทั้งหมด",
+   "time": "2026-12-30T09:00:00Z",
+   "source": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "อิหร่านระบุเรือบรรทุกน้ำมันอีก 2 ลำระเบิดใกล้ฮอร์มุซ รวม 6 ลำ กล่าวหาใช้เส้นทางโดยไม่ได้รับอนุญาต",
+   "time": "2026-12-30T08:30:00Z",
+   "source": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "ukraine_russia",
+   "title_th": "รัสเซียยิงขีปนาวุธกว่า 50 ลูกและโดรนราว 350 ลำใส่ยูเครน ก่อนหยุดยิงปีใหม่ เซเลนสกีเผย",
+   "time": "2026-12-30T08:00:00Z",
+   "source": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+   "source_name": "AFP / France24"
+  },
+  {
+   "id": "h5",
+   "conflict_id": "thailand",
+   "title_th": "ไทยเข้มงวดการรายงานธุรกรรมเงินตราต่างประเทศที่ 2 แสนดอลลาร์ ท่ามกลางแรงกดดันค่าเงินบาทจากการซื้อทอง",
+   "time": "2026-12-30T07:00:00Z",
+   "source": "https://www.thailand-business-news.com/banking/348359-bangkok-tightens-forex-reporting-at-200000-threshold-as-gold-flows-press-the-baht",
+   "source_name": "Thailand Business News"
+  },
+  {
+   "id": "h6",
+   "conflict_id": "economy",
+   "title_th": "ตลาดหุ้นโลกซบเซาช่วงปลายปี นักลงทุนรอรายงานการประชุม Fed ขณะฟิวเจอร์สสหรัฐนิ่ง",
+   "time": "2026-12-30T06:30:00Z",
+   "source": "https://www.swissinfo.ch/eng/stocks-drift-toward-year-end-as-fed-minutes-loom:-markets-wrap/92612489",
+   "source_name": "Bloomberg"
+  },
+  {
+   "id": "h7",
+   "conflict_id": "taiwan_strait",
+   "title_th": "เพนตากอนประเมินจีนเพิ่มความถี่ปฏิบัติการรอบไต้หวันและยกระดับขีดความสามารถทางทหาร",
+   "time": "2026-12-30T05:16:00Z",
+   "source": "https://abcnews.com/International/wireStory/pentagon-says-china-has-advanced-its-military-capabilities-as-taiwan-concerns-grow-139255929",
+   "source_name": "AP / ABC News"
+  },
+  {
+   "id": "h8",
+   "conflict_id": "taiwan_strait",
+   "title_th": "จีนย้ำเอกราชไต้หวันเป็นทางตัน เตือนอย่าพึ่งแรงหนุนต่างชาติ",
+   "time": "2026-12-30T04:30:00Z",
+   "source": "https://www.aninews.in/news/world/asia/china-calls-taiwan-independence-a-dead-end-warns-against-seeking-foreign-support-amid-tensions20261230100328/",
+   "source_name": "ANI"
+  },
+  {
+   "id": "h9",
    "conflict_id": "economy",
    "title_th": "หุ้นสหรัฐปิดลบวันอังคาร ผลตอบแทนพันธบัตรเพิ่มขึ้น ก่อนรายงานการประชุม Fed",
    "time": "2026-12-29T21:00:00Z",
@@ -10,15 +74,7 @@
    "source_name": "AFP / France24"
   },
   {
-   "id": "h2",
-   "conflict_id": "economy",
-   "title_th": "น้ำมัน Brent ปิดต่ำกว่า 90 ดอลลาร์ แม้อิหร่านโจมตีเรือใกล้ฮอร์มุซเพิ่ม",
-   "time": "2026-12-29T21:00:00Z",
-   "source": "https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html",
-   "source_name": "CNBC"
-  },
-  {
-   "id": "h3",
+   "id": "h10",
    "conflict_id": "iran_us_israel_war",
    "title_th": "สื่ออิสราเอลอ้างเจ้าหน้าที่สหรัฐ ทรัมป์พิจารณาเปิดสงครามกับอิหร่านอีกครั้งอย่างจริงจัง",
    "time": "2026-12-29T20:00:00Z",
@@ -26,47 +82,7 @@
    "source_name": "Times of Israel"
   },
   {
-   "id": "h4",
-   "conflict_id": "ukraine_russia",
-   "title_th": "เซเลนสกีเตือนรัสเซียเตรียมโจมตีด้วยขีปนาวุธครั้งใหญ่ภายใน 24 ชม. ก่อนหยุดยิงปีใหม่ที่สหรัฐไกล่เกลี่ย",
-   "time": "2026-12-29T19:00:00Z",
-   "source": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h5",
-   "conflict_id": "gaza_israel",
-   "title_th": "สันนิบาตอาหรับเสนอหยุดยิงช่วงรอมฎอนทั่วกาซา ซูดาน เยเมน ซีเรียและเลบานอน เริ่ม 8 ก.พ. 2570",
-   "time": "2026-12-29T14:00:00Z",
-   "source": "https://www.socialnews.xyz/2026/12/29/arab-league-proposes-ramadan-ceasefire-across-gaza-sudan-yemen-and-other-arab-conflicts-from-february-8",
-   "source_name": "SocialNews.XYZ"
-  },
-  {
-   "id": "h6",
-   "conflict_id": "economy",
-   "title_th": "ฟิวเจอร์สหุ้นสหรัฐเปลี่ยนแปลงเล็กน้อยช่วงปลายปี นักลงทุนรอรายงานการประชุม Fed วันพุธ",
-   "time": "2026-12-29T12:40:00Z",
-   "source": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
-   "source_name": "Yahoo Finance"
-  },
-  {
-   "id": "h7",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "กระทรวงสาธารณสุขฮูตีระบุการโจมตีที่โทษซาอุฯ ในเยเมนมีผู้เสียชีวิตอย่างน้อย 28 ราย",
-   "time": "2026-12-29T12:00:00Z",
-   "source": "https://www.clickondetroit.com/news/world/2026/12/29/10-year-old-palestinian-girl-killed-by-gunfire-in-gaza-and-other-mideast-news/",
-   "source_name": "AP"
-  },
-  {
-   "id": "h8",
-   "conflict_id": "economy",
-   "title_th": "ตลาดหุ้นเอเชียฟื้นตัว นักลงทุนไม่สนใจการโจมตีคิวบาของสหรัฐ แม้กังวลร่างกฎหมายจำกัดชิปจีน",
-   "time": "2026-12-29T07:00:00Z",
-   "source": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h9",
+   "id": "h11",
    "conflict_id": "lebanon_israel_hezbollah",
    "title_th": "อิสราเอลสังหารผู้นำระดับสูงฮามาสและฮิซบอลเลาะห์ช่วงสุดสัปดาห์ รัฐบาลไอเซนคอตเดินหน้าปฏิบัติการทางทหาร",
    "time": "2026-12-29T05:00:00Z",
@@ -74,7 +90,7 @@
    "source_name": "Xinhua"
   },
   {
-   "id": "h10",
+   "id": "h12",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านปฏิเสธข้อเสนอเจรจาตรงของสหรัฐ ชี้ต้องยุติมาตรการคว่ำบาตรและการปิดล้อมทางเรือก่อน",
    "time": "2026-12-29T03:00:00Z",
@@ -82,28 +98,12 @@
    "source_name": "Quartz"
   },
   {
-   "id": "h11",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "ทรัมป์ระบุสหรัฐควบคุมช่องแคบฮอร์มุซได้เต็มที่ และรอดูว่าอิหร่านจะเปิดเจรจาหรือไม่",
-   "time": "2026-12-28T15:00:00Z",
-   "source": "https://www.thenationalnews.com/news/mena/2026/12/28/live-iran-war-trump-total-control-hormuz/",
-   "source_name": "The National"
-  },
-  {
-   "id": "h12",
+   "id": "h13",
    "conflict_id": "taiwan_strait",
    "title_th": "ไต้หวันปฏิเสธคำพูดของทรัมป์ที่ระบุว่าไต้หวันเป็นส่วนหนึ่งของจีน ย้ำ ไต้หวันคือไต้หวัน",
    "time": "2026-12-28T10:00:00Z",
    "source": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
    "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h13",
-   "conflict_id": "iraq_militias",
-   "title_th": "อิรักยกระดับเตือนภัยสูงสุด หลังกาตาอิบ ฮิซบอลเลาะห์ เตือนผู้อยู่ใกล้สถานทูตสหรัฐให้อพยพ",
-   "time": "2026-12-27T07:30:00Z",
-   "source": "https://gulfnews.com/world/mena/middle-east-conflict-iraq-on-alert-over-iran-backed-militia-threats-as-israel-targets-hezbollah-chief-in-lebanon-1.500797100",
-   "source_name": "Gulf News"
   }
  ]
 }
