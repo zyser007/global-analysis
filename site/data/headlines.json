@@ -1,8 +1,48 @@
 {
- "updated_at": "2026-12-29T13:11:47Z",
+ "updated_at": "2026-12-30T01:12:37Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "economy",
+   "title_th": "หุ้นสหรัฐปิดลบวันอังคาร ผลตอบแทนพันธบัตรเพิ่มขึ้น ก่อนรายงานการประชุม Fed",
+   "time": "2026-12-29T21:00:00Z",
+   "source": "https://www.france24.com/en/live-news/20261229-asian-markets-bounce-after-selloff-as-cuba-fears-subside-for-now",
+   "source_name": "AFP / France24"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "economy",
+   "title_th": "น้ำมัน Brent ปิดต่ำกว่า 90 ดอลลาร์ แม้อิหร่านโจมตีเรือใกล้ฮอร์มุซเพิ่ม",
+   "time": "2026-12-29T21:00:00Z",
+   "source": "https://www.cnbc.com/2026/12/29/oil-price-today-wti-brent-hormuz.html",
+   "source_name": "CNBC"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "สื่ออิสราเอลอ้างเจ้าหน้าที่สหรัฐ ทรัมป์พิจารณาเปิดสงครามกับอิหร่านอีกครั้งอย่างจริงจัง",
+   "time": "2026-12-29T20:00:00Z",
+   "source": "https://www.timesofisrael.com/liveblog-december-29-2026/",
+   "source_name": "Times of Israel"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "ukraine_russia",
+   "title_th": "เซเลนสกีเตือนรัสเซียเตรียมโจมตีด้วยขีปนาวุธครั้งใหญ่ภายใน 24 ชม. ก่อนหยุดยิงปีใหม่ที่สหรัฐไกล่เกลี่ย",
+   "time": "2026-12-29T19:00:00Z",
+   "source": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h5",
+   "conflict_id": "gaza_israel",
+   "title_th": "สันนิบาตอาหรับเสนอหยุดยิงช่วงรอมฎอนทั่วกาซา ซูดาน เยเมน ซีเรียและเลบานอน เริ่ม 8 ก.พ. 2570",
+   "time": "2026-12-29T14:00:00Z",
+   "source": "https://www.socialnews.xyz/2026/12/29/arab-league-proposes-ramadan-ceasefire-across-gaza-sudan-yemen-and-other-arab-conflicts-from-february-8",
+   "source_name": "SocialNews.XYZ"
+  },
+  {
+   "id": "h6",
    "conflict_id": "economy",
    "title_th": "ฟิวเจอร์สหุ้นสหรัฐเปลี่ยนแปลงเล็กน้อยช่วงปลายปี นักลงทุนรอรายงานการประชุม Fed วันพุธ",
    "time": "2026-12-29T12:40:00Z",
@@ -10,7 +50,23 @@
    "source_name": "Yahoo Finance"
   },
   {
-   "id": "h2",
+   "id": "h7",
+   "conflict_id": "yemen_houthi_saudi",
+   "title_th": "กระทรวงสาธารณสุขฮูตีระบุการโจมตีที่โทษซาอุฯ ในเยเมนมีผู้เสียชีวิตอย่างน้อย 28 ราย",
+   "time": "2026-12-29T12:00:00Z",
+   "source": "https://www.clickondetroit.com/news/world/2026/12/29/10-year-old-palestinian-girl-killed-by-gunfire-in-gaza-and-other-mideast-news/",
+   "source_name": "AP"
+  },
+  {
+   "id": "h8",
+   "conflict_id": "economy",
+   "title_th": "ตลาดหุ้นเอเชียฟื้นตัว นักลงทุนไม่สนใจการโจมตีคิวบาของสหรัฐ แม้กังวลร่างกฎหมายจำกัดชิปจีน",
+   "time": "2026-12-29T07:00:00Z",
+   "source": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h9",
    "conflict_id": "lebanon_israel_hezbollah",
    "title_th": "อิสราเอลสังหารผู้นำระดับสูงฮามาสและฮิซบอลเลาะห์ช่วงสุดสัปดาห์ รัฐบาลไอเซนคอตเดินหน้าปฏิบัติการทางทหาร",
    "time": "2026-12-29T05:00:00Z",
@@ -18,31 +74,15 @@
    "source_name": "Xinhua"
   },
   {
-   "id": "h3",
-   "conflict_id": "thailand",
-   "title_th": "SET ปิดที่ 1,468.94 จุด ขยับขึ้น 0.09% นักลงทุนรอมาตรการตลาดทุน",
-   "time": "2026-12-29T01:00:00Z",
-   "source": "https://www.thailand-business-news.com/news/348135-thailand-business-news-morning-briefing-29-december-2026",
-   "source_name": "Thailand Business News"
+   "id": "h10",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "อิหร่านปฏิเสธข้อเสนอเจรจาตรงของสหรัฐ ชี้ต้องยุติมาตรการคว่ำบาตรและการปิดล้อมทางเรือก่อน",
+   "time": "2026-12-29T03:00:00Z",
+   "source": "https://qz.com/oil-prices-iran-rejects-us-direct-talks-122926",
+   "source_name": "Quartz"
   },
   {
-   "id": "h4",
-   "conflict_id": "economy",
-   "title_th": "ผลตอบแทนพันธบัตรสหรัฐทรงตัวหลังนักลงทุนกลับจากวันหยุด ตลาดหุ้นสหรัฐปิดลบจากความกังวลกลุ่มชิป",
-   "time": "2026-12-28T21:00:00Z",
-   "source": "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html",
-   "source_name": "CNBC"
-  },
-  {
-   "id": "h5",
-   "conflict_id": "ukraine_russia",
-   "title_th": "เซเลนสกีเผยข่าวกรองชี้รัสเซียเตรียมโจมตียูเครนครั้งใหญ่ใหม่ หลังโจมตีทำไฟดับและมีผู้เสียชีวิต",
-   "time": "2026-12-28T18:30:00Z",
-   "source": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire",
-   "source_name": "PBS NewsHour"
-  },
-  {
-   "id": "h6",
+   "id": "h11",
    "conflict_id": "iran_us_israel_war",
    "title_th": "ทรัมป์ระบุสหรัฐควบคุมช่องแคบฮอร์มุซได้เต็มที่ และรอดูว่าอิหร่านจะเปิดเจรจาหรือไม่",
    "time": "2026-12-28T15:00:00Z",
@@ -50,23 +90,7 @@
    "source_name": "The National"
   },
   {
-   "id": "h7",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "กองทัพสหรัฐระบุทำลายโดรนใต้น้ำของ IRGC ที่สงสัยว่าพยายามวางทุ่นระเบิดในช่องแคบฮอร์มุซ",
-   "time": "2026-12-28T14:00:00Z",
-   "source": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway",
-   "source_name": "Fox News"
-  },
-  {
-   "id": "h8",
-   "conflict_id": "yemen_houthi_saudi",
-   "title_th": "สื่อฮูตีระบุการโจมตีของซาอุฯ ในตลาดไตซ์ดับ 11 ราย บาดเจ็บ 21 ราย",
-   "time": "2026-12-28T13:00:00Z",
-   "source": "https://www.jpost.com/middle-east/article-919508",
-   "source_name": "Jerusalem Post"
-  },
-  {
-   "id": "h9",
+   "id": "h12",
    "conflict_id": "taiwan_strait",
    "title_th": "ไต้หวันปฏิเสธคำพูดของทรัมป์ที่ระบุว่าไต้หวันเป็นส่วนหนึ่งของจีน ย้ำ ไต้หวันคือไต้หวัน",
    "time": "2026-12-28T10:00:00Z",
@@ -74,36 +98,12 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h10",
-   "conflict_id": "lebanon_israel_hezbollah",
-   "title_th": "อิสราเอลเพิ่มการโจมตีเลบานอนตะวันออก หลังสังหารผู้บัญชาการทหารฮิซบอลเลาะห์ ฮิซบอลเลาะห์เตือนตอบโต้",
-   "time": "2026-12-28T06:00:00Z",
-   "source": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456",
-   "source_name": "ABC News"
-  },
-  {
-   "id": "h11",
-   "conflict_id": "ukraine_russia",
-   "title_th": "เซเลนสกีระบุยูเครนโจมตีเป้าหมายในรัสเซียด้วยขีปนาวุธบาลลิสติกที่ผลิตเองเป็นครั้งแรก",
-   "time": "2026-12-27T14:00:00Z",
-   "source": "https://ktvz.com/news/national-world/cnn-world/2026/12/27/ukraine-strikes-inside-russia-using-its-own-ballistic-missile-for-first-time-zelensky-says/",
-   "source_name": "CNN"
-  },
-  {
-   "id": "h12",
+   "id": "h13",
    "conflict_id": "iraq_militias",
    "title_th": "อิรักยกระดับเตือนภัยสูงสุด หลังกาตาอิบ ฮิซบอลเลาะห์ เตือนผู้อยู่ใกล้สถานทูตสหรัฐให้อพยพ",
    "time": "2026-12-27T07:30:00Z",
    "source": "https://gulfnews.com/world/mena/middle-east-conflict-iraq-on-alert-over-iran-backed-militia-threats-as-israel-targets-hezbollah-chief-in-lebanon-1.500797100",
    "source_name": "Gulf News"
-  },
-  {
-   "id": "h13",
-   "conflict_id": "disaster",
-   "title_th": "ฝนตกหนัก 4 วันท่วมกินชาซา เมืองหลวง DR Congo ดับอย่างน้อย 115 ราย",
-   "time": "2026-12-25T08:00:00Z",
-   "source": "https://sg.news.yahoo.com/latest-news-bulletin-december-25th-170026238.html",
-   "source_name": "AFP / Yahoo News"
   }
  ]
 }
