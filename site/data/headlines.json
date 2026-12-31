@@ -1,8 +1,16 @@
 {
- "updated_at": "2026-12-31T01:12:24Z",
+ "updated_at": "2026-12-31T13:11:11Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "economy",
+   "title_th": "น้ำมันพุ่งหลังมีรายงานว่าทรัมป์พิจารณาโจมตีอิหร่านรอบใหม่ ตลาดกังวลความเสี่ยงด้านอุปทาน",
+   "time": "2026-12-31T12:00:00Z",
+   "source": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h2",
    "conflict_id": "iran_us_israel_war",
    "title_th": "ประธานาธิบดีอิหร่านเรียกร้องเสถียรภาพรอบช่องแคบฮอร์มุซ ชี้เป็นเส้นทางสำคัญต่อเศรษฐกิจโลก",
    "time": "2026-12-31T00:02:00Z",
@@ -10,7 +18,7 @@
    "source_name": "News Minimalist"
   },
   {
-   "id": "h2",
+   "id": "h3",
    "conflict_id": "ukraine_russia",
    "title_th": "หยุดยิงปีใหม่ที่สหรัฐเป็นตัวกลางระหว่างรัสเซียกับยูเครนมีผลบังคับใช้ หลังแลกเปลี่ยนเชลยและโจมตีรุนแรง",
    "time": "2026-12-30T21:51:00Z",
@@ -18,7 +26,7 @@
    "source_name": "Euronews"
   },
   {
-   "id": "h3",
+   "id": "h4",
    "conflict_id": "economy",
    "title_th": "วอลล์สตรีทร่วงติดกัน 3 วัน รายงานประชุม Fed ถูกมองเข้มงวด ดาวโจนส์ปิดต่ำกว่า 50,000 จุด",
    "time": "2026-12-30T21:21:00Z",
@@ -26,7 +34,7 @@
    "source_name": "investingLive"
   },
   {
-   "id": "h4",
+   "id": "h5",
    "conflict_id": "taiwan_strait",
    "title_th": "ไต้หวันชี้ถ้อยแถลงซ้ำๆ ของทรัมป์ว่าเกาะเป็นส่วนหนึ่งของจีน กระทบห่วงโซ่อุปทานชิป",
    "time": "2026-12-30T12:00:00Z",
@@ -34,7 +42,7 @@
    "source_name": "Euronews"
   },
   {
-   "id": "h5",
+   "id": "h6",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านระบุอิสราเอลอยู่เบื้องหลังการลอบสังหารผู้ที่รายงานว่าเป็นหัวหน้าโครงการอาวุธเคมี",
    "time": "2026-12-30T10:00:00Z",
@@ -42,7 +50,7 @@
    "source_name": "Times of Israel"
   },
   {
-   "id": "h6",
+   "id": "h7",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "ฮูตีอ้างโจมตีโรงงานพลังงานและสนามบินในซาอุฯ 4 จุด พร้อมเตือนให้อพยพท่าเรือทะเลแดงทั้งหมด",
    "time": "2026-12-30T09:00:00Z",
@@ -50,7 +58,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h7",
+   "id": "h8",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านระบุเรือบรรทุกน้ำมันอีก 2 ลำระเบิดใกล้ฮอร์มุซ รวม 6 ลำ กล่าวหาใช้เส้นทางโดยไม่ได้รับอนุญาต",
    "time": "2026-12-30T08:30:00Z",
@@ -58,7 +66,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h8",
+   "id": "h9",
    "conflict_id": "taiwan_strait",
    "title_th": "Bloomberg: สีจิ้นผิงชั่งความเสี่ยงต่อไต้หวัน แม้ทรัมป์เตือนว่าการบุกเป็นสิ่งหลีกเลี่ยงไม่ได้",
    "time": "2026-12-30T08:00:00Z",
@@ -66,7 +74,7 @@
    "source_name": "Bloomberg"
   },
   {
-   "id": "h9",
+   "id": "h10",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียยิงขีปนาวุธกว่า 50 ลูกและโดรนราว 350 ลำใส่ยูเครน ก่อนหยุดยิงปีใหม่ เซเลนสกีเผย",
    "time": "2026-12-30T08:00:00Z",
@@ -74,7 +82,7 @@
    "source_name": "AFP / France24"
   },
   {
-   "id": "h10",
+   "id": "h11",
    "conflict_id": "thailand",
    "title_th": "ไทยเข้มงวดการรายงานธุรกรรมเงินตราต่างประเทศที่ 2 แสนดอลลาร์ ท่ามกลางแรงกดดันค่าเงินบาทจากการซื้อทอง",
    "time": "2026-12-30T07:00:00Z",
@@ -82,7 +90,7 @@
    "source_name": "Thailand Business News"
   },
   {
-   "id": "h11",
+   "id": "h12",
    "conflict_id": "taiwan_strait",
    "title_th": "เพนตากอนประเมินจีนเพิ่มความถี่ปฏิบัติการรอบไต้หวันและยกระดับขีดความสามารถทางทหาร",
    "time": "2026-12-30T05:16:00Z",
@@ -90,28 +98,12 @@
    "source_name": "AP / ABC News"
   },
   {
-   "id": "h12",
+   "id": "h13",
    "conflict_id": "iran_us_israel_war",
    "title_th": "สื่ออิสราเอลอ้างเจ้าหน้าที่สหรัฐ ทรัมป์พิจารณาเปิดสงครามกับอิหร่านอีกครั้งอย่างจริงจัง",
    "time": "2026-12-29T20:00:00Z",
    "source": "https://www.timesofisrael.com/liveblog-december-29-2026/",
    "source_name": "Times of Israel"
-  },
-  {
-   "id": "h13",
-   "conflict_id": "lebanon_israel_hezbollah",
-   "title_th": "อิสราเอลสังหารผู้นำระดับสูงฮามาสและฮิซบอลเลาะห์ช่วงสุดสัปดาห์ รัฐบาลไอเซนคอตเดินหน้าปฏิบัติการทางทหาร",
-   "time": "2026-12-29T05:00:00Z",
-   "source": "https://english.news.cn/20261229/3b64b18fa4d94df2801cb11b889eb39c/c.html",
-   "source_name": "Xinhua"
-  },
-  {
-   "id": "h14",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "อิหร่านปฏิเสธข้อเสนอเจรจาตรงของสหรัฐ ชี้ต้องยุติมาตรการคว่ำบาตรและการปิดล้อมทางเรือก่อน",
-   "time": "2026-12-29T03:00:00Z",
-   "source": "https://qz.com/oil-prices-iran-rejects-us-direct-talks-122926",
-   "source_name": "Quartz"
   }
  ]
 }
