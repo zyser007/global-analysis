@@ -1,8 +1,40 @@
 {
- "updated_at": "2027-01-01T01:12:28Z",
+ "updated_at": "2027-01-01T20:46:22Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "ukraine_russia",
+   "title_th": "ยูเครนระบุรัสเซียโจมตีฆ่าพลเรือน 6 คนช่วงหยุดยิงปีใหม่ สองฝ่ายกล่าวหาว่าละเมิด",
+   "time": "2027-01-01T15:00:00Z",
+   "source": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia",
+   "source_name": "Al Jazeera"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "ทรัมป์ระบุการโจมตีอิหร่านยังไม่ใกล้เกิดขึ้น ขณะเตหะรานหาทางเจรจาระดับภูมิภาค",
+   "time": "2027-01-01T12:00:00Z",
+   "source": "https://www.yahoo.com/news/politics/articles/trump-says-nothing-imminent-iran-025808782.html",
+   "source_name": "Yahoo News"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "gaza_israel",
+   "title_th": "อิสราเอลเริ่มปี 2027 ด้วยการโจมตีกาซา เวสต์แบงก์ เลบานอน และซีเรีย",
+   "time": "2027-01-01T10:00:00Z",
+   "source": "https://crustnews.com/israel-starts-2027-with-attacks-on-gaza-the-west-bank-lebanon-and-syria/",
+   "source_name": "Crust News"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "economy",
+   "title_th": "น้ำมันดิบพุ่งราว 7% เหนือ 90 ดอลลาร์ เหตุทรัมป์พิจารณาโจมตีอิหร่านและฮูตีโจมตีซาอุฯ",
+   "time": "2027-01-01T08:00:00Z",
+   "source": "https://hdfcsky.com/news/brent-crude-oil-price-today-january-1-2027-crude-surges-7percent-as-trump-mulls-fresh-iran-strikes-houthi-attacks-add-to-supply-concerns",
+   "source_name": "HDFC Sky"
+  },
+  {
+   "id": "h5",
    "conflict_id": "economy",
    "title_th": "สหรัฐปิดปี 2026 ลบ 4 วันติด เทรเดอร์กังวลอิหร่าน ภาษีทองแดง และผลตอบแทนพันธบัตรพุ่ง",
    "time": "2026-12-31T21:00:00Z",
@@ -10,7 +42,7 @@
    "source_name": "KuCoin News"
   },
   {
-   "id": "h2",
+   "id": "h6",
    "conflict_id": "ukraine_russia",
    "title_th": "หยุดยิงปีใหม่รัสเซีย-ยูเครนส่วนใหญ่ยังคงอยู่ แม้กล่าวหากันว่าละเมิด ชาวยูเครนจำนวนมากไร้ไฟฟ้า",
    "time": "2026-12-31T16:13:00Z",
@@ -18,7 +50,7 @@
    "source_name": "CNN"
   },
   {
-   "id": "h3",
+   "id": "h7",
    "conflict_id": "economy",
    "title_th": "ผลตอบแทนพันธบัตรสหรัฐ 10 ปีเตรียมปิดปีเหนือ 5% ครั้งแรกตั้งแต่ปี 2001 ท่ามกลางท่าทีเฟดเปลี่ยน",
    "time": "2026-12-31T14:07:00Z",
@@ -26,7 +58,7 @@
    "source_name": "Investing.com"
   },
   {
-   "id": "h4",
+   "id": "h8",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านรายงานเรือบรรทุกน้ำมัน 7 ลำชนทุ่นระเบิดที่ฮอร์มุซ ขณะทรัมป์พิจารณาโจมตีรอบใหม่",
    "time": "2026-12-31T10:00:00Z",
@@ -34,7 +66,7 @@
    "source_name": "Benzinga"
   },
   {
-   "id": "h5",
+   "id": "h9",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียกับยูเครนเริ่มหยุดยิง 48 ชั่วโมงช่วงปีใหม่ พร้อมแลกเชลยศึก 700 คน ใหญ่สุดนับแต่เริ่มสงคราม",
    "time": "2026-12-31T07:45:00Z",
@@ -42,7 +74,7 @@
    "source_name": "AP / ABC News"
   },
   {
-   "id": "h6",
+   "id": "h10",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านขู่สงครามตะวันออกกลางที่เจ็บปวด หลังรายงานทรัมป์ครุ่นคิดโจมตีใหม่ รวมถึงไซต์นิวเคลียร์ใต้ดิน",
    "time": "2026-12-30T20:00:00Z",
@@ -50,15 +82,7 @@
    "source_name": "CNN"
   },
   {
-   "id": "h7",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "อิหร่านระบุอิสราเอลอยู่เบื้องหลังการลอบสังหารผู้ที่รายงานว่าเป็นหัวหน้าโครงการอาวุธเคมี",
-   "time": "2026-12-30T10:00:00Z",
-   "source": "https://www.timesofisrael.com/liveblog-december-30-2026/",
-   "source_name": "Times of Israel"
-  },
-  {
-   "id": "h8",
+   "id": "h11",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "ฮูตีอ้างโจมตีโรงงานพลังงานและสนามบินในซาอุฯ 4 จุด พร้อมเตือนให้อพยพท่าเรือทะเลแดงทั้งหมด",
    "time": "2026-12-30T09:00:00Z",
@@ -66,36 +90,12 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h9",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "อิหร่านระบุเรือบรรทุกน้ำมันอีก 2 ลำระเบิดใกล้ฮอร์มุซ รวม 6 ลำ กล่าวหาใช้เส้นทางโดยไม่ได้รับอนุญาต",
-   "time": "2026-12-30T08:30:00Z",
-   "source": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages",
-   "source_name": "Al Jazeera"
-  },
-  {
-   "id": "h10",
+   "id": "h12",
    "conflict_id": "taiwan_strait",
    "title_th": "Bloomberg: สีจิ้นผิงชั่งความเสี่ยงต่อไต้หวัน แม้ทรัมป์เตือนว่าการบุกเป็นสิ่งหลีกเลี่ยงไม่ได้",
    "time": "2026-12-30T08:00:00Z",
    "source": "https://www.bloomberg.com/news/articles/2026-12-30/xi-has-reasons-to-wait-on-taiwan-despite-trump-invasion-warning",
    "source_name": "Bloomberg"
-  },
-  {
-   "id": "h11",
-   "conflict_id": "thailand",
-   "title_th": "ไทยเข้มงวดการรายงานธุรกรรมเงินตราต่างประเทศที่ 2 แสนดอลลาร์ ท่ามกลางแรงกดดันค่าเงินบาทจากการซื้อทอง",
-   "time": "2026-12-30T07:00:00Z",
-   "source": "https://www.thailand-business-news.com/banking/348359-bangkok-tightens-forex-reporting-at-200000-threshold-as-gold-flows-press-the-baht",
-   "source_name": "Thailand Business News"
-  },
-  {
-   "id": "h12",
-   "conflict_id": "taiwan_strait",
-   "title_th": "เพนตากอนประเมินจีนเพิ่มความถี่ปฏิบัติการรอบไต้หวันและยกระดับขีดความสามารถทางทหาร",
-   "time": "2026-12-30T05:16:00Z",
-   "source": "https://abcnews.com/International/wireStory/pentagon-says-china-has-advanced-its-military-capabilities-as-taiwan-concerns-grow-139255929",
-   "source_name": "AP / ABC News"
   }
  ]
 }
