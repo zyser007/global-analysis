@@ -1,48 +1,56 @@
 {
- "updated_at": "2026-12-31T13:11:11Z",
+ "updated_at": "2027-01-01T01:12:28Z",
  "items": [
   {
    "id": "h1",
    "conflict_id": "economy",
-   "title_th": "น้ำมันพุ่งหลังมีรายงานว่าทรัมป์พิจารณาโจมตีอิหร่านรอบใหม่ ตลาดกังวลความเสี่ยงด้านอุปทาน",
-   "time": "2026-12-31T12:00:00Z",
-   "source": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
-   "source_name": "Al Jazeera"
+   "title_th": "สหรัฐปิดปี 2026 ลบ 4 วันติด เทรเดอร์กังวลอิหร่าน ภาษีทองแดง และผลตอบแทนพันธบัตรพุ่ง",
+   "time": "2026-12-31T21:00:00Z",
+   "source": "https://www.kucoin.com/news/flash/2026-year-end-u-s-stock-market-closes-with-four-consecutive-declines-amid-inflation-and-geopolitical-risks",
+   "source_name": "KuCoin News"
   },
   {
    "id": "h2",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "ประธานาธิบดีอิหร่านเรียกร้องเสถียรภาพรอบช่องแคบฮอร์มุซ ชี้เป็นเส้นทางสำคัญต่อเศรษฐกิจโลก",
-   "time": "2026-12-31T00:02:00Z",
-   "source": "https://www.newsminimalist.com/articles/irans-president-calls-for-stability-around-strait-of-hormuz-9c5c9e8d",
-   "source_name": "News Minimalist"
+   "conflict_id": "ukraine_russia",
+   "title_th": "หยุดยิงปีใหม่รัสเซีย-ยูเครนส่วนใหญ่ยังคงอยู่ แม้กล่าวหากันว่าละเมิด ชาวยูเครนจำนวนมากไร้ไฟฟ้า",
+   "time": "2026-12-31T16:13:00Z",
+   "source": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk",
+   "source_name": "CNN"
   },
   {
    "id": "h3",
-   "conflict_id": "ukraine_russia",
-   "title_th": "หยุดยิงปีใหม่ที่สหรัฐเป็นตัวกลางระหว่างรัสเซียกับยูเครนมีผลบังคับใช้ หลังแลกเปลี่ยนเชลยและโจมตีรุนแรง",
-   "time": "2026-12-30T21:51:00Z",
-   "source": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
-   "source_name": "Euronews"
+   "conflict_id": "economy",
+   "title_th": "ผลตอบแทนพันธบัตรสหรัฐ 10 ปีเตรียมปิดปีเหนือ 5% ครั้งแรกตั้งแต่ปี 2001 ท่ามกลางท่าทีเฟดเปลี่ยน",
+   "time": "2026-12-31T14:07:00Z",
+   "source": "https://www.investing.com/news/forex-news/us-10year-yield-heads-for-1st-yearend-above-5-since-2001-on-fed-pivots-5108771",
+   "source_name": "Investing.com"
   },
   {
    "id": "h4",
-   "conflict_id": "economy",
-   "title_th": "วอลล์สตรีทร่วงติดกัน 3 วัน รายงานประชุม Fed ถูกมองเข้มงวด ดาวโจนส์ปิดต่ำกว่า 50,000 จุด",
-   "time": "2026-12-30T21:21:00Z",
-   "source": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/",
-   "source_name": "investingLive"
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "อิหร่านรายงานเรือบรรทุกน้ำมัน 7 ลำชนทุ่นระเบิดที่ฮอร์มุซ ขณะทรัมป์พิจารณาโจมตีรอบใหม่",
+   "time": "2026-12-31T10:00:00Z",
+   "source": "https://www.benzinga.com/news/politics/26/12/64523841/iran-mines-strait-hormuz-trump",
+   "source_name": "Benzinga"
   },
   {
    "id": "h5",
-   "conflict_id": "taiwan_strait",
-   "title_th": "ไต้หวันชี้ถ้อยแถลงซ้ำๆ ของทรัมป์ว่าเกาะเป็นส่วนหนึ่งของจีน กระทบห่วงโซ่อุปทานชิป",
-   "time": "2026-12-30T12:00:00Z",
-   "source": "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain",
-   "source_name": "Euronews"
+   "conflict_id": "ukraine_russia",
+   "title_th": "รัสเซียกับยูเครนเริ่มหยุดยิง 48 ชั่วโมงช่วงปีใหม่ พร้อมแลกเชลยศึก 700 คน ใหญ่สุดนับแต่เริ่มสงคราม",
+   "time": "2026-12-31T07:45:00Z",
+   "source": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
+   "source_name": "AP / ABC News"
   },
   {
    "id": "h6",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "อิหร่านขู่สงครามตะวันออกกลางที่เจ็บปวด หลังรายงานทรัมป์ครุ่นคิดโจมตีใหม่ รวมถึงไซต์นิวเคลียร์ใต้ดิน",
+   "time": "2026-12-30T20:00:00Z",
+   "source": "https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump",
+   "source_name": "CNN"
+  },
+  {
+   "id": "h7",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านระบุอิสราเอลอยู่เบื้องหลังการลอบสังหารผู้ที่รายงานว่าเป็นหัวหน้าโครงการอาวุธเคมี",
    "time": "2026-12-30T10:00:00Z",
@@ -50,7 +58,7 @@
    "source_name": "Times of Israel"
   },
   {
-   "id": "h7",
+   "id": "h8",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "ฮูตีอ้างโจมตีโรงงานพลังงานและสนามบินในซาอุฯ 4 จุด พร้อมเตือนให้อพยพท่าเรือทะเลแดงทั้งหมด",
    "time": "2026-12-30T09:00:00Z",
@@ -58,7 +66,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h8",
+   "id": "h9",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านระบุเรือบรรทุกน้ำมันอีก 2 ลำระเบิดใกล้ฮอร์มุซ รวม 6 ลำ กล่าวหาใช้เส้นทางโดยไม่ได้รับอนุญาต",
    "time": "2026-12-30T08:30:00Z",
@@ -66,20 +74,12 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h9",
+   "id": "h10",
    "conflict_id": "taiwan_strait",
    "title_th": "Bloomberg: สีจิ้นผิงชั่งความเสี่ยงต่อไต้หวัน แม้ทรัมป์เตือนว่าการบุกเป็นสิ่งหลีกเลี่ยงไม่ได้",
    "time": "2026-12-30T08:00:00Z",
    "source": "https://www.bloomberg.com/news/articles/2026-12-30/xi-has-reasons-to-wait-on-taiwan-despite-trump-invasion-warning",
    "source_name": "Bloomberg"
-  },
-  {
-   "id": "h10",
-   "conflict_id": "ukraine_russia",
-   "title_th": "รัสเซียยิงขีปนาวุธกว่า 50 ลูกและโดรนราว 350 ลำใส่ยูเครน ก่อนหยุดยิงปีใหม่ เซเลนสกีเผย",
-   "time": "2026-12-30T08:00:00Z",
-   "source": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
-   "source_name": "AFP / France24"
   },
   {
    "id": "h11",
@@ -96,14 +96,6 @@
    "time": "2026-12-30T05:16:00Z",
    "source": "https://abcnews.com/International/wireStory/pentagon-says-china-has-advanced-its-military-capabilities-as-taiwan-concerns-grow-139255929",
    "source_name": "AP / ABC News"
-  },
-  {
-   "id": "h13",
-   "conflict_id": "iran_us_israel_war",
-   "title_th": "สื่ออิสราเอลอ้างเจ้าหน้าที่สหรัฐ ทรัมป์พิจารณาเปิดสงครามกับอิหร่านอีกครั้งอย่างจริงจัง",
-   "time": "2026-12-29T20:00:00Z",
-   "source": "https://www.timesofisrael.com/liveblog-december-29-2026/",
-   "source_name": "Times of Israel"
   }
  ]
 }
