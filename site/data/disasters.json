@@ -1,18 +1,18 @@
 {
- "updated": "2027-01-01T20:46:12Z",
- "checked": "2027-01-01T20:46:12Z",
+ "updated": "2027-01-01T22:39:33Z",
+ "checked": "2027-01-01T22:39:33Z",
  "ok": true,
  "message_th": "",
  "feeds": {
   "gdacs": {
    "ok": true,
-   "fetched": "2027-01-01T20:46:12Z",
+   "fetched": "2027-01-01T22:39:33Z",
    "count": 6,
    "url": "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ;TC;FL;VO;WF;DR&alertlevel=orange;red&fromDate=2026-11-17&toDate=2027-01-02&pagesize=100&pagenumber=1"
   },
   "usgs": {
    "ok": true,
-   "fetched": "2027-01-01T20:46:12Z",
+   "fetched": "2027-01-01T22:39:33Z",
    "count": 0,
    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_week.geojson"
   }
