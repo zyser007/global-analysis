@@ -1,8 +1,56 @@
 {
- "updated_at": "2027-01-01T20:46:22Z",
+ "updated_at": "2027-01-02T07:39:23Z",
  "items": [
   {
    "id": "h1",
+   "conflict_id": "gaza_israel",
+   "title_th": "เจ้าหน้าที่กาซาระบุการโจมตีของอิสราเอลฆ่าอย่างน้อย 18 คน รวมเด็ก 2 คน",
+   "time": "2027-01-02T05:00:00Z",
+   "source": "https://www.malaymail.com/news/world/2027/01/02/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children/249246",
+   "source_name": "Malay Mail"
+  },
+  {
+   "id": "h2",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "สหรัฐและอิสราเอลเปิดโจมตีอิหร่านรอบใหม่ เล็งสังหารผู้นำสูงสุด โมจตาบา คาเมเนอี เตหะรานตอบโต้ด้วยขีปนาวุธ",
+   "time": "2027-01-02T04:55:00Z",
+   "source": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+   "source_name": "PBS NewsHour / AP"
+  },
+  {
+   "id": "h3",
+   "conflict_id": "economy",
+   "title_th": "สหรัฐ-อิสราเอลโจมตีอิหร่านรอบใหม่ จุดประเด็นความกังวลตลาดปั่นป่วนอีกครั้ง",
+   "time": "2027-01-02T04:55:00Z",
+   "source": "https://finance.yahoo.com/economy/article/us-and-israel-launch-major-new-round-of-strikes-on-iran-raising-prospect-of-renewed-market-disruption-234021853.html",
+   "source_name": "Yahoo Finance"
+  },
+  {
+   "id": "h4",
+   "conflict_id": "ukraine_russia",
+   "title_th": "หยุดยิงปีใหม่รัสเซีย-ยูเครนสิ้นสุดลง หวั่นรัสเซียกลับมาโจมตีด้วยขีปนาวุธ",
+   "time": "2027-01-02T04:00:00Z",
+   "source": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+   "source_name": "SCMP"
+  },
+  {
+   "id": "h5",
+   "conflict_id": "taiwan_strait",
+   "title_th": "ไต้หวันเรียกร้องสันติภาพ ขณะจีนเรียกร้องการรวมชาติในสุนทรพจน์ปีใหม่",
+   "time": "2027-01-02T02:00:00Z",
+   "source": "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894",
+   "source_name": "ABC News (Australia)"
+  },
+  {
+   "id": "h6",
+   "conflict_id": "iran_us_israel_war",
+   "title_th": "อังกฤษถอนเจ้าหน้าที่สถานทูตในเตหะราน ขณะทรัมป์พิจารณาโจมตีอิหร่านรอบใหม่",
+   "time": "2027-01-01T18:00:00Z",
+   "source": "https://www.iranintl.com/en/202701018553",
+   "source_name": "Iran International"
+  },
+  {
+   "id": "h7",
    "conflict_id": "ukraine_russia",
    "title_th": "ยูเครนระบุรัสเซียโจมตีฆ่าพลเรือน 6 คนช่วงหยุดยิงปีใหม่ สองฝ่ายกล่าวหาว่าละเมิด",
    "time": "2027-01-01T15:00:00Z",
@@ -10,7 +58,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h2",
+   "id": "h8",
    "conflict_id": "iran_us_israel_war",
    "title_th": "ทรัมป์ระบุการโจมตีอิหร่านยังไม่ใกล้เกิดขึ้น ขณะเตหะรานหาทางเจรจาระดับภูมิภาค",
    "time": "2027-01-01T12:00:00Z",
@@ -18,47 +66,7 @@
    "source_name": "Yahoo News"
   },
   {
-   "id": "h3",
-   "conflict_id": "gaza_israel",
-   "title_th": "อิสราเอลเริ่มปี 2027 ด้วยการโจมตีกาซา เวสต์แบงก์ เลบานอน และซีเรีย",
-   "time": "2027-01-01T10:00:00Z",
-   "source": "https://crustnews.com/israel-starts-2027-with-attacks-on-gaza-the-west-bank-lebanon-and-syria/",
-   "source_name": "Crust News"
-  },
-  {
-   "id": "h4",
-   "conflict_id": "economy",
-   "title_th": "น้ำมันดิบพุ่งราว 7% เหนือ 90 ดอลลาร์ เหตุทรัมป์พิจารณาโจมตีอิหร่านและฮูตีโจมตีซาอุฯ",
-   "time": "2027-01-01T08:00:00Z",
-   "source": "https://hdfcsky.com/news/brent-crude-oil-price-today-january-1-2027-crude-surges-7percent-as-trump-mulls-fresh-iran-strikes-houthi-attacks-add-to-supply-concerns",
-   "source_name": "HDFC Sky"
-  },
-  {
-   "id": "h5",
-   "conflict_id": "economy",
-   "title_th": "สหรัฐปิดปี 2026 ลบ 4 วันติด เทรเดอร์กังวลอิหร่าน ภาษีทองแดง และผลตอบแทนพันธบัตรพุ่ง",
-   "time": "2026-12-31T21:00:00Z",
-   "source": "https://www.kucoin.com/news/flash/2026-year-end-u-s-stock-market-closes-with-four-consecutive-declines-amid-inflation-and-geopolitical-risks",
-   "source_name": "KuCoin News"
-  },
-  {
-   "id": "h6",
-   "conflict_id": "ukraine_russia",
-   "title_th": "หยุดยิงปีใหม่รัสเซีย-ยูเครนส่วนใหญ่ยังคงอยู่ แม้กล่าวหากันว่าละเมิด ชาวยูเครนจำนวนมากไร้ไฟฟ้า",
-   "time": "2026-12-31T16:13:00Z",
-   "source": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk",
-   "source_name": "CNN"
-  },
-  {
-   "id": "h7",
-   "conflict_id": "economy",
-   "title_th": "ผลตอบแทนพันธบัตรสหรัฐ 10 ปีเตรียมปิดปีเหนือ 5% ครั้งแรกตั้งแต่ปี 2001 ท่ามกลางท่าทีเฟดเปลี่ยน",
-   "time": "2026-12-31T14:07:00Z",
-   "source": "https://www.investing.com/news/forex-news/us-10year-yield-heads-for-1st-yearend-above-5-since-2001-on-fed-pivots-5108771",
-   "source_name": "Investing.com"
-  },
-  {
-   "id": "h8",
+   "id": "h9",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านรายงานเรือบรรทุกน้ำมัน 7 ลำชนทุ่นระเบิดที่ฮอร์มุซ ขณะทรัมป์พิจารณาโจมตีรอบใหม่",
    "time": "2026-12-31T10:00:00Z",
@@ -66,7 +74,7 @@
    "source_name": "Benzinga"
   },
   {
-   "id": "h9",
+   "id": "h10",
    "conflict_id": "ukraine_russia",
    "title_th": "รัสเซียกับยูเครนเริ่มหยุดยิง 48 ชั่วโมงช่วงปีใหม่ พร้อมแลกเชลยศึก 700 คน ใหญ่สุดนับแต่เริ่มสงคราม",
    "time": "2026-12-31T07:45:00Z",
@@ -74,7 +82,7 @@
    "source_name": "AP / ABC News"
   },
   {
-   "id": "h10",
+   "id": "h11",
    "conflict_id": "iran_us_israel_war",
    "title_th": "อิหร่านขู่สงครามตะวันออกกลางที่เจ็บปวด หลังรายงานทรัมป์ครุ่นคิดโจมตีใหม่ รวมถึงไซต์นิวเคลียร์ใต้ดิน",
    "time": "2026-12-30T20:00:00Z",
@@ -82,7 +90,7 @@
    "source_name": "CNN"
   },
   {
-   "id": "h11",
+   "id": "h12",
    "conflict_id": "yemen_houthi_saudi",
    "title_th": "ฮูตีอ้างโจมตีโรงงานพลังงานและสนามบินในซาอุฯ 4 จุด พร้อมเตือนให้อพยพท่าเรือทะเลแดงทั้งหมด",
    "time": "2026-12-30T09:00:00Z",
@@ -90,7 +98,7 @@
    "source_name": "Al Jazeera"
   },
   {
-   "id": "h12",
+   "id": "h13",
    "conflict_id": "taiwan_strait",
    "title_th": "Bloomberg: สีจิ้นผิงชั่งความเสี่ยงต่อไต้หวัน แม้ทรัมป์เตือนว่าการบุกเป็นสิ่งหลีกเลี่ยงไม่ได้",
    "time": "2026-12-30T08:00:00Z",
